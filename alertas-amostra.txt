@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-11-28T12:10:30Z</updated>
-  <dc:date>2026-11-28T12:10:30Z</dc:date>
+  <updated>2026-11-28T20:14:03Z</updated>
+  <dc:date>2026-11-28T20:14:03Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>200973/2026</id>
-    <updated>2026-11-28T00:24:01Z</updated>
+    <id>200992/2026</id>
+    <updated>2026-11-28T08:33:18Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>200973/2026</identifier>
+        <identifier>200992/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-11-27T21:24:01-03:00</sent>
+        <sent>2026-11-28T05:33:18-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -26,14 +26,14 @@
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Severe</severity>
+          <severity>Moderate</severity>
           <certainty>Possible</certainty>
-          <onset>2026-11-27T21:24:01-03:00</onset>
-          <expires>2026-11-27T23:22:00-03:00</expires>
-          <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
-          <headline>Defesa Civil:Alerta de tempestade com rajadas de vento e chuva moderada a forte  com duracao de 02:00h. Proteja-se!</headline>
-          <description>Alerta de tempestade com rajadas de vento e chuva moderada a forte  com duração de 02:00h. Proteja-se!</description>
-          <instruction>Acompanhe os alertas da Defesa Civil. Durante chuvas intensas, procure abrigo seguro, evite áreas alagadas, enxurradas e locais próximos a encostas. Não atravesse ruas inundadas, a pé ou de veículo. Fique atento a sinais de deslizamentos e ao aumento do nível de rios e córregos. Em situação de perigo, afaste-se imediatamente da área de risco. Emergências: Defesa Civil 199 e Bombeiros 193.</instruction>
+          <onset>2026-11-28T05:33:18-03:00</onset>
+          <expires>2026-11-28T07:00:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Amazonas</senderName>
+          <headline>Defesa Civil:ALERTA RISCO MODERADO: chuva intensa. Chuva intensa pode causar alagamentos pontuais. Siga as orientacoes da defesa civil local.</headline>
+          <description>A análise da imagem de satélite GOES, no canal infravermelho, disponível no portal CPTEC/INPE, indica a presença de nuvens associadas a chuva intensa com possibilidade de pancadas de chuva de intensidade moderada a forte sobre o(s) referido(s) município(s). Também há chance de descargas elétricas e rajadas de vento, além do risco de alagamentos e enxurradas em áreas vulneráveis.</description>
+          <instruction>Se houver vendaval, granizo ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>MINAS GERAIS/MG</areaDesc>
-            <polygon>-19.466,-50.811 -19.466,-50.812 -19.466,-50.812 -19.466,-50.813 -19.466,-50.813 -19.466,-50.814 -19.466,-50.814 -19.466,-50.815 -19.466,-50.815 -19.466,-50.816 -19.467,-50.816 -19.467,-50.816 -19.467,-50.816 -19.468,-50.816 -19.468,-50.817 -19.468,-50.817 -19.469,-50.818 -19.469,-50.818 -19.469,-50.817 -19.47,-50.818 -19.47,-50.818 -19.47,-50.818 -19.47,-50.82 -19.471,-50.82 -19.471,-50.82 -19.472,-50.821 -19.472,-50.821 -19.472,-50.822 -19.472,-50.823 -19.472,-50.823 -19.472,-50.823 -19.473,-50.825 -19.473,-50.825 -19.474,-50.825 -19.475,-50.824 -19.48,-50.824 -19.483,-50.824 -19.487,-50.826 -19.492,-50.83 -19
+            <areaDesc>AMAZONAS/AM</areaDesc>
+            <polygon>-3.1,-64.891 -3.097,-64.896 -3.093,-64.9 -3.087,-64.905 -3.085,-64.906 -3.085,-64.907 -3.083,-64.908 -3.081,-64.91 -3.078,-64.912 -3.077,-64.914 -3.075,-64.916 -3.072,-64.921 -3.07,-64.926 -3.068,-64.928 -3.066,-64.931 -3.065,-64.934 -3.064,-64.935 -3.063,-64.937 -3.062,-64.939 -3.061,-64.941 -3.06,-64.943 -3.06,-64.945 -3.06,-64.946 -3.057,-64.965 -3.056,-64.973 -3.064,-64.975 -3.074,-64.974 -3.081,-64.974 -3.086,-64.974 -3
