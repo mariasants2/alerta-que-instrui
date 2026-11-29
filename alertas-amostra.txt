@@ -2,38 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-11-28T20:14:03Z</updated>
-  <dc:date>2026-11-28T20:14:03Z</dc:date>
+  <updated>2026-11-29T01:25:11Z</updated>
+  <dc:date>2026-11-29T01:25:11Z</dc:date>
   <entry>
-    <title>CHUVAS INTENSAS</title>
+    <title>INCÊNDIO FLORESTAL - INCÊNDIOS EM ÁREAS NÃO PROTEGIDAS, COM REFLEXOS NA QUALIDADE DO AR</title>
     <author>
       <name />
     </author>
-    <id>200992/2026</id>
-    <updated>2026-11-28T08:33:18Z</updated>
+    <id>201001/2026</id>
+    <updated>2026-11-28T13:28:26Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>200992/2026</identifier>
+        <identifier>201001/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-11-28T05:33:18-03:00</sent>
+        <sent>2026-11-28T10:28:26-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
         <scope>Public</scope>
         <info>
           <language>pt-BR</language>
-          <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
+          <category>Fire</category>
+          <event>INCÊNDIO FLORESTAL - INCÊNDIOS EM ÁREAS NÃO PROTEGIDAS, COM REFLEXOS NA QUALIDADE DO AR</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Moderate</severity>
-          <certainty>Possible</certainty>
-          <onset>2026-11-28T05:33:18-03:00</onset>
-          <expires>2026-11-28T07:00:00-03:00</expires>
+          <severity>Severe</severity>
+          <certainty>Likely</certainty>
+          <onset>2026-11-28T10:28:26-03:00</onset>
+          <expires>2026-11-29T10:00:00-03:00</expires>
           <senderName>Defesa Civil Estadual do Amazonas</senderName>
-          <headline>Defesa Civil:ALERTA RISCO MODERADO: chuva intensa. Chuva intensa pode causar alagamentos pontuais. Siga as orientacoes da defesa civil local.</headline>
-          <description>A análise da imagem de satélite GOES, no canal infravermelho, disponível no portal CPTEC/INPE, indica a presença de nuvens associadas a chuva intensa com possibilidade de pancadas de chuva de intensidade moderada a forte sobre o(s) referido(s) município(s). Também há chance de descargas elétricas e rajadas de vento, além do risco de alagamentos e enxurradas em áreas vulneráveis.</description>
-          <instruction>Se houver vendaval, granizo ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
+          <headline>Defesa Civil:ALERTA RISCO ALTO: Qualidade do Ar. Evitar atividades e exercicios ao ar livre. Siga as orientacoes da defesa civil local.</headline>
+          <description>Na manhã do dia 28/11/2026, os sensores de qualidade do ar localizados no(s) referido(s) município(s) registrou concentrações de material particulado fino (MP2,5) acima 50 até 125 ¿g/m³ em 24h, qualificando o nível de qualidade do ar como RUIM a MUITO RUIM. Nesse limiar, alguns membros do público em geral podem sofrer efeitos na saúde e grupos sensíveis podem sofrer efeitos mais sérios</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Beba líquidos mesmo sem sede para proteger as vias aéreas. Evite trabalho pesado, atividades e exercícios ao ar livre. Umidifique o ambiente com umidificadores, bacias de água ou toalhas úmidas próximos à cama. O uso de máscaras do tipo ¿cirúrgica¿, pano, lenços ou bandanas podem reduzir a exposição às partículas grossas. Pessoas vulneráveis e doentes crônicos devem evitar exposição.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -42,4 +42,4 @@
           </parameter>
           <area>
             <areaDesc>AMAZONAS/AM</areaDesc>
-            <polygon>-3.1,-64.891 -3.097,-64.896 -3.093,-64.9 -3.087,-64.905 -3.085,-64.906 -3.085,-64.907 -3.083,-64.908 -3.081,-64.91 -3.078,-64.912 -3.077,-64.914 -3.075,-64.916 -3.072,-64.921 -3.07,-64.926 -3.068,-64.928 -3.066,-64.931 -3.065,-64.934 -3.064,-64.935 -3.063,-64.937 -3.062,-64.939 -3.061,-64.941 -3.06,-64.943 -3.06,-64.945 -3.06,-64.946 -3.057,-64.965 -3.056,-64.973 -3.064,-64.975 -3.074,-64.974 -3.081,-64.974 -3.086,-64.974 -3
+            <polygon>-2.831,-57.454 -2.826,-57.463 -2.824,-57.465 -2.822,-57.468 -2.82,-57.47 -2.818,-57.473 -2.816,-57.476
