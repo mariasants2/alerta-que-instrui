@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-11-29T17:54:04Z</updated>
-  <dc:date>2026-11-29T17:54:04Z</dc:date>
+  <updated>2026-11-29T23:57:19Z</updated>
+  <dc:date>2026-11-29T23:57:19Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>201071/2026</id>
-    <updated>2026-11-29T06:19:30Z</updated>
+    <id>201083/2026</id>
+    <updated>2026-11-29T12:45:56Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>201071/2026</identifier>
+        <identifier>201083/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-11-29T03:19:30-03:00</sent>
+        <sent>2026-11-29T09:45:56-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -25,14 +25,14 @@
           <category>Met</category>
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Expected</urgency>
-          <severity>Severe</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-11-29T03:19:30-03:00</onset>
-          <expires>2026-11-29T08:30:00-03:00</expires>
+          <urgency>Immediate</urgency>
+          <severity>Moderate</severity>
+          <certainty>Possible</certainty>
+          <onset>2026-11-29T09:45:56-03:00</onset>
+          <expires>2026-11-29T15:00:00-03:00</expires>
           <senderName>Defesa Civil Estadual do Amazonas</senderName>
-          <headline>Defesa Civil:ALERTA RISCO ALTO: chuvas intensas. Chuva intensa pode causar alagamentos pontuais. Siga as orientacoes da defesa civil local.</headline>
-          <description>A análise da imagem de satélite GOES, no canal infravermelho, disponível no portal CIRA/NOAA, indica a presença de nuvens associadas a chuva intensa com possibilidade de pancadas de chuva de intensidade moderada a forte sobre o(s) referido(s) município(s). Também há chance de descargas elétricas e rajadas de vento, além do risco de alagamentos e enxurradas em áreas vulneráveis.</description>
+          <headline>Defesa Civil:ALERTA RISCO MODERADO: chuva intensa.  Chuva intensa pode causar alagamentos pontuais. Siga as orientacoes da defesa civil local.</headline>
+          <description>Imagens de satélite mostram nebulosidade intensa próxima à região, com possibilidade de pancadas de chuva ao longo do dia, podendo ser mais fortes em alguns pontos. Há chance de raios e rajadas de vento associadas às áreas de maior instabilidade. As condições podem se alterar rapidamente, por isso é importante acompanhar as atualizações.</description>
           <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Se houver vendaval, granizo ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
@@ -42,4 +42,4 @@
           </parameter>
           <area>
             <areaDesc>AMAZONAS/AM</areaDesc>
-            <polygon>-3.077,-68.178 -3.077,-68.178 -3.077,-68.177 -3.076,-68.177 -3.076,-68.177 -3.076,-68.177 -3.075,-68.176 -3.075,-68.176 -3.075,-68.176 -3.074,-68.175 -3.074,-68.175 -3.074,-68.175 -3.074,-68.175 -3.073,-68.174 -3.073,-68.174 -3.073,-68.174 -3.072,-68.174 -3.072,-68.174 -3.072,-68.174 -3.071,-68.174 -3.071,-68.173 -3.071,-68.173 -3.07,-68.173 -3.07,-68.1
+            <polygon>-8.042,-68.44 -8.042,-68.44 -8.042,-68.44 -8.042,-68.44 -8.042,-68.441 -8.042,-68.441 -8.042,-68.441 -8.042,-68.441 -8.042,-68.441 -8.042,-68.441 -8.041,-68.441 -8.041,-68.441 -8.041,-68.441 -8.042,-68.442 -8.042,-68.442 -8.042,-68.442 -8.042,-68.442 -8.042,-68.442 -8.042,-68.442 -8.042,-68.442 -8.042,-68.442 -8.043,-68.442 -8.043,-68.442 -8.043,-68.442 -8.043,-68.442 -8.043,-68.442 -8
