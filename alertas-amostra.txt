@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-11-29T09:09:27Z</updated>
-  <dc:date>2026-11-29T09:09:27Z</dc:date>
+  <updated>2026-11-29T17:54:04Z</updated>
+  <dc:date>2026-11-29T17:54:04Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>201027/2026</id>
-    <updated>2026-11-28T21:15:10Z</updated>
+    <id>201071/2026</id>
+    <updated>2026-11-29T06:19:30Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>201027/2026</identifier>
+        <identifier>201071/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-11-28T18:15:10-03:00</sent>
+        <sent>2026-11-29T03:19:30-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -25,15 +25,15 @@
           <category>Met</category>
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Immediate</urgency>
-          <severity>Moderate</severity>
-          <certainty>Observed</certainty>
-          <onset>2026-11-28T18:15:10-03:00</onset>
-          <expires>2026-11-28T20:15:00-03:00</expires>
-          <senderName>Defesa Civil Estadual De São Paulo</senderName>
-          <headline>Defesa Civil:18h15 Chuva forte pela na regiao de Santa Rita do Passa Quatro sentido Casa Branca. Tem raios e ventos. Atinge municipios vizinhos. Tome cuidado!</headline>
-          <description>18h15 Chuva forte pela na região de Santa Rita do Passa Quatro sentido Casa Branca. Tem raios e ventos. Atinge municípios vizinhos. Tome cuidado!</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <urgency>Expected</urgency>
+          <severity>Severe</severity>
+          <certainty>Likely</certainty>
+          <onset>2026-11-29T03:19:30-03:00</onset>
+          <expires>2026-11-29T08:30:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Amazonas</senderName>
+          <headline>Defesa Civil:ALERTA RISCO ALTO: chuvas intensas. Chuva intensa pode causar alagamentos pontuais. Siga as orientacoes da defesa civil local.</headline>
+          <description>A análise da imagem de satélite GOES, no canal infravermelho, disponível no portal CIRA/NOAA, indica a presença de nuvens associadas a chuva intensa com possibilidade de pancadas de chuva de intensidade moderada a forte sobre o(s) referido(s) município(s). Também há chance de descargas elétricas e rajadas de vento, além do risco de alagamentos e enxurradas em áreas vulneráveis.</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Se houver vendaval, granizo ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>SÃO PAULO/SP</areaDesc>
-            <polygon>-21.851,-46.665 -21.852,-46.665 -21.852,-46.665 -21.852,-46.665 -21.853,-46.665 -21.855,-46.664 -21.857,-46.663 -21.966,-46.76 -21.997,-46.864 -22.017,-46.988 -21.971,-47.232 -21.928,-47.406 -21.864,-47.644 -21.78,-47.845 -21.63,-47.823 -21.484,-47.688 -21.479,-47.416 -21.409,-47.01 -21.409,-47.01 -21.409,-47.01 -21.41,-47.01 -21.41,-47.009 -21.41,-47.008 -21.41,-47.007 -21.41,-47.007 -21.415,-47.01 -21.415,-47.011 -21.416,-47.012 -21.417,-47.012 -21.418,-47.012 -21.419,-47.012 -21.421,-47.011 -21.422,-47.011 -21.422,-47.011 -21.422,-47.011 -21.422,-47.011 -21.421,-47.01 -21.42,-47.01 -21.42,-47.01 -21.421,-47.009 -21.421,-47.008 -21.42,-47.006 -21.42,-47.006 -21.421,-47.005 -21.421,-47.005 -21.42,-46.999 -21.421,-46.997 -21.421,-46.996 -21.422,-46.995 -21.422,-46.995 -21.422,-46.994 -21.423,-46
+            <areaDesc>AMAZONAS/AM</areaDesc>
+            <polygon>-3.077,-68.178 -3.077,-68.178 -3.077,-68.177 -3.076,-68.177 -3.076,-68.177 -3.076,-68.177 -3.075,-68.176 -3.075,-68.176 -3.075,-68.176 -3.074,-68.175 -3.074,-68.175 -3.074,-68.175 -3.074,-68.175 -3.073,-68.174 -3.073,-68.174 -3.073,-68.174 -3.072,-68.174 -3.072,-68.174 -3.072,-68.174 -3.071,-68.174 -3.071,-68.173 -3.071,-68.173 -3.07,-68.173 -3.07,-68.1

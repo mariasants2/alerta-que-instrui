@@ -1,9 +1,16 @@
 {
- "atualizado": "2026-11-29T09:13:27+00:00",
+ "atualizado": "2026-11-29T17:58:38+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "29/11/2026",
+   "c": "alerta",
+   "v": "Estadão",
+   "t": "São Paulo tem chuvas persistentes com risco de deslizamentos e inundações, alerta Defesa Civil",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdTdTa3Q3a3pLcmxLb2pnUkZMZkJoUW44TTN1dDBtMGhvcmFMOTRkMklacm9vR0VENVFLcTl2V1EySnlBWFFNUlBSYzVMVXpIdnhsUG10Yk1nT0JvRXRaRUFfZE81QW9FeXZuR2x0ZU5fS1E4RTRjU1NLUlpobjE1blhLdVVqcGZqcm04aWZTSjRLSXM2RGhWRm9xWUpfcDdaWWpoY05fZkM5ZjktSlBHaXMzZThJYXp4UVlJTFEyNUhydHNoUzhoTWpBVTR1TGYxNFhnUWx30gHWAUFVX3lxTE51N1NrdDdrektybEtvamdSRkxmQmhRbjhNM3V0MG0waG9yYUw5NGQySVpyb29HRUQ1UUtxOXZXUTJKeUFYUU1SUFJjNUxVekh2eGxQbXRiTWdPQm9FdFpFQV9kTzVBb0V5dm5HbHRlTl9LUThFNGNTU0tSWmhuMTVuWEt1VWpwZmpybThpZlNKNEtJczZEaFZGb3FZSl9wN1pZamhjTl9mQzlmOS1KUEdpczNlOElhenhRWUlMUTI1SHJ0c2hTOGhNakFVNHVMZjE0WGdRbHc?oc=5"
+  },
   {
    "d": "28/11/2026",
    "c": "chuva",
@@ -52,13 +59,6 @@
    "v": "Jovem Pan",
    "t": "Defesa Civil alerta para tempestades e risco de deslizamentos em SP neste sábado",
    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbk5LNTExSG55V0cwMUphNkpyOG5VNXdqdjBWRW9YdjVaeDl1c05oUzNEQWpiYkoxaERPSFRRMVN1SkJqVzIzYVF1Z2xZN1NmTDFwRmxlbnNld3BFbmZuZnF3Zjk2Q3hwUDlJZHdSX1lpTUI5SW9VZ3RJeksyZ3Etc0g3VkozN3ZKcFJpU1d2TTJtMUJ3Zmh3X0Q5eTM0UnFDcUNQbVVOaUtrTTJfQjNRNnBn?oc=5"
-  },
-  {
-   "d": "28/11/2026",
-   "c": "alerta",
-   "v": "UOL Notícias",
-   "t": "SP tem alerta para chuva forte, raios e granizo neste sábado",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOUdNWV9vQ0dPR0JUX3J2c0ZuTWtzbld6MGh5UzQ0V2RDTkk4bzBwOU9NRXp3M2RYeEduLXg1SV9id1JEOFZlR2xheDFwRTJ0S2dRcUtPZTBpekxZdlN0ejBkS2RiXzVqeEYzUmhYam93NU5qOE04RXhIQ3Z5a2pEbE1wYm1DdTRnRG9qMG1qZTE5YURORHZLWVd6TWthRlZBX0VmUXE2RS1zRHZoM0hzQw?oc=5"
   }
  ]
 }
