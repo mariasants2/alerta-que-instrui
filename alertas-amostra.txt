@@ -2,38 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-11-29T01:25:11Z</updated>
-  <dc:date>2026-11-29T01:25:11Z</dc:date>
+  <updated>2026-11-29T09:09:27Z</updated>
+  <dc:date>2026-11-29T09:09:27Z</dc:date>
   <entry>
-    <title>INCÊNDIO FLORESTAL - INCÊNDIOS EM ÁREAS NÃO PROTEGIDAS, COM REFLEXOS NA QUALIDADE DO AR</title>
+    <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>201001/2026</id>
-    <updated>2026-11-28T13:28:26Z</updated>
+    <id>201027/2026</id>
+    <updated>2026-11-28T21:15:10Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>201001/2026</identifier>
+        <identifier>201027/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-11-28T10:28:26-03:00</sent>
+        <sent>2026-11-28T18:15:10-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
         <scope>Public</scope>
         <info>
           <language>pt-BR</language>
-          <category>Fire</category>
-          <event>INCÊNDIO FLORESTAL - INCÊNDIOS EM ÁREAS NÃO PROTEGIDAS, COM REFLEXOS NA QUALIDADE DO AR</event>
+          <category>Met</category>
+          <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Expected</urgency>
-          <severity>Severe</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-11-28T10:28:26-03:00</onset>
-          <expires>2026-11-29T10:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Amazonas</senderName>
-          <headline>Defesa Civil:ALERTA RISCO ALTO: Qualidade do Ar. Evitar atividades e exercicios ao ar livre. Siga as orientacoes da defesa civil local.</headline>
-          <description>Na manhã do dia 28/11/2026, os sensores de qualidade do ar localizados no(s) referido(s) município(s) registrou concentrações de material particulado fino (MP2,5) acima 50 até 125 ¿g/m³ em 24h, qualificando o nível de qualidade do ar como RUIM a MUITO RUIM. Nesse limiar, alguns membros do público em geral podem sofrer efeitos na saúde e grupos sensíveis podem sofrer efeitos mais sérios</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Beba líquidos mesmo sem sede para proteger as vias aéreas. Evite trabalho pesado, atividades e exercícios ao ar livre. Umidifique o ambiente com umidificadores, bacias de água ou toalhas úmidas próximos à cama. O uso de máscaras do tipo ¿cirúrgica¿, pano, lenços ou bandanas podem reduzir a exposição às partículas grossas. Pessoas vulneráveis e doentes crônicos devem evitar exposição.</instruction>
+          <urgency>Immediate</urgency>
+          <severity>Moderate</severity>
+          <certainty>Observed</certainty>
+          <onset>2026-11-28T18:15:10-03:00</onset>
+          <expires>2026-11-28T20:15:00-03:00</expires>
+          <senderName>Defesa Civil Estadual De São Paulo</senderName>
+          <headline>Defesa Civil:18h15 Chuva forte pela na regiao de Santa Rita do Passa Quatro sentido Casa Branca. Tem raios e ventos. Atinge municipios vizinhos. Tome cuidado!</headline>
+          <description>18h15 Chuva forte pela na região de Santa Rita do Passa Quatro sentido Casa Branca. Tem raios e ventos. Atinge municípios vizinhos. Tome cuidado!</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>AMAZONAS/AM</areaDesc>
-            <polygon>-2.831,-57.454 -2.826,-57.463 -2.824,-57.465 -2.822,-57.468 -2.82,-57.47 -2.818,-57.473 -2.816,-57.476
+            <areaDesc>SÃO PAULO/SP</areaDesc>
+            <polygon>-21.851,-46.665 -21.852,-46.665 -21.852,-46.665 -21.852,-46.665 -21.853,-46.665 -21.855,-46.664 -21.857,-46.663 -21.966,-46.76 -21.997,-46.864 -22.017,-46.988 -21.971,-47.232 -21.928,-47.406 -21.864,-47.644 -21.78,-47.845 -21.63,-47.823 -21.484,-47.688 -21.479,-47.416 -21.409,-47.01 -21.409,-47.01 -21.409,-47.01 -21.41,-47.01 -21.41,-47.009 -21.41,-47.008 -21.41,-47.007 -21.41,-47.007 -21.415,-47.01 -21.415,-47.011 -21.416,-47.012 -21.417,-47.012 -21.418,-47.012 -21.419,-47.012 -21.421,-47.011 -21.422,-47.011 -21.422,-47.011 -21.422,-47.011 -21.422,-47.011 -21.421,-47.01 -21.42,-47.01 -21.42,-47.01 -21.421,-47.009 -21.421,-47.008 -21.42,-47.006 -21.42,-47.006 -21.421,-47.005 -21.421,-47.005 -21.42,-46.999 -21.421,-46.997 -21.421,-46.996 -21.422,-46.995 -21.422,-46.995 -21.422,-46.994 -21.423,-46
