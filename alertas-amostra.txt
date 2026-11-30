@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-11-29T23:57:19Z</updated>
-  <dc:date>2026-11-29T23:57:19Z</dc:date>
+  <updated>2026-11-30T07:51:48Z</updated>
+  <dc:date>2026-11-30T07:51:48Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>201083/2026</id>
-    <updated>2026-11-29T12:45:56Z</updated>
+    <id>201130/2026</id>
+    <updated>2026-11-29T19:51:30Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>201083/2026</identifier>
+        <identifier>201130/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-11-29T09:45:56-03:00</sent>
+        <sent>2026-11-29T16:51:30-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -27,13 +27,13 @@
           <responseType>Execute</responseType>
           <urgency>Immediate</urgency>
           <severity>Moderate</severity>
-          <certainty>Possible</certainty>
-          <onset>2026-11-29T09:45:56-03:00</onset>
-          <expires>2026-11-29T15:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Amazonas</senderName>
-          <headline>Defesa Civil:ALERTA RISCO MODERADO: chuva intensa.  Chuva intensa pode causar alagamentos pontuais. Siga as orientacoes da defesa civil local.</headline>
-          <description>Imagens de satélite mostram nebulosidade intensa próxima à região, com possibilidade de pancadas de chuva ao longo do dia, podendo ser mais fortes em alguns pontos. Há chance de raios e rajadas de vento associadas às áreas de maior instabilidade. As condições podem se alterar rapidamente, por isso é importante acompanhar as atualizações.</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Se houver vendaval, granizo ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
+          <certainty>Observed</certainty>
+          <onset>2026-11-29T16:51:30-03:00</onset>
+          <expires>2026-11-29T18:50:00-03:00</expires>
+          <senderName>Defesa Civil Estadual De São Paulo</senderName>
+          <headline>Defesa Civil:16h50 Chuva se espalhando pela regiao de Caiabu sentido Lins. Tem vento e raios. Atinge municipios vizinhos. Tenha cuidado.</headline>
+          <description>16h50 Chuva se espalhando pela região de Caiabu sentido Lins. Tem vento e raios. Atinge municípios vizinhos. Tenha cuidado.</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,26 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>AMAZONAS/AM</areaDesc>
-            <polygon>-8.042,-68.44 -8.042,-68.44 -8.042,-68.44 -8.042,-68.44 -8.042,-68.441 -8.042,-68.441 -8.042,-68.441 -8.042,-68.441 -8.042,-68.441 -8.042,-68.441 -8.041,-68.441 -8.041,-68.441 -8.041,-68.441 -8.042,-68.442 -8.042,-68.442 -8.042,-68.442 -8.042,-68.442 -8.042,-68.442 -8.042,-68.442 -8.042,-68.442 -8.042,-68.442 -8.043,-68.442 -8.043,-68.442 -8.043,-68.442 -8.043,-68.442 -8.043,-68.442 -8
+            <areaDesc>SÃO PAULO/SP</areaDesc>
+            <polygon>-21.839,-51.374 -22.022,-51.38 -22.101,-51.16 -22.096,-50.894 -22.083,-50.635 -22.035,-50.232 -21.969,-49.932 -21.892,-49.63 -21.767,-49.463 -21.535,-49.358 -21.42,-49.592 -21.464,-50.097 -21.533,-50.537 -21.617,-50.998 -21.676,-51.284 -21.839,-51.374</polygon>
+          </area>
+        </info>
+      </alert>
+    </content>
+  </entry>
+  <entry>
+    <title>CHUVAS INTENSAS</title>
+    <author>
+      <name />
+    </author>
+    <id>201131/2026</id>
+    <updated>2026-11-29T19:52:40Z</updated>
+    <content type="text/xml">
+      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>201131/2026</identifier>
+        <sender>CENAD-SEDEC</sender>
+        <sent>2026-11-29T16:52:40-03:00</sent>
+        <status>Actual</status>
+        <msgType>Alert</msgType>
+        <source>Defesa Civil</source>
+        <scope>

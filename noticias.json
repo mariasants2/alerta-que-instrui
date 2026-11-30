@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29T23:57:57+00:00",
+ "atualizado": "2026-11-30T07:54:17+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
@@ -19,25 +19,18 @@
    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdTdTa3Q3a3pLcmxLb2pnUkZMZkJoUW44TTN1dDBtMGhvcmFMOTRkMklacm9vR0VENVFLcTl2V1EySnlBWFFNUlBSYzVMVXpIdnhsUG10Yk1nT0JvRXRaRUFfZE81QW9FeXZuR2x0ZU5fS1E4RTRjU1NLUlpobjE1blhLdVVqcGZqcm04aWZTSjRLSXM2RGhWRm9xWUpfcDdaWWpoY05fZkM5ZjktSlBHaXMzZThJYXp4UVlJTFEyNUhydHNoUzhoTWpBVTR1TGYxNFhnUWx30gHWAUFVX3lxTE51N1NrdDdrektybEtvamdSRkxmQmhRbjhNM3V0MG0waG9yYUw5NGQySVpyb29HRUQ1UUtxOXZXUTJKeUFYUU1SUFJjNUxVekh2eGxQbXRiTWdPQm9FdFpFQV9kTzVBb0V5dm5HbHRlTl9LUThFNGNTU0tSWmhuMTVuWEt1VWpwZmpybThpZlNKNEtJczZEaFZGb3FZSl9wN1pZamhjTl9mQzlmOS1KUEdpczNlOElhenhRWUlMUTI1SHJ0c2hTOGhNakFVNHVMZjE0WGdRbHc?oc=5"
   },
   {
+   "d": "29/11/2026",
+   "c": "chuva",
+   "v": "Estadão",
+   "t": "Mãe e bebê morrem em deslizamento de terra no interior de SP",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWE14WW1CX2RRVTIyZ3hLVVlzaE1RQ2dGNDEzTWp3YUtDeDk3YXlZbmdUZWRNYWpuUTZJdnFLWVRvWERzaE12ZEllOThlaDBKYWh2OWY3N0Joei0zZnBHd0pKeDV3UVF5dWJkQm81X0s5aktTZXF0RVhlQTB4RW9wRXg5SDBTTFZSODhmTlB1TW9qVGxBUUQzMWY0aDItSW9vZC02V3lhZU5SN21heWpj?oc=5"
+  },
+  {
    "d": "28/11/2026",
    "c": "chuva",
    "v": "Jovem Pan",
    "t": "Inmet emite aviso de perigo para chuvas intensas em SP, MG e RJ",
    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeUI4Qlg0U2xzMldMVXdseXBOakVaaXB3VGZKY2FKWUo5bjJNaFRuYV8tR0EzTmlTQVlRakRmRElEUHMtWXl5UTdoVFNpY0pya3lmRm5mcGlFNTRRY3dDdDQ2NTl2LU1EU0lPUzBSX3F5U0FKNEQ4d3NmNE1KUzAzbWJQX2lJd1hQd0tJWVhvUmVoekxnMzJFN1Bn?oc=5"
-  },
-  {
-   "d": "28/11/2026",
-   "c": "arvore",
-   "v": "Band",
-   "t": "Cidade de SP tem chuva leve e sem previsão de temporal neste sábado, diz CGE",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWW1HYjhZWXhyZmd5MWlLR2dJUGdHaXM5b2JJVE5ta2R4b3RKZnlXQzZwNlJBM3JSZWduZHJFRzhoblcwd0t3VEhVcE5pMVhhQ1FoRkxaV0Z2VF9YcVFZVUEzMFd5M0M4X2dCT1NEYmllTFhEdFhKejBvM1R6bXFpRlZMaUdnR1JFSXRwRlZLeUtxb21zSGQ4QVJBMDVNblpIMWZtWkpleHc0d291eHkyTA?oc=5"
-  },
-  {
-   "d": "28/11/2026",
-   "c": "arvore",
-   "v": "band.com.br",
-   "t": "Cidade de SP tem chuva leve, sem previsão de temporal, diz CGE",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZGJtZldINm1aWHNVSWU4Q3lwOWFja19ucWxOcjhTcHk4aDJ2cjR6MU56SHpJV3M2dzhxQ2pIXzIwc3ZLQ0thbG4tTDB0S0RSNGJKQWdWOXVnRU1ybWFsX29iSGlMOWpBeG96djB4SEN3cllIWTBxQUpnVWtyTVFtajg1TWJ6bEEtLVJnVDNBZWU0NTVhYTBNcC1fdkZvcHZyNzQ0dGNmTzJqdGk2dzdlNnRHVQ?oc=5"
   },
   {
    "d": "28/11/2026",
@@ -59,6 +52,13 @@
    "v": "CNN Brasil",
    "t": "São Paulo está sob alerta para tempestades neste sábado (28)",
    "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQjlIdTdxV19wbm1hemdtRWdUZkpHOHpZc2lTcEhhNDBCX2NJb1ZCc3FvMHVaSlFTekk5UzJLQWZPY3FhMDh0M3hqME02elJVQmFTTDBUVlRNLTExMnVoMFJYZUpNTFRNRi1FdUdCWmk3Tk91RmxXYW5nU0NjeC05WUl6NVBmQTlVV3NpNmVaQzBVMTFCZUktWkp3THBFMlpDNVA5VG9XeEttVS16?oc=5"
+  },
+  {
+   "d": "28/11/2026",
+   "c": "alerta",
+   "v": "Jovem Pan",
+   "t": "Defesa Civil alerta para tempestades e risco de deslizamentos em SP neste sábado",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbk5LNTExSG55V0cwMUphNkpyOG5VNXdqdjBWRW9YdjVaeDl1c05oUzNEQWpiYkoxaERPSFRRMVN1SkJqVzIzYVF1Z2xZN1NmTDFwRmxlbnNld3BFbmZuZnF3Zjk2Q3hwUDlJZHdSX1lpTUI5SW9VZ3RJeksyZ3Etc0g3VkozN3ZKcFJpU1d2TTJtMUJ3Zmh3X0Q5eTM0UnFDcUNQbVVOaUtrTTJfQjNRNnBn?oc=5"
   }
  ]
 }
