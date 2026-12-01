@@ -2,38 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-11-30T20:55:08Z</updated>
-  <dc:date>2026-11-30T20:55:08Z</dc:date>
+  <updated>2026-12-01T09:42:41Z</updated>
+  <dc:date>2026-12-01T09:42:41Z</dc:date>
   <entry>
-    <title>CHUVAS INTENSAS</title>
+    <title>DESLIZAMENTOS</title>
     <author>
       <name />
     </author>
-    <id>201189/2026</id>
-    <updated>2026-11-30T09:54:00Z</updated>
+    <id>201382/2026</id>
+    <updated>2026-11-30T21:44:54Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>201189/2026</identifier>
+        <identifier>201382/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-11-30T06:54:00-03:00</sent>
+        <sent>2026-11-30T18:44:54-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
         <scope>Public</scope>
         <info>
           <language>pt-BR</language>
-          <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
+          <category>Geo</category>
+          <event>DESLIZAMENTOS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Severe</severity>
-          <certainty>Observed</certainty>
-          <onset>2026-11-30T06:54:00-03:00</onset>
-          <expires>2026-11-30T09:50:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Rio Grande do Sul</senderName>
-          <headline>Defesa Civil:RS: Alerta LARANJA. Condicao de ALERTA p/ chuva intensa. Risco ALTO de alagamentos. Val. ate 09h50. Mantenha-se seguro</headline>
-          <description>RS: Alerta LARANJA. Condicao de ALERTA p/ chuva intensa. Risco ALTO de alagamentos. Val. ate 09h50. Mantenha-se seguro</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 190 ou 193.</instruction>
+          <severity>Extreme</severity>
+          <certainty>Likely</certainty>
+          <onset>2026-11-30T18:44:54-03:00</onset>
+          <expires>2026-11-30T23:50:00-03:00</expires>
+          <senderName>Defesa Civil Estadual De São Paulo</senderName>
+          <headline>Defesa Civil:Chuva persistente em Sao Simao. Tem vento e raios. Atinge municipios vizinhos. Risco elevado para deslizamento de terra, redobre a atencao.</headline>
+          <description>Chuva persistente em São Simão. Tem vento e raios. Atinge municípios vizinhos. Risco elevado para deslizamento de terra, redobre a atenção.</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,8 +41,8 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>RIO GRANDE DO SUL/RS</areaDesc>
-            <polygon>-29.876,-53.051 -29.985,-53.039 -29.984,-52.692 -29.83,-52.702 -29.876,-53.051</polygon>
+            <areaDesc>SÃO PAULO/SP</areaDesc>
+            <polygon>-21.419,-47.828 -21.414,-47.735 -21.372,-47.662 -21.353,-47.612 -21.404,-47.548 -21.41,-47.508 -21.363,-47.451 -21.346,-47.414 -21.397,-47.385 -21.521,-47.435 -21.575,-47.457 -21.555,-47.604 -21.587,-47.623 -21.588,-47.65 -21.504,-47.667 -21.47,-47.725 -21.419,-47.828</polygon>
           </area>
         </info>
       </alert>
@@ -53,19 +53,13 @@
     <author>
       <name />
     </author>
-    <id>201190/2026</id>
-    <updated>2026-11-30T10:19:31Z</updated>
+    <id>201383/2026</id>
+    <updated>2026-11-30T21:46:00Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>201190/2026</identifier>
+        <identifier>201383/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-11-30T07:19:31-03:00</sent>
+        <sent>2026-11-30T18:46:00-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
-        <source>Defesa Civil</source>
-        <scope>Public</scope>
-        <info>
-          <language>pt-BR</language>
-          <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
-          <responseTyp
+        <sour
