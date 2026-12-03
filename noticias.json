@@ -1,64 +1,64 @@
 {
- "atualizado": "2026-12-02T07:19:55+00:00",
+ "atualizado": "2026-12-03T09:15:25+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
   {
-   "d": "01/12/2026",
-   "c": "chuva",
-   "v": "CNN Brasil",
-   "t": "Sobe para três o número de mortes pelas chuvas no interior de SP",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZnhxNWRwanVvb3QyLWVLb09KWnZoQUQ4TXlBaGNrb2Y1dWhTTFctMmNMNG1nQnd3Q0M0XzFyMXZzNnZieUJMcnRJbFA3bjdHWWRDQ1NwN1c0Wjk2cTVVS0RWQnRqOHdDNndfamdUNG8zTU1zVElMVlQzMHVwaFlZX3pDb2ZjRzNKcGcwa0pGZ0VrRWZsSG56ck5HU29TTFVKaWdKLTM5ZVg0eWd5VHpDUmxlS0Q?oc=5"
-  },
-  {
-   "d": "01/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "No interior de São Paulo, 3 pessoas morrem durante chuvas fortes que atingiram as cidades de Jaú e Lins",
-   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNOExlTGdQY0pYdDJtTTNPMV92NVNWQng4N25PLWZETmJuUDQzYXcwbTl0TnNCWjh0N2VfR0NjZVJCcUpSUllxYVVRV0J4MFRsMy1hZTg4aF9fY3g4THFjWXdUQjBtd1NqWHpYQXBBRVZtVWsyYnNYY2RuWG50X0toYmN2V1ZPLXVoUGZIYVBkTVBNYnhVNXhDRkwyemRxRFI5WEhtMmxEWDFuVnRPZ3drRU1vTXcxY25SY2VIYkpWdzRFeHVHQ1Z5eWNBYUFOZ3pieGRXMXFNZk9TSU1BSGdMZDJuelF0SUlzWUdnMDhHZ3RVd09TRThR0gGGAkFVX3lxTE1IZFhydERqZXlBV1o5cFZfdldoUm9CR2pmVldiSUhVemduN1FJT0xpNFdnbFkxb0VjRXdlOFZlSHpRc2I0OXhHOVdQX2x2RWxQbURtWENWb2VVYTJLUVFPTTJBbDRIVmFUcF9MRU1xREpxQ2ppYnFJZGFpd3hvcS0ybW9Wb0R0T2tlM0MxemN2YmxNU1MzR240eUJZWUxBYnZHaWRfdWxCN2I1QUlqQUI2Y01zeU9kVVh0Sy1INHpNZ2NKdmctZm0zZ2JYSWI0RUpKREV2aE5MaXJ6dHpuTnVHLTRHZ3Y4cElRRkJfbFdqS3h0ZWVKUGpaRjc1ZENtZ2pSRnZsaFE?oc=5"
-  },
-  {
-   "d": "01/12/2026",
+   "d": "02/12/2026",
    "c": "alerta",
-   "v": "Band",
-   "t": "Defesa Civil de SP emite alerta para temporais e granizo até domingo",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOE9OVzVBcHRwQjlfdWlzZFZsZklsX1dzcVcxUk1vbGxkcmcwYzNLMUhRWVd3SkRRaHVIQ2FDYzBjam9GYWNzQlV5czhPbEFnYi00SkJ6aFpVeUd1Mnl2aldzbXpnOHU0dnJBN19XRmpiSEd0eHd0QU9BV2ZmUWRpTnZoYTEyaUp3MG93OXMtR3hEVlNRTWYwYTlGYTNYbW13NTFhVGJuRQ?oc=5"
+   "v": "UOL Notícias",
+   "t": "SP entra em alerta para temporais, com risco de alagamentos até domingo (6)",
+   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTzZMTDBOTDlTSFZRV1VCMUVPY3NDcno3OHo4RFY5UElmOTB6cVluVnZrYVpINXloaUkwQVZHeVVKV29Nd25VT0NOSjVuWHNka0hTSWtNbDUxSXVYNklHM241VXlRUTE0T19Jb2poSE1mRGJrR0NLX1dkbzg1TWlkcU1MM016Z2VKTGdSM2tvZDc0ZngxYUZyV245c3ZlS2JOeHhoTk1pVkFpRVZLbVYxMGtuWFlQbWFVUWYwandNUFZTNS1oaDIzQ01taTY5QkwwVlN3TVJ0cjVRYTdraFpV?oc=5"
   },
   {
-   "d": "01/12/2026",
-   "c": "chuva",
-   "v": "folhadepatrocinio.com",
-   "t": "Chuva em Jaú e Lins: ao menos 3 mortes e 21 cidades em SP",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA0amlVeURzU2MwMVFqYm9neXE3X2QzNExjTHZPWV93RnhiVENjQjhiRklDT3lCZUlFUC1xTlhaZEktWG5TQTdaWjRENnJKeGpZdXBISld6MDBZSDgyVU0tdVJhMWxHTnliWUVB?oc=5"
+   "d": "02/12/2026",
+   "c": "alerta",
+   "v": "SBT News",
+   "t": "Defesa Civil emite alerta de tempestades em SP até domingo",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOci1DQjBQX2ctWmNscG1EakhHLWJETV9aYzdkQnlubl9TQXgzNXVuYnJ0cV9TRHd2c2M5UExaNDJ0dGNWQ2lmQ1JmWEg3cHljWC1XUWZhdUR2dFJ6TjFJaC1uaUVsWWpfcG1oNkxRMzJYZGZQYkp2S0JEcndYWVV3dHNBb29Zc1NWaHZ5T3dUX3JLaTVwX3Q4QnFSN2txUjZUbEE?oc=5"
   },
   {
-   "d": "01/12/2026",
-   "c": "chuva",
-   "v": "CNN Brasil",
-   "t": "Chuva forte deixa dois mortos e dois desaparecidos no interior de SP",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1RHV2k5V1ZmNFhjajNGZndEMU9BT2hRZjBzUUlmUG1UZWlQajJuVjZYMTVsNGo3TTUwSW1tbU81a1Z2Ynlic1NRZkRHYUhCdkdFQ2p6VUtCbXlneXpxVHlydkpHVUNMVFRVZWUtRTlGejZsZUZHNlhFT2VzaHNtZWdwQ1VUVlpZVDM4ekpaS1ZZRkdWWEdnMG9kdU1OZ3pPbzJ4SHFJVnJMMXhRWnkwbTEwc1dSNHd6cFE?oc=5"
+   "d": "02/12/2026",
+   "c": "alerta",
+   "v": "G1",
+   "t": "Defesa Civil de São Paulo emite alerta para previsão de chuva",
+   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeUJOMjFzMklWa2I0QXZJeUdMTC1iYV9FdlBDa3U3dWJRdG1ESExyTWVCV1ZMc2h4WTdlRWlrRGc3ZjRjRGN4UENKSUJ2UXktaXlJNC0xTmFYWnNnaTIxY0dma3pSMU42czRTam5vT3c5YTdfbjhPbTNrT1NCV01RMm1kVUIxalNvcjBMejJGQmx4UGp4TEJwMVpLekpWQWt0SkZKT09mZjgweUN1dW52SEs0cG1hbTg0dGpnWDVSal9ZekNlS1FzMHpjaHJXdGpBZERVRXhvNm8wR3U2QUxVS1NBUEVhc2h6SzY40gH6AUFVX3lxTFBUdlFEaF80cGw3TWRzdnBRNHpCVlFlVlhQRVR4V1R1QV90U3o0TUZ3cWNicmUxa2lTNXNjeXJQMXlNTG9JLWFUbzBmalBnWnNmRm1aTHNFdENkeTJEVjdYT1E4ZG56OVdfVWhnS0pEdVY0QjBtT0ZlNUNkME8yVjFQdGJuZ2FCWUtPTDhadU5JSG9wRUtnMnNJWV96b1FXeWRtR1hxNHJjRnZSUkJXLUFzcktGaHdNYzVxdlVzZnZ4RGdpcW5oQWwyMTRKa0x5QkZHVllicDU1cUk5RmtZbnBRcUYyN0wxSFVvRlpxY0hqY2dpZHFrSkpkUUE?oc=5"
   },
   {
-   "d": "01/12/2026",
-   "c": "chuva",
-   "v": "Folha de S.Paulo",
-   "t": "Chuva alaga vias, invade casas e moradores precisam ser resgatados de bote em Guarulhos",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeXIyT3MyS0FzeVdDREJSQjl1ekNPRkgza1hzQTQ3Z2Q0RmdpRFJYTmZsWUVWdmlwMzZOWkhOYVFmeVlpVHhCSHY4WDVtakYyQ0ZwNmxDSTZZZzZNOXZXVGxHdWh6OWNic0dMTXZEYnM0c2xObzh5SGlkQ3RCM0xwVnFVektuN1FEUGk5WnlPdDhiakVaM2Z4TlZVVzI1LVR0SWd0aHcwZlk0eTJvMEI2QXZheFprMUR1VHBzUEt4VzlfdHNab1JIRlNyWGZNV1dsM3RUYTFVWQ?oc=5"
+   "d": "02/12/2026",
+   "c": "alerta",
+   "v": "Agência Brasil",
+   "t": "SP está em alerta para chuvas até domingo, com risco de deslizamentos",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONzFYMWZkLUNHLV8xMTNrV2lSZFdwYW5WSFl4RlN2dTB6TkpJOUx6N1FCRnVnNkdyS1BGeWNjdUQ3UHpTd2lIT2tISmRHVXVOMTZJejJwLUI0Qk5PV2p3Sy10YlJWeHBLVDhlc040VUdvWXNmSjB6eEJPRHRZaGhoTHR1VG9NNWdHTU44NGIyNnhSUlNnSnRkdG9iWV9sTnVNVTcyeDBJTDR2b25rTFd2Rkh4U245MnZjR3h0dlVxMU1vSzhsblNkY09waw?oc=5"
   },
   {
-   "d": "01/12/2026",
+   "d": "02/12/2026",
    "c": "arvore",
-   "v": "Metrópoles",
-   "t": "Moradores de Guarulhos são resgatados com botes após temporal e alagamentos",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMVNfOEEwdzJzcExHM2VySVk2WV9vY3lEWXY2NkE0V19HdG1iQXRhN3oyRGwxSGxkeE5QbzFLMkZ5a3ZjMmJDUE5qNHllZEJyT042OGw5TWNJTG5SdVVPMDB5MUJJVlBtTmI2NTczRmVLdkNCZWRVNzZnbWM2dGU5ZGVGREJScFYxMEF6OEg4MWZ0aGRvSXBXSjVTNGh2cHN1akNtdGgzNmExUGY4QkhKS0ZR?oc=5"
+   "v": "Band",
+   "t": "Defesa Civil prevê temporal, granizo e ventos fortes na região de Limeira",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWlJpZXdHbGhDOGhhRzIybmlueWZaRzRBZjdNcUhwMjhiZFZPaFBHZEZWc01Wbnd0c29TcHFvYjBlcHMxSHhWZnFhektyeVR6aTMzeWtrMGlEUDZMQ3dGZEZsSXR6ak55Qld3SjNNS0MtazdaTWNIOEJOLU9fckZLUmZSVVNpaGsyNkhTMWZxTmo5Vi1oelc0bTRwa19GS3JCTmxHS0ZZa0k5WDR6?oc=5"
   },
   {
-   "d": "01/12/2026",
-   "c": "chuva",
-   "v": "CNN Brasil",
-   "t": "Chuvas interditam casas e deixam desalojados em SP",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXhHSTR2SWxfa1lIQ0hhek5ETlExOWU2cHZWVkE4U2xKSFJwc1dieTIxS094RGNsVlA2OVNNOXNQcTRycFJrNGNIaFZzM2VCTVRnTTN5WTJlSHdXNzFPWGZlcy1DUGJlc1hoX2RqdlVkNXVWSldjTUZUb2dSR1BpU0pEVWwwNi0tMXBjTUlwajF3M3RHeC15bm52ME9wWjQycTRicjdIbVBQYVpOSDZuajlR?oc=5"
+   "d": "02/12/2026",
+   "c": "arvore",
+   "v": "R7",
+   "t": "Árvore de mais de 50 anos cai sobre carro durante temporal em São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc195TDNhR21Kd0VXUmoyM1ViYnIzMjI0SmVUWnYxejhYWk4yLWNwNWdwNmJWa0VJeVdUSF9GTkRGV1hhYTZDb193bkNjRi1XYjgxMS1aaEdDelZHdnktcWRMNjBYN2l5N0FaY0NLVFQ0UXBYZV9EOGcwNW5FdEF3NkUwTUw3TGNHSXp4MUtjczNGekxkVXdVNXdWWkcxU1B3NG0xMFYta25saUh2S0hBTWpoNnZEOG1XMmdjLTlJcHI?oc=5"
+  },
+  {
+   "d": "02/12/2026",
+   "c": "arvore",
+   "v": "G1",
+   "t": "VÍDEO: chuva provoca quedas de árvores, alagamentos e interdições em Limeira; veja locais",
+   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPTkdseG9VdVpEUFBiWWxCb0FZVzFvNGZVblRfSFRBeW1fYVp3ZzA2LXN5aUM5QUUyUGI5YkJ5cnRYMFhiQ2xmRGZYZDllOWctbS1TWE92WU5Gb2tlaWE5U0Y5N2xmYWpMUWZ4VU56dVV4d0p6QmFLVkxtdFM1TElSRHRCU21aRFlEdjdJMHBUeTlnUzQ1LWlZZU9acURYdktDcFQwYnozSUZLbnBTYnBXXzEzcG01c3Ixd1NQcXR3QVRnZGQ0amhJUDc5Nkg3Z2Y2VThzX3prY1luZ0hvdDlrV2t3UV9hVGtlSU1kM1RQbmNmSDlTM0Zr0gH3AUFVX3lxTE9OR2x4b1V1WkRQUGJZbEJvQVlXMW80ZlVuVF9IVEF5bV9hWndnMDYtc3lpQzlBRTJQYjliQnlydFgwWGJDbGZEZlhkOWU5Zy1tLVNYT3ZZTkZva2VpYTlTRjk3bGZhakxRZnhVTnp1VXh3SnpCYUtWTG10UzVMSVJEdEJTbVpEWUR2N0kwcFR5OWdTNDUtaVllT1pxRFh2S0NwVDBiejNJRktucFNicFdfMTNwbTVzcjF3U1BxdHdBVGdkZDRqaElQNzk2SDdnZjZVOHNfemtjWW5nSG90OWtXa3dRX2FUa2VJTWQzVFBuY2ZIOVMzRms?oc=5"
+  },
+  {
+   "d": "02/12/2026",
+   "c": "alerta",
+   "v": "Estadão",
+   "t": "Chuva deixa três mortos na região de Bauru; Estado de SP segue em alerta para tempestade",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTBGNU1ZX2JtUHBFa0RVMExrSGljaWVXdTBfOGZHQkRwLUIxMjlydVk5bGt4WFNBeV9TTjdLdHJOZWF4aEVBNDFYT3JyMGk0aEtuTDJVRWZ4SFlGSmFIazYySWhmN3FsUzJ2UW1NWGdlNkxnZ1JHUG1jaHltd0paUkZEUHViaWVoWEdfUGlWOHpNZERlM2xzYjBaY0RmcmM5ZEk0UDFTVmdaNndTcU1KZjcyVFBYRTZNelE5ajM1VG54SVFGRmdJ0gHHAUFVX3lxTE41MEY1TVlfYm1QcEVrRFUwTGtIaWNpZVd1MF84ZkdCRHAtQjEyOXJ1WTlsa3hYU0F5X1NON0t0ck5lYXhoRUE0MVhPcnIwaTRoS25MMlVFZnhIWUZKYUhrNjJJaGY3cWxTMnZRbU1YZ2U2TGdnUkdQbWNoeW13SlpSRkRQdWJpZWhYR19QaVY4ek1kRGUzbHNiMFpjRGZyYzlkSTRQMVNWZ1o2d1NxTUpmNzJUUFhFNk16UTlqMzVUbnhJUUZGZ0k?oc=5"
   }
  ]
 }
