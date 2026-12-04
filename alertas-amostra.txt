@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-04T15:48:35Z</updated>
-  <dc:date>2026-12-04T15:48:35Z</dc:date>
+  <updated>2026-12-04T22:58:32Z</updated>
+  <dc:date>2026-12-04T22:58:32Z</dc:date>
   <entry>
-    <title>INUNDAÇÕES</title>
+    <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>202073/2026</id>
-    <updated>2026-12-04T04:01:00Z</updated>
+    <id>202079/2026</id>
+    <updated>2026-12-04T11:31:40Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202073/2026</identifier>
+        <identifier>202079/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-04T01:01:00-03:00</sent>
+        <sent>2026-12-04T08:31:40-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,18 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>INUNDAÇÕES</event>
+          <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Immediate</urgency>
-          <severity>Extreme</severity>
-          <certainty>Observed</certainty>
-          <onset>2026-12-04T01:01:00-03:00</onset>
-          <expires>2026-12-04T02:55:00-03:00</expires>
-          <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
-          <headline>Defesa Civil:Rio Gaviao em rapida elevacao. Risco de inundacao. Moradores ribeirinhos, evacuem imediatamente os imoveis e busquem locais seguros.</headline>
-          <description>Rio Gavião subindo rapidamente. População ribeirinha, evacue imediatamente os imóveis e busque locais elevados e seguros</description>
-          <instruction>Acompanhe o nível dos rios e córregos e os alertas da Defesa Civil. Se houver risco de inundação, prepare documentos, medicamentos e itens essenciais para uma possível saída. Não permaneça em áreas sujeitas à elevação das águas. Se a água começar a subir ou houver orientação de evacuação, saia imediatamente para um local seguro. Nunca atravesse áreas inundadas, a pé ou de veículo.</instruction>
+          <urgency>Expected</urgency>
+          <severity>Moderate</severity>
+          <certainty>Possible</certainty>
+          <onset>2026-12-04T08:31:40-03:00</onset>
+          <expires>2026-12-05T00:55:00-03:00</expires>
+          <senderName>Defesa Civil de Maracaju (MS)</senderName>
+          <headline>Defesa Civil:Alerta de PROBABILIDADE de Chuvas Intensas para Maracaju/MS. Favor observar a evolucao do tempo visualmente e caso necessario PROTEJA-SE</headline>
+          <description>alerta vigente até as 22:55hs do dia 04/12/2026. Chuva entre 20 e 30mm/h ou até 50mm/dia, ventos intensos (40-60km/h), e possibilidade de queda de granizo em algumas regiões. Baixo risco de corte de energia eletrica, estragos em plantações, queda de arvores e de alagamentos</description>
+          <instruction>Em caso de rajadas de vento: ( não se abrigue debaixo de árvores, placas de publicidade e torres de transmissão ). Evite o uso de aparelhos eletrônicos ligados a tomada.
+Obtenha mais informações junto a Defesa Civil ( 3454-4037  / 98466-2342 ) ou Corpo de Bombeiros ( 199 )</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +42,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Eugenópolis/MG</areaDesc>
-            <polygon>-20.861,-42.206 -20.861,-42.207 -20.861,-42.207 -20.861,-42.207 -20.861,-42.207 -20.861,-42.207 -20.86,-42.207 -20.86,-42.208 -20.86,-42.208 -20.86,-42.208 -20.86,-42.208 -20.859,-42.208 -20.859,-42.208 -20.859,-42.208 -20.859,-42.208 -20.858,-42.208 -20.858,-42.208 -20.858,-42.208 -20.858,-42.209 -20.857,-42.209 -20.857,-42.209 -20.857,-42.209 -20.857,-42.209 -20.856,-42.209 -20.856,-42.209 -20.856,-42.209 -20.856,-42.209 -20.855,-42.209 -20.855,-42.209 -20.855,-42.209 -20.855,-42.209 -20.854,-42.209 -20.854,-42.209 -20.854,-42.209 -20.854,-42.209 -20.854,-42.209 -20.854,-42.209 
+            <areaDesc>Maracaju/MS</areaDesc>
+            <polygon>-21.041,-55.282 -21.039,-55.281 -21.036,-55.279 -21.029,-55.277 -21.022,-55.276 -21.021,-55.276 -21.016,-55.275 -21.014,-55.275 -21.008,-55.272 -21.006,-55.272 -21.006,-55.277 -21.011,-55.282 -21.014,-55.285 -21.018,-55.29 -21.019,-55.291 -21.02,-55.292 -21.021,-55.293 -21.025,-55.296 -21.029,-55.298 -21.03,-55.299 -21.033,-55.3 -21.034,-55.301 -21.039,-55.303 -21.041,-55.305 -21.042,-55.307 -21.043,-55.309 -21.042,-55.31 -21.045,-55.314 -21.046,-55.317 -21.047,-55.32 -21.049,-55.324 -21.051,-55.326 -21.052,-55.328 -21.053,-55.331 -2
