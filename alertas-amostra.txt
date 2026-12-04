@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-03T09:11:04Z</updated>
-  <dc:date>2026-12-03T09:11:04Z</dc:date>
+  <updated>2026-12-04T06:53:36Z</updated>
+  <dc:date>2026-12-04T06:53:36Z</dc:date>
   <entry>
-    <title>CHUVAS INTENSAS</title>
+    <title>INUNDAÇÕES</title>
     <author>
       <name />
     </author>
-    <id>201856/2026</id>
-    <updated>2026-12-02T21:11:06Z</updated>
+    <id>202021/2026</id>
+    <updated>2026-12-03T18:54:01Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>201856/2026</identifier>
+        <identifier>202021/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-02T18:11:06-03:00</sent>
+        <sent>2026-12-03T15:54:01-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,16 +23,16 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
+          <event>INUNDAÇÕES</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
           <severity>Extreme</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-12-02T18:11:06-03:00</onset>
-          <expires>2026-12-02T23:30:00-03:00</expires>
-          <senderName>Defesa Civil Estadual De São Paulo</senderName>
-          <headline>Defesa Civil:Chuva se espalhando por Sao Jose do Rio Preto e Potirendaba. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Abrigue-se.</headline>
-          <description>Chuva forte se espalhando por São José do Rio Preto e Potirendaba. Tem raios, vento e condição para granizo. Atinge municípios vizinhos. Busque abrigo.</description>
+          <certainty>Observed</certainty>
+          <onset>2026-12-03T15:54:01-03:00</onset>
+          <expires>2026-12-03T17:50:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Rio de Janeiro</senderName>
+          <headline>Defesa Civil:DCRJ: Devido as fortes chuvas, ha risco de alagamentos/inundacoes no municipio de Cambuci. FIQUE ATENTO. Emergencia 193 e 199.</headline>
+          <description>Chuva persistente no município de Cambuci há risco de alagamentos/inundação. A Defesa Civil Estadual, em conjunto com a Municipal, orienta a população a tomar medidas preventivas.</description>
           <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
@@ -41,22 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>SÃO PAULO/SP</areaDesc>
-            <polygon>-20.786,-49.574 -20.739,-49.497 -20.69,-49.479 -20.699,-49.436 -20.711,-49.393 -20.66,-49.343 -20.687,-49.271 -20.819,-49.269 -20.87,-49.258 -20.945,-49.252 -21.024,-49.306 -21.136,-49.321 -21.186,-49.448 -21.138,-49.483 -21.029,-49.46 -20.988,-49.454 -20.947,-49.503 -20.973,-49.526 -20.923,-49.559 -20.86,-49.57 -20.786,-49.574</polygon>
-          </area>
-        </info>
-      </alert>
-    </content>
-  </entry>
-  <entry>
-    <title>CHUVAS INTENSAS</title>
-    <author>
-      <name />
-    </author>
-    <id>201857/2026</id>
-    <updated>2026-12-02T21:12:43Z</updated>
-    <content type="text/xml">
-      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>201857/2026</identifier>
-        <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-02T18:12:43-03:00</sent>
+            <areaDesc>Cambuci/RJ</areaDesc>
+            <polygon>-21.327,-41.813 -21.326,-41.815 -21.327,-41.816 -21.327,-41.816 -21.327,-41.817 -21.327,-41.817 -21.327,-41.818 -21.327,-41.818 -21.328,-41.818 -21.328,-41.819 -21.329,-41.819 -21.329,-41.82 -21.329,-41.82 -21.33,-41.821 -21.33,-41.822 -21.33,-41.823 -21.33,-41.823 -21.33,-41.824 -21.331,-41.825 -21.331,-41.825 -21.332,-41.825 -21.333,-41.825 -21.333,-41.826 -21.334,-41.826 -21.335,-41.827 -21.336,-41.828 -21.337,-41.829 -21.338,-41.829 -21.338,-41.831 -21.338,-41.832 -21.338,-41.832 -21.338,-41.833 -21.338,-41.834 -21.338,-41.835 -21.338,-41.836 -21.338,-41.837 -21.339,-41.838 -21.34,-41.839 -21.34,-41.841 -21.341,-41.841 -21.342,-41.842 -21.342,-41.843 -21.343,-41.844 -21.343,-41.845 -21.343,-41.845 -21.342,-41.846 -21.343,-41.847 -21.343,-41.847 -21.343,-41.848 -21.343,-41.85 -21.344,-4
