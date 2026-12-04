@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-04T06:53:36Z</updated>
-  <dc:date>2026-12-04T06:53:36Z</dc:date>
+  <updated>2026-12-04T15:48:35Z</updated>
+  <dc:date>2026-12-04T15:48:35Z</dc:date>
   <entry>
     <title>INUNDAÇÕES</title>
     <author>
       <name />
     </author>
-    <id>202021/2026</id>
-    <updated>2026-12-03T18:54:01Z</updated>
+    <id>202073/2026</id>
+    <updated>2026-12-04T04:01:00Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202021/2026</identifier>
+        <identifier>202073/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-03T15:54:01-03:00</sent>
+        <sent>2026-12-04T01:01:00-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -25,15 +25,15 @@
           <category>Met</category>
           <event>INUNDAÇÕES</event>
           <responseType>Execute</responseType>
-          <urgency>Expected</urgency>
+          <urgency>Immediate</urgency>
           <severity>Extreme</severity>
           <certainty>Observed</certainty>
-          <onset>2026-12-03T15:54:01-03:00</onset>
-          <expires>2026-12-03T17:50:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Rio de Janeiro</senderName>
-          <headline>Defesa Civil:DCRJ: Devido as fortes chuvas, ha risco de alagamentos/inundacoes no municipio de Cambuci. FIQUE ATENTO. Emergencia 193 e 199.</headline>
-          <description>Chuva persistente no município de Cambuci há risco de alagamentos/inundação. A Defesa Civil Estadual, em conjunto com a Municipal, orienta a população a tomar medidas preventivas.</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <onset>2026-12-04T01:01:00-03:00</onset>
+          <expires>2026-12-04T02:55:00-03:00</expires>
+          <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
+          <headline>Defesa Civil:Rio Gaviao em rapida elevacao. Risco de inundacao. Moradores ribeirinhos, evacuem imediatamente os imoveis e busquem locais seguros.</headline>
+          <description>Rio Gavião subindo rapidamente. População ribeirinha, evacue imediatamente os imóveis e busque locais elevados e seguros</description>
+          <instruction>Acompanhe o nível dos rios e córregos e os alertas da Defesa Civil. Se houver risco de inundação, prepare documentos, medicamentos e itens essenciais para uma possível saída. Não permaneça em áreas sujeitas à elevação das águas. Se a água começar a subir ou houver orientação de evacuação, saia imediatamente para um local seguro. Nunca atravesse áreas inundadas, a pé ou de veículo.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Cambuci/RJ</areaDesc>
-            <polygon>-21.327,-41.813 -21.326,-41.815 -21.327,-41.816 -21.327,-41.816 -21.327,-41.817 -21.327,-41.817 -21.327,-41.818 -21.327,-41.818 -21.328,-41.818 -21.328,-41.819 -21.329,-41.819 -21.329,-41.82 -21.329,-41.82 -21.33,-41.821 -21.33,-41.822 -21.33,-41.823 -21.33,-41.823 -21.33,-41.824 -21.331,-41.825 -21.331,-41.825 -21.332,-41.825 -21.333,-41.825 -21.333,-41.826 -21.334,-41.826 -21.335,-41.827 -21.336,-41.828 -21.337,-41.829 -21.338,-41.829 -21.338,-41.831 -21.338,-41.832 -21.338,-41.832 -21.338,-41.833 -21.338,-41.834 -21.338,-41.835 -21.338,-41.836 -21.338,-41.837 -21.339,-41.838 -21.34,-41.839 -21.34,-41.841 -21.341,-41.841 -21.342,-41.842 -21.342,-41.843 -21.343,-41.844 -21.343,-41.845 -21.343,-41.845 -21.342,-41.846 -21.343,-41.847 -21.343,-41.847 -21.343,-41.848 -21.343,-41.85 -21.344,-4
+            <areaDesc>Eugenópolis/MG</areaDesc>
+            <polygon>-20.861,-42.206 -20.861,-42.207 -20.861,-42.207 -20.861,-42.207 -20.861,-42.207 -20.861,-42.207 -20.86,-42.207 -20.86,-42.208 -20.86,-42.208 -20.86,-42.208 -20.86,-42.208 -20.859,-42.208 -20.859,-42.208 -20.859,-42.208 -20.859,-42.208 -20.858,-42.208 -20.858,-42.208 -20.858,-42.208 -20.858,-42.209 -20.857,-42.209 -20.857,-42.209 -20.857,-42.209 -20.857,-42.209 -20.856,-42.209 -20.856,-42.209 -20.856,-42.209 -20.856,-42.209 -20.855,-42.209 -20.855,-42.209 -20.855,-42.209 -20.855,-42.209 -20.854,-42.209 -20.854,-42.209 -20.854,-42.209 -20.854,-42.209 -20.854,-42.209 -20.854,-42.209 

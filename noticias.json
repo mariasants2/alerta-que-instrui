@@ -1,9 +1,16 @@
 {
- "atualizado": "2026-12-04T06:58:37+00:00",
+ "atualizado": "2026-12-04T15:50:12+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "03/12/2026",
+   "c": "alerta",
+   "v": "Band",
+   "t": "Defesa Civil mantém alerta laranja para chuva em grande parte de SP",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOb25Oc1hyelR5dE1HZGxmb2lCMUxqQklxRWRrNXFnd3AzT3hfV2tKS3JlMTNSRl93RUlmellkdG1BSTA0bFFzeVg5U1hMa2FhcXg3X0pCVXpqUGlTcUJDZU1BOXU2Y05oaXEtOHFqTlp0MXl2cUl3NUdrUW1ZSWFqcm45LWVTcVU3SDNGVm03Zm9OOTBCY2tOcFhxMHUzOWRuOVRfdmlR?oc=5"
+  },
   {
    "d": "03/12/2026",
    "c": "alerta",
@@ -23,14 +30,7 @@
    "c": "arvore",
    "v": "R7",
    "t": "Temporal causa estragos em cidades do interior de São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPSkFhWWtwRS0xRy1Ud3BZVGttcVVwUWZ1MW5VbXNIbEFNVENLYmtrRUVpMkJONFZNV05ZdlBjNG1JbkNRZzQ2d1RPN3dNT2xVZ2dFTnl2aHVJY1NJTHhtcFZwUWlkZXNUbm12YUhpSTZFR0hYTjlMZWstNjQ5d2toV0l6WUpldG5WR0l1SEktTE51YzQtbzEwYWtMOGtTTG56RkdGYkxMdEVtWVpHd2dDTTRTbHJObmk0WWdwQWJiS0FqeTdkWXM5eEJjWTB1anRS?oc=5"
-  },
-  {
-   "d": "02/12/2026",
-   "c": "alerta",
-   "v": "UOL Notícias",
-   "t": "SP entra em alerta para temporais, com risco de alagamentos até domingo (6)",
-   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTzZMTDBOTDlTSFZRV1VCMUVPY3NDcno3OHo4RFY5UElmOTB6cVluVnZrYVpINXloaUkwQVZHeVVKV29Nd25VT0NOSjVuWHNka0hTSWtNbDUxSXVYNklHM241VXlRUTE0T19Jb2poSE1mRGJrR0NLX1dkbzg1TWlkcU1MM016Z2VKTGdSM2tvZDc0ZngxYUZyV245c3ZlS2JOeHhoTk1pVkFpRVZLbVYxMGtuWFlQbWFVUWYwandNUFZTNS1oaDIzQ01taTY5QkwwVlN3TVJ0cjVRYTdraFpV?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMFVNOTNKejQ3SnB5WjN1WUVCUklaRWpzUjdzanB3YWNobDloQ1c3NUx4ektWdldOUlYzRXA4SlNlR0VfUngzZ0lnaEV6eUVmX0xtN1puRWpnS1JENnN2TVAzRUtLblg3T3JnbHpYZVhRSXQ0RzZ2RVhpSXlDM2RaVlNyQjRBYVltTGVKelhHeHBvc0J5MDhJV1F6Z1ItVHdNZ0o3ZW1DRkVJakZJTXc?oc=5"
   },
   {
    "d": "02/12/2026",
@@ -38,6 +38,13 @@
    "v": "SBT News",
    "t": "Defesa Civil emite alerta de tempestades em SP até domingo",
    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOci1DQjBQX2ctWmNscG1EakhHLWJETV9aYzdkQnlubl9TQXgzNXVuYnJ0cV9TRHd2c2M5UExaNDJ0dGNWQ2lmQ1JmWEg3cHljWC1XUWZhdUR2dFJ6TjFJaC1uaUVsWWpfcG1oNkxRMzJYZGZQYkp2S0JEcndYWVV3dHNBb29Zc1NWaHZ5T3dUX3JLaTVwX3Q4QnFSN2txUjZUbEE?oc=5"
+  },
+  {
+   "d": "02/12/2026",
+   "c": "alerta",
+   "v": "G1",
+   "t": "Inmet e Defesa Civil emitem alerta de temporal para cidades das regiões dos Lagos, Serrana, Norte e Noroeste do RJ",
+   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOUlpSTJneTZJZWh3WEZLTmdXWnJXV0lvYjZsUlUxZnBrTVdFOUVMSFF6RjN3RDdOeWZhOTkzVHFHWk5LSEZBZWIxM2RrM0IyV0FfODNUUjFjdFdKRG5MMllHQlBaQ19STVRqRVhKcTVFcHU1ZXVUaTRrMXp5bEpXZF9HeGRPUzNvOTVWUlFLR0ROVzdnSGVndlVIbk1NbGRTd0NnRW5LVllHMUVmNW51aVRuZ2w1ZkxRTG41QmJhN3IyWEhRdGlWb1o1QWxSWklmVnpiX0ZXZFIxNFV1Vl9VanlYdldsSFktSFQ0WWRPSnRrZTRMcE42TFN2Z01Fa1Vk0gGPAkFVX3lxTE1LNVhGbmZKWDVzX1ZQaU4zeEZPRjlkRXh5RkdyWUZkTmZDSEZoaVRJbm1la3Z4Y3g4enZzaHBoVzljZm9qb0pBdWlBUTNnOEdTc2V5UDQ0RUs3Q0dIVHg2S0NIMGxVdW56dlM3LVQ5MVhmbFJBdVJQV0V0YkVZT21fV0VzV3FIRjdCVU5zQTVPaUNocDlTZmtqQy15ckR2MjJpUGIyLW4wdlZIZTV2Tl9iOS0zTmZaSXRjeFB6QkxXOTVSbmZGaGZld3Q4ZW9ybmpzV3gtVUpvbUFLUGdoR2Z4alVQbHp2akdMa1JKYmxlem5pYnhmRUVwWU5wamc5cHJoNlIzc0F0UVYyVzVUalU?oc=5"
   },
   {
    "d": "02/12/2026",
@@ -52,13 +59,6 @@
    "v": "Agência Brasil",
    "t": "SP está em alerta para chuvas até domingo, com risco de deslizamentos",
    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONzFYMWZkLUNHLV8xMTNrV2lSZFdwYW5WSFl4RlN2dTB6TkpJOUx6N1FCRnVnNkdyS1BGeWNjdUQ3UHpTd2lIT2tISmRHVXVOMTZJejJwLUI0Qk5PV2p3Sy10YlJWeHBLVDhlc040VUdvWXNmSjB6eEJPRHRZaGhoTHR1VG9NNWdHTU44NGIyNnhSUlNnSnRkdG9iWV9sTnVNVTcyeDBJTDR2b25rTFd2Rkh4U245MnZjR3h0dlVxMU1vSzhsblNkY09waw?oc=5"
-  },
-  {
-   "d": "02/12/2026",
-   "c": "arvore",
-   "v": "Band",
-   "t": "Defesa Civil prevê temporal, granizo e ventos fortes na região de Limeira",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWlJpZXdHbGhDOGhhRzIybmlueWZaRzRBZjdNcUhwMjhiZFZPaFBHZEZWc01Wbnd0c29TcHFvYjBlcHMxSHhWZnFhektyeVR6aTMzeWtrMGlEUDZMQ3dGZEZsSXR6ak55Qld3SjNNS0MtazdaTWNIOEJOLU9fckZLUmZSVVNpaGsyNkhTMWZxTmo5Vi1oelc0bTRwa19GS3JCTmxHS0ZZa0k5WDR6?oc=5"
   }
  ]
 }
