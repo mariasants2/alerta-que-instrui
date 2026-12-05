@@ -1,9 +1,16 @@
 {
- "atualizado": "2026-12-04T23:01:47+00:00",
+ "atualizado": "2026-12-05T04:16:43+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "04/12/2026",
+   "c": "calor",
+   "v": "G1",
+   "t": "Fim de semana terá temperaturas amenas e chuva persistente no interior de SP; veja previsão",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRG5yNXhJVmMyemFiZ2tCSEViTjh4eGpqUW9RRjJPYk1GcDR2VGUybUo3Y3E4eVF0VDh4ZTdlN3hWMWJGcUFqcmNaUlg2b1Awc0RrZllmclVrNjEwTHBLd2ZMS3QyMFFQNlVfUFB1MHhIZFJsQ1h4QkNINXczM2dDVlFkTlFwZmV6UG9Pd0FsX1Q4Rm9oZ3pQRzJvcGJSZkRnMUFBamlldzI2NWxZYkhoaDM4Q09XbHFFZW9uek56UFNncVVtN0h4RHRHMnM2RWRISFNKVkJpYXdEVXN1S3ZidGx2b0hzdUlDbkkwSdIB-wFBVV95cUxOWmlfcnI3SlV1Rk9XUUhoUE9Yd3NFSU9XRnAxdUpYeGhmNE00TURzWFE3TTl6V3hWUzdWSGY2SUxDWml4RUpObTZwcllueHIzRFpTQ21ENDVnU0t6YmVBWmZnS1dZb1h6OEI1Slg1MGdSQ0h4RXg1UTUtNnBkc0lON2RsSExJMmhTd3VJcVZUOVc0TDg2SmZSZjNnMmJOcDNST2MyMDd1Z29rX0RjM2V5cXhzblc5N0JxRmVNWkVYdFBJZDFqd051bmdWcVBWLW51T3pLZ2Y0LTJwa245dzY2MjJpM1V3LXRlOHNacm92ZE0wdFhvZGNJbk9wMA?oc=5"
+  },
   {
    "d": "03/12/2026",
    "c": "alerta",
@@ -52,13 +59,6 @@
    "v": "G1",
    "t": "Defesa Civil de São Paulo emite alerta para previsão de chuva",
    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPeUJOMjFzMklWa2I0QXZJeUdMTC1iYV9FdlBDa3U3dWJRdG1ESExyTWVCV1ZMc2h4WTdlRWlrRGc3ZjRjRGN4UENKSUJ2UXktaXlJNC0xTmFYWnNnaTIxY0dma3pSMU42czRTam5vT3c5YTdfbjhPbTNrT1NCV01RMm1kVUIxalNvcjBMejJGQmx4UGp4TEJwMVpLekpWQWt0SkZKT09mZjgweUN1dW52SEs0cG1hbTg0dGpnWDVSal9ZekNlS1FzMHpjaHJXdGpBZERVRXhvNm8wR3U2QUxVS1NBUEVhc2h6SzY40gH6AUFVX3lxTFBUdlFEaF80cGw3TWRzdnBRNHpCVlFlVlhQRVR4V1R1QV90U3o0TUZ3cWNicmUxa2lTNXNjeXJQMXlNTG9JLWFUbzBmalBnWnNmRm1aTHNFdENkeTJEVjdYT1E4ZG56OVdfVWhnS0pEdVY0QjBtT0ZlNUNkME8yVjFQdGJuZ2FCWUtPTDhadU5JSG9wRUtnMnNJWV96b1FXeWRtR1hxNHJjRnZSUkJXLUFzcktGaHdNYzVxdlVzZnZ4RGdpcW5oQWwyMTRKa0x5QkZHVllicDU1cUk5RmtZbnBRcUYyN0wxSFVvRlpxY0hqY2dpZHFrSkpkUUE?oc=5"
-  },
-  {
-   "d": "02/12/2026",
-   "c": "alerta",
-   "v": "Agência Brasil",
-   "t": "SP está em alerta para chuvas até domingo, com risco de deslizamentos",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONzFYMWZkLUNHLV8xMTNrV2lSZFdwYW5WSFl4RlN2dTB6TkpJOUx6N1FCRnVnNkdyS1BGeWNjdUQ3UHpTd2lIT2tISmRHVXVOMTZJejJwLUI0Qk5PV2p3Sy10YlJWeHBLVDhlc040VUdvWXNmSjB6eEJPRHRZaGhoTHR1VG9NNWdHTU44NGIyNnhSUlNnSnRkdG9iWV9sTnVNVTcyeDBJTDR2b25rTFd2Rkh4U245MnZjR3h0dlVxMU1vSzhsblNkY09waw?oc=5"
   }
  ]
 }

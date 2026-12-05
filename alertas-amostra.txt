@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-04T22:58:32Z</updated>
-  <dc:date>2026-12-04T22:58:32Z</dc:date>
+  <updated>2026-12-05T04:13:45Z</updated>
+  <dc:date>2026-12-05T04:13:45Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>202079/2026</id>
-    <updated>2026-12-04T11:31:40Z</updated>
+    <id>202097/2026</id>
+    <updated>2026-12-04T16:35:51Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202079/2026</identifier>
+        <identifier>202097/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-04T08:31:40-03:00</sent>
+        <sent>2026-12-04T13:35:51-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -26,15 +26,14 @@
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Moderate</severity>
-          <certainty>Possible</certainty>
-          <onset>2026-12-04T08:31:40-03:00</onset>
-          <expires>2026-12-05T00:55:00-03:00</expires>
-          <senderName>Defesa Civil de Maracaju (MS)</senderName>
-          <headline>Defesa Civil:Alerta de PROBABILIDADE de Chuvas Intensas para Maracaju/MS. Favor observar a evolucao do tempo visualmente e caso necessario PROTEJA-SE</headline>
-          <description>alerta vigente até as 22:55hs do dia 04/12/2026. Chuva entre 20 e 30mm/h ou até 50mm/dia, ventos intensos (40-60km/h), e possibilidade de queda de granizo em algumas regiões. Baixo risco de corte de energia eletrica, estragos em plantações, queda de arvores e de alagamentos</description>
-          <instruction>Em caso de rajadas de vento: ( não se abrigue debaixo de árvores, placas de publicidade e torres de transmissão ). Evite o uso de aparelhos eletrônicos ligados a tomada.
-Obtenha mais informações junto a Defesa Civil ( 3454-4037  / 98466-2342 ) ou Corpo de Bombeiros ( 199 )</instruction>
+          <severity>Severe</severity>
+          <certainty>Likely</certainty>
+          <onset>2026-12-04T13:35:51-03:00</onset>
+          <expires>2026-12-04T16:30:00-03:00</expires>
+          <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
+          <headline>Defesa Civil:Alerta de Tempestade com rajadas de vento e chuva moderada a forte. Proteja-se!</headline>
+          <description>Alerta de Tempestade com rajadas de vento e chuva moderada a forte. Proteja-se!</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -42,5 +41,5 @@ Obtenha mais informações junto a Defesa Civil ( 3454-4037  / 98466-2342 ) ou C
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Maracaju/MS</areaDesc>
-            <polygon>-21.041,-55.282 -21.039,-55.281 -21.036,-55.279 -21.029,-55.277 -21.022,-55.276 -21.021,-55.276 -21.016,-55.275 -21.014,-55.275 -21.008,-55.272 -21.006,-55.272 -21.006,-55.277 -21.011,-55.282 -21.014,-55.285 -21.018,-55.29 -21.019,-55.291 -21.02,-55.292 -21.021,-55.293 -21.025,-55.296 -21.029,-55.298 -21.03,-55.299 -21.033,-55.3 -21.034,-55.301 -21.039,-55.303 -21.041,-55.305 -21.042,-55.307 -21.043,-55.309 -21.042,-55.31 -21.045,-55.314 -21.046,-55.317 -21.047,-55.32 -21.049,-55.324 -21.051,-55.326 -21.052,-55.328 -21.053,-55.331 -2
+            <areaDesc>MINAS GERAIS/MG</areaDesc>
+            <polygon>-18.506,-44.179 -18.528,-44.211 -18.53,-44.173 -18.564,-44.179 -18.591,-44.245 -18.609,-44.246 -18.615,-44.275 -18.603,-44.28 -18.604,-44.316 -18.617,-44.321 -18.623,-44.373 -18.634,-44.37 -18.642,-44.379 -18.726,-44.37 -18.748,-44.391 -18.788,-44.391 -18.814,-44.375 -18.879,-44.375 -18.895,-44.365 -18.903,-44.381 -18.917,-44.379 -18.962,-44.41 -18.964,-44.396 -18.939,-44.389 -18.924,-44.367 -18.903,-44.357 -18.887,-44.311 -18.873,-44.311 -18.854,-44.284 -18.82,-44.267 -18.809,-44.299 -18.797,-44.247 -18.745,-44.203 -18.764,-44.159 -18.784,-44.157 -18.791,-44.141 -18.804,-44.152 -18.816,-44.146 -18.81,-44.128 -18.828,-44.141 -18.837,-44.109 -18.848,-44.113 -18.842,-44.138 -18.857,-44.135 -18.849,-44.106 -18.858,-44.102 -18.862,-44.124 -18.87,-44.115 -18.879,-44.132 -18.894,-44.138 -18.895,-44.092 -18.908,-44.114 -18.919,-44.112 -18.911,-44.102 -18.916,-44.074 -18.926,-44.087 -18.919,-44.1 -18.935,-44.099 -18.957,-44.153 -18
