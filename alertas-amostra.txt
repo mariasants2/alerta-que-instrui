@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-05T13:26:37Z</updated>
-  <dc:date>2026-12-05T13:26:37Z</dc:date>
+  <updated>2026-12-05T21:24:34Z</updated>
+  <dc:date>2026-12-05T21:24:34Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>202135/2026</id>
-    <updated>2026-12-05T02:01:15Z</updated>
+    <id>202142/2026</id>
+    <updated>2026-12-05T10:30:31Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202135/2026</identifier>
+        <identifier>202142/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-04T23:01:15-03:00</sent>
+        <sent>2026-12-05T07:30:31-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -28,12 +28,12 @@
           <urgency>Expected</urgency>
           <severity>Severe</severity>
           <certainty>Likely</certainty>
-          <onset>2026-12-04T23:01:15-03:00</onset>
-          <expires>2026-12-05T00:55:00-03:00</expires>
-          <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
-          <headline>Defesa Civil:Alerta de chuvas intensas com risco de alagamentos, enxurradas e deslizamentos. Evite areas alagadas e encostas. Procure local seguro!</headline>
-          <description>Alerta de chuvas intensas com risco de alagamentos, enxurradas e deslizamentos. Evite áreas alagadas e encostas. Procure local seguro!</description>
-          <instruction>Durante chuvas intensas, evite áreas sujeitas a alagamentos, inundações, enxurradas e deslizamentos. Não atravesse ruas alagadas ou correntezas, mesmo de veículo. Afaste-se das margens de rios, córregos e encostas. Fique atento a rachaduras nas paredes, trincas no solo e inclinação de árvores ou postes. Ao perceber sinais de perigo, saia imediatamente do imóvel e procure um local seguro. Siga as orientações da Defesa Civil. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <onset>2026-12-05T07:30:31-03:00</onset>
+          <expires>2026-12-05T11:10:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Amazonas</senderName>
+          <headline>Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Chuva intensa pode causar alagamentos pontuais. Siga as orientacoes da defesa civil local.</headline>
+          <description>Imagens de satélite indicam núcleos de nuvens convectivas bem desenvolvidos próximos à região, associados a chuva forte. Há risco elevado de raios, rajadas de vento intensas e alagamentos, especialmente em áreas mais baixas ou próximas a cursos d'água, que podem sofrer elevação rápida do nível.</description>
+          <instruction>Siga as orientações da defesa civil local. Se houver vendaval, granizo ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Cabeceira Grande/MG, Unaí/MG</areaDesc>
-            <polygon>-16.203,-47.328 -16.203,-47.328 -16.203,-47.328 -16.203,-47.328 -16.203,-47.328 -16.201,-47.331 -16.196,-47.331 -16.195,-47.329 -16.195,-47.329 -16.195,-47.329 -16.194,-47.329 -16.193,-47.331 -16.188,-47.33 -16.187,-47.33 -16.187,-47.33 -16.184,-47.329 -16.184,-47.329 -16.184,-47.329 -16.184,-47.33 -16.171,-47.329 -16.164,-47.339 -16.164,-47.339 -16.163,-47.34 -16.163,-47.341 -16.163,-47.341 -16.162,-47.343 -16.159,-47.342 -16.159,-47.34 -16.158,-47.34 -16.158,-
+            <areaDesc>AMAZONAS/AM</areaDesc>
+            <polygon>-3.077,-68.178 -3.077,-68.178 -3.077,-68.177 -3.076,-68.177 -3.076,-68.177 -3.076,-68.177 -3.075,-68.176 -3.075,-68.176 -3.075,-68.176 -3.074,-68.175 -3.074,-68.175 -3.074,-68.175 -3.074,-68.175 -3.073,-68.174 -3.073,-68.174 -3.073,-68.174 -3.072,-68.174 -3.072,-68.174 -3.072,-68.174 -3.071,-68.174 -3.071,-68.173 -3.071,-68.173 -3.07,-68.173 -3.07,-68.173 -3.07,-68.173 -3.069,-68.173 -3.069,-68.173 -3.069,-68.173 -3.069,-68.173 -3.068,-68.173 -3.068,-68.173 -3.068,-68.173 -3
