@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-05T04:13:45Z</updated>
-  <dc:date>2026-12-05T04:13:45Z</dc:date>
+  <updated>2026-12-05T13:26:37Z</updated>
+  <dc:date>2026-12-05T13:26:37Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>202097/2026</id>
-    <updated>2026-12-04T16:35:51Z</updated>
+    <id>202135/2026</id>
+    <updated>2026-12-05T02:01:15Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202097/2026</identifier>
+        <identifier>202135/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-04T13:35:51-03:00</sent>
+        <sent>2026-12-04T23:01:15-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -28,12 +28,12 @@
           <urgency>Expected</urgency>
           <severity>Severe</severity>
           <certainty>Likely</certainty>
-          <onset>2026-12-04T13:35:51-03:00</onset>
-          <expires>2026-12-04T16:30:00-03:00</expires>
+          <onset>2026-12-04T23:01:15-03:00</onset>
+          <expires>2026-12-05T00:55:00-03:00</expires>
           <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
-          <headline>Defesa Civil:Alerta de Tempestade com rajadas de vento e chuva moderada a forte. Proteja-se!</headline>
-          <description>Alerta de Tempestade com rajadas de vento e chuva moderada a forte. Proteja-se!</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <headline>Defesa Civil:Alerta de chuvas intensas com risco de alagamentos, enxurradas e deslizamentos. Evite areas alagadas e encostas. Procure local seguro!</headline>
+          <description>Alerta de chuvas intensas com risco de alagamentos, enxurradas e deslizamentos. Evite áreas alagadas e encostas. Procure local seguro!</description>
+          <instruction>Durante chuvas intensas, evite áreas sujeitas a alagamentos, inundações, enxurradas e deslizamentos. Não atravesse ruas alagadas ou correntezas, mesmo de veículo. Afaste-se das margens de rios, córregos e encostas. Fique atento a rachaduras nas paredes, trincas no solo e inclinação de árvores ou postes. Ao perceber sinais de perigo, saia imediatamente do imóvel e procure um local seguro. Siga as orientações da Defesa Civil. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>MINAS GERAIS/MG</areaDesc>
-            <polygon>-18.506,-44.179 -18.528,-44.211 -18.53,-44.173 -18.564,-44.179 -18.591,-44.245 -18.609,-44.246 -18.615,-44.275 -18.603,-44.28 -18.604,-44.316 -18.617,-44.321 -18.623,-44.373 -18.634,-44.37 -18.642,-44.379 -18.726,-44.37 -18.748,-44.391 -18.788,-44.391 -18.814,-44.375 -18.879,-44.375 -18.895,-44.365 -18.903,-44.381 -18.917,-44.379 -18.962,-44.41 -18.964,-44.396 -18.939,-44.389 -18.924,-44.367 -18.903,-44.357 -18.887,-44.311 -18.873,-44.311 -18.854,-44.284 -18.82,-44.267 -18.809,-44.299 -18.797,-44.247 -18.745,-44.203 -18.764,-44.159 -18.784,-44.157 -18.791,-44.141 -18.804,-44.152 -18.816,-44.146 -18.81,-44.128 -18.828,-44.141 -18.837,-44.109 -18.848,-44.113 -18.842,-44.138 -18.857,-44.135 -18.849,-44.106 -18.858,-44.102 -18.862,-44.124 -18.87,-44.115 -18.879,-44.132 -18.894,-44.138 -18.895,-44.092 -18.908,-44.114 -18.919,-44.112 -18.911,-44.102 -18.916,-44.074 -18.926,-44.087 -18.919,-44.1 -18.935,-44.099 -18.957,-44.153 -18
+            <areaDesc>Cabeceira Grande/MG, Unaí/MG</areaDesc>
+            <polygon>-16.203,-47.328 -16.203,-47.328 -16.203,-47.328 -16.203,-47.328 -16.203,-47.328 -16.201,-47.331 -16.196,-47.331 -16.195,-47.329 -16.195,-47.329 -16.195,-47.329 -16.194,-47.329 -16.193,-47.331 -16.188,-47.33 -16.187,-47.33 -16.187,-47.33 -16.184,-47.329 -16.184,-47.329 -16.184,-47.329 -16.184,-47.33 -16.171,-47.329 -16.164,-47.339 -16.164,-47.339 -16.163,-47.34 -16.163,-47.341 -16.163,-47.341 -16.162,-47.343 -16.159,-47.342 -16.159,-47.34 -16.158,-47.34 -16.158,-
