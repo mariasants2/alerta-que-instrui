@@ -1,9 +1,16 @@
 {
- "atualizado": "2026-12-06T10:55:20+00:00",
+ "atualizado": "2026-12-06T19:05:59+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "06/12/2026",
+   "c": "alerta",
+   "v": "Estadão",
+   "t": "Inmet dispara alerta de risco de vento de até 100 km/h e chuva de granizo em SP",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORlJHSGtfbFBZYlZwSWpkdDVpMGlneC1wX0JRbVNxNDRtS1VwZXZ4NFhIZGg2TVpsUWdNanpYNGRqVVl3c0N6MzQzam1iWFJjWklBZVZKSUp1c20wem9LWDYxQ0NNTmtRRUJvQzFqUlVQYVozcVoyM3d3R2pCMUNvcEpKcFZnNUJHeDJoRjZhYUlxV2hpbmd3d1hhZlNnVXR1RkdNcmRvTnc0V2YtNFVUNUZlMll0bkVZckNZdtIBwgFBVV95cUxPakZvSUhVblVlT19TLTNDSkNrc1QxZWhrMUJ3ZWRZd1IyRWU5eUV5RDVFUWdBV3MwZkM4bUlnRGJkU3FnNzdLZG5tazc0YlNBUGMwV0gxUU9rczg5VGl3S0hBeFpxdTFPY2dicFBaYXpOVkJCQXdFYVkwanlKNXZmYThPMjFRMW15ZGl2MVp2ZGxHY0lxWmtWYm9zd0l0MU1VOE9hcWw5R0hfQm9KeVpjOGxQY1BnYno1OVFmc3EwU0Qwdw?oc=5"
+  },
   {
    "d": "06/12/2026",
    "c": "arvore",
@@ -29,8 +36,8 @@
    "d": "05/12/2026",
    "c": "arvore",
    "v": "G1",
-   "t": "Previsão do tempo hoje para Osasco (SP): sol com muitas nuvens e pancadas de chuva à tarde; à noite ocorre temporal",
-   "u": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNb0NTTWpLOUp0RlhrdF9Td0VTUTJMalBJVlFaajBSODh6TWh1ek5YQy1WcFFZUFRQeGFKdHdON2ZZWkdlX0xzYVBoQmJEUW10V1JJajFBV3hQY090TXc3ZXEzQ1FNcnZ6Wkh6Q0ZUVFV3clgtS2tmbFhsYjljUW9vVlNza3UtWWVsSnZCSklWcnRfLVMzMjIxX2RlVEFHUGV5TjVzRG9zbnRDSXRRNXhfQUIyLXg0YmxDNmdoUk9uMEg1WFU3djdOd3Yxc1YzWDZfaFZKUkJ6Mk9ZZ01oT0tRS0JpMU9IMkpSZmxobXZCdWF1UzBqOUc1eFdGTnlCa21pWTZ3Unp1dEVtMVoyUWs5bmQ2R2RVZXhOWmYyR9IBqwJBVV95cUxPRW4waEZmV3NxRXRFc0VJT0V2VmZqcHVtTGFyRzV4UUFLcFNrbEpacUVNV1kzZ25aVDNLaHEwSWI4RjZKYkJZdzN4YTVtUUxDdEUtdlBkeTNaY3BqV2h0LTJURmtzaF94d1B1LWNQelgxTW5zcWwzZjdrS0IyTDRIQlFneUo4M2x2aHFoX1V3ZmNodmZDNUxieGNTT3hBcFdfSHpZZGRwVjJpUXRkbDZOTmdxZ1h6RTRFQUptdmRLRF9zQW4yaVJLeG9SSlBfWmxQdURybFNjRnVJcjREWk1wYUtsRHFJSnBPVGdHbE5LRzJ5YjAwdVhQdE5iLVh0emFSRHhibURIX0pqd0FaVTZQNklOM3RwVEgxWkpiWHRlYldHUERaOXFfTWlXRQ?oc=5"
+   "t": "Previsão do tempo hoje para Osasco (SP): sol com muitas nuvens a nublado com chuva de manhã; tarde e noite com temporal",
+   "u": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPRW4waEZmV3NxRXRFc0VJT0V2VmZqcHVtTGFyRzV4UUFLcFNrbEpacUVNV1kzZ25aVDNLaHEwSWI4RjZKYkJZdzN4YTVtUUxDdEUtdlBkeTNaY3BqV2h0LTJURmtzaF94d1B1LWNQelgxTW5zcWwzZjdrS0IyTDRIQlFneUo4M2x2aHFoX1V3ZmNodmZDNUxieGNTT3hBcFdfSHpZZGRwVjJpUXRkbDZOTmdxZ1h6RTRFQUptdmRLRF9zQW4yaVJLeG9SSlBfWmxQdURybFNjRnVJcjREWk1wYUtsRHFJSnBPVGdHbE5LRzJ5YjAwdVhQdE5iLVh0emFSRHhibURIX0pqd0FaVTZQNklOM3RwVEgxWkpiWHRlYldHUERaOXFfTWlXRdIBqwJBVV95cUxPRW4waEZmV3NxRXRFc0VJT0V2VmZqcHVtTGFyRzV4UUFLcFNrbEpacUVNV1kzZ25aVDNLaHEwSWI4RjZKYkJZdzN4YTVtUUxDdEUtdlBkeTNaY3BqV2h0LTJURmtzaF94d1B1LWNQelgxTW5zcWwzZjdrS0IyTDRIQlFneUo4M2x2aHFoX1V3ZmNodmZDNUxieGNTT3hBcFdfSHpZZGRwVjJpUXRkbDZOTmdxZ1h6RTRFQUptdmRLRF9zQW4yaVJLeG9SSlBfWmxQdURybFNjRnVJcjREWk1wYUtsRHFJSnBPVGdHbE5LRzJ5YjAwdVhQdE5iLVh0emFSRHhibURIX0pqd0FaVTZQNklOM3RwVEgxWkpiWHRlYldHUERaOXFfTWlXRQ?oc=5"
   },
   {
    "d": "05/12/2026",
@@ -52,13 +59,6 @@
    "v": "G1",
    "t": "Fim de semana terá temperaturas amenas e chuva persistente no interior de SP; veja previsão",
    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWmlfcnI3SlV1Rk9XUUhoUE9Yd3NFSU9XRnAxdUpYeGhmNE00TURzWFE3TTl6V3hWUzdWSGY2SUxDWml4RUpObTZwcllueHIzRFpTQ21ENDVnU0t6YmVBWmZnS1dZb1h6OEI1Slg1MGdSQ0h4RXg1UTUtNnBkc0lON2RsSExJMmhTd3VJcVZUOVc0TDg2SmZSZjNnMmJOcDNST2MyMDd1Z29rX0RjM2V5cXhzblc5N0JxRmVNWkVYdFBJZDFqd051bmdWcVBWLW51T3pLZ2Y0LTJwa245dzY2MjJpM1V3LXRlOHNacm92ZE0wdFhvZGNJbk9wMNIB-wFBVV95cUxOWmlfcnI3SlV1Rk9XUUhoUE9Yd3NFSU9XRnAxdUpYeGhmNE00TURzWFE3TTl6V3hWUzdWSGY2SUxDWml4RUpObTZwcllueHIzRFpTQ21ENDVnU0t6YmVBWmZnS1dZb1h6OEI1Slg1MGdSQ0h4RXg1UTUtNnBkc0lON2RsSExJMmhTd3VJcVZUOVc0TDg2SmZSZjNnMmJOcDNST2MyMDd1Z29rX0RjM2V5cXhzblc5N0JxRmVNWkVYdFBJZDFqd051bmdWcVBWLW51T3pLZ2Y0LTJwa245dzY2MjJpM1V3LXRlOHNacm92ZE0wdFhvZGNJbk9wMA?oc=5"
-  },
-  {
-   "d": "03/12/2026",
-   "c": "alerta",
-   "v": "Folha de Alphaville",
-   "t": "Defesa Civil alerta para temporais em SP até domingo",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaWJlSWhnejRzMXFYb1NOaWdDMkx3QjlqS1RONGNZTExTYmlTY185eFk4R3prM09zdDY2NzBkcmpKU09MbWtwbTVMZV9tYXYtRzVQMmJUVDl3eWhheVF6WW9iV0l2YlU3NVpEZ1hzTFY4aGlNN1NRYUFRaEVBbVNxQzdQZG9QR0ZCUFJ4Z2NiNmdQbXJmblBCYzZvNDRqMXBkS0VB?oc=5"
   }
  ]
 }
