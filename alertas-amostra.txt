@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-05T21:24:34Z</updated>
-  <dc:date>2026-12-05T21:24:34Z</dc:date>
+  <updated>2026-12-06T02:35:52Z</updated>
+  <dc:date>2026-12-06T02:35:52Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>202142/2026</id>
-    <updated>2026-12-05T10:30:31Z</updated>
+    <id>202158/2026</id>
+    <updated>2026-12-05T14:40:49Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202142/2026</identifier>
+        <identifier>202158/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-05T07:30:31-03:00</sent>
+        <sent>2026-12-05T11:40:49-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -28,12 +28,12 @@
           <urgency>Expected</urgency>
           <severity>Severe</severity>
           <certainty>Likely</certainty>
-          <onset>2026-12-05T07:30:31-03:00</onset>
-          <expires>2026-12-05T11:10:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Amazonas</senderName>
-          <headline>Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Chuva intensa pode causar alagamentos pontuais. Siga as orientacoes da defesa civil local.</headline>
-          <description>Imagens de satélite indicam núcleos de nuvens convectivas bem desenvolvidos próximos à região, associados a chuva forte. Há risco elevado de raios, rajadas de vento intensas e alagamentos, especialmente em áreas mais baixas ou próximas a cursos d'água, que podem sofrer elevação rápida do nível.</description>
-          <instruction>Siga as orientações da defesa civil local. Se houver vendaval, granizo ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
+          <onset>2026-12-05T11:40:00-03:00</onset>
+          <expires>2026-12-06T10:00:00-03:00</expires>
+          <senderName>Defesa Civil de Petrópolis (RJ)</senderName>
+          <headline>Defesa Civil:PETROPOLIS Previsao de chuva moderada a forte com raios e rajadas de vento. Evite areas alagadas/inundadas. Emergencia 199. 05/12 11:40</headline>
+          <description>Devido a áreas de instabilidade, há previsão de pancadas de chuva moderada a forte podendo vir com raios e rajadas de vento a partir da tarde em Petrópolis.</description>
+          <instruction>Não trafegue em áreas inundadas; fique atento aos sinais de deslizamento. Em caso de raios: desligue aparelhos elétricos, fique longe de tomadas e não fique em atrás descampadas. Em caso de rajadas de vento: evite áreas abertas; fique longe de árvores, estruturas metálicas ou objetos soltos. Procure local seguro. Em caso de emergência: ligue 199 (Defesa Civil) ou 193 (Corpo de Bombeiros). Fique atento aos comunicados oficiais da Defesa Civil.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>AMAZONAS/AM</areaDesc>
-            <polygon>-3.077,-68.178 -3.077,-68.178 -3.077,-68.177 -3.076,-68.177 -3.076,-68.177 -3.076,-68.177 -3.075,-68.176 -3.075,-68.176 -3.075,-68.176 -3.074,-68.175 -3.074,-68.175 -3.074,-68.175 -3.074,-68.175 -3.073,-68.174 -3.073,-68.174 -3.073,-68.174 -3.072,-68.174 -3.072,-68.174 -3.072,-68.174 -3.071,-68.174 -3.071,-68.173 -3.071,-68.173 -3.07,-68.173 -3.07,-68.173 -3.07,-68.173 -3.069,-68.173 -3.069,-68.173 -3.069,-68.173 -3.069,-68.173 -3.068,-68.173 -3.068,-68.173 -3.068,-68.173 -3
+            <areaDesc>Petrópolis/RJ</areaDesc>
+            <polygon>-22.206,-43.026 -22.205,-43.026 -22.205,-43.027 -22.204,-43.028 -22.203,-43.028 -22.202,-43.028 -22.202,-43.029 -22.202,-43.029 -22.202,-43.029 -22.202,-43.03 -22.202,-43.031 -22.202,-43.032 -22.203,-43.032 -22.203,-43.032 -22.204,-43.032 -22.205,-43.034 -22.206,-43.034 -22.206,-43.035 -22.206,-43.035 -22.206,-43.036 -22.207,-43.037 -22.207,-43.037 -22.206,-43.038 -22.206,-43.038 -22.205,-43.038 -22.205,-43.038 -22.205,-43.038 -22.204,-43.039 -22.204,-43.039 -22.204,-43.039 -22.204
