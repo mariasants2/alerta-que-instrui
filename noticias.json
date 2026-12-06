@@ -1,9 +1,23 @@
 {
- "atualizado": "2026-12-06T02:40:06+00:00",
+ "atualizado": "2026-12-06T10:55:20+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "06/12/2026",
+   "c": "arvore",
+   "v": "G1",
+   "t": "Previsão do tempo hoje para São Bernardo do Campo (SP): sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+   "u": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPVTJkZVhjOUlGcG5yQjd5VjZZRUVHSGZaOU1VQ1lsSG5Zanp3Zm8tdVJ6enAxYVRWRlU4akxXQ1NYb0FwZUdEZGZELUJuZGlnZXFJaEowZDFhdWlvTEFxNWp0OGNIZ1VUcUpOUDZrTDVha0JKY3JHcGUyby1CaVZtUlVBY2QwYXc2a21UTVJ0ZndUcFNXTFBNOUlhd0t3LUlSMkNHQURfdzEtM09PU05rcmVyUE9VSlN4M2hoandPYzdQNzZpbHZtTGRTT0FrTFYzVWE5c0hONmgwUzhxVnlaakxmeXRtX0tIcDNXdXd0dUtZdGdUaFpqR25kWDdVdG5oT091Vm9LVlBaaklJcWo3M3IyZWVoRlh0X1ZMakRDaHNtNG5iY3dYSFI5R1FsVURRaGhoWUlQSVgwZ1o5elg00gHOAkFVX3lxTE9RZHR1YjQwTVRaa2ZYQUZzRzBHVnhjWkZNTzdxNmVEcVJpTW40ek1kRThFMlB5NnpHckQtT2NyZzZ1eFBnby1vVlFtUEpaeWZnbHhqdFRtWi1xTzRwMm16QmtZTlB1QUFNN3RFZC1aby0zZjJUeFMxTWN6N2JGMUJHMFotemYtcEhZdXdHMlJLUnUwVGVJVGhWeUhRUE5vSW5KaWp2M2FIdEticjUzZnNEWnF6LVByV0JDMWNpeTVLMHl0Wjd0RFJDcDhDM3JBSnNmbGFOVXphcTNIVUlDLVA0LUtZY2NvalpYWjJUaF9kWnFncTU1Zk42M3M2WWV1YTk0eE43dHp4ZWxtVlVnaEZZUDljRzlFQTBTUmREMEJiVFFrV3JENllGcW5xZTl6M3loQ1dXRy04dHdmZ0JJNW96ZnM0dzgxQ1Y2Z1FkLWc?oc=5"
+  },
+  {
+   "d": "06/12/2026",
+   "c": "arvore",
+   "v": "G1",
+   "t": "Previsão do tempo hoje para Guarulhos (SP): sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
+   "u": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNSzdrYVVoclJQQ0VKSjZzRC1wV3pmR3dWMEFFYmF0bVNoNGtlcDV0TURSY2JROTNCWld1V0lLaDFMd3htdDc3ZjBlNXFNNHNWT2VHZ0VvdGZiMkVGOV9iSmM4aVRiUm91MEJlUVE2bkVRa1RXaE0ta0tpTlRja3NHNE5lZkRReWZENWY1dlNiWUN1QXNXQ3Z5Z0tOblRxOEtjd1ZLXzd1SzZBd3QwTWE3NFdPWGZnZmR1V1A3LVRCZEVZd1lJdnp2VXExb05RRXM2bmhLLTNUTmtmMndEbnZqeWVtVnVBcjJvdHRfRFkxR3B2SEJOUVdBLWo0VTAxMUZQdUdjWkh1RkVyTjNzUUk2MjFKTklzcUVLRWlDNVlLUWR5WVRDZkVvUGlwNk44dDDSAb4CQVVfeXFMTXRDSzJhTG9ZVUtLSEhDZ01uc3NHcmV3N2dlSHJvYkh6SDRMRTgyRjVUZ2tqaHVFazRVWm5jeGdhSkpzcm1RWGE3M2FaQi05Y2h5VDUtRG9OcVNmY2pvUW5URlRLcnVZWWR5Z3o1eVcweVBrX0Z3RFc2bDhmM2hEV3lybU4xRW5tbGZZSFNGME5ZaVdrREt3dUVQRG9teXdWV19jdXEtQlBYdmZpN25ZMUkwRFlGVEtJT0I5WndnWW5HSmRUcUdIMVptNHRlTnRqeEpFS0V4djV2Q2ZuaFdlZDJLa2JLaWU5QjJqMEJuMTVGaVRnd3ktWnp4a0dMaER5LWk3MUJPS0F4eFJaTVRlZGZfZEgtdFhWMWpUaUo4X181N0ZuUl94d0owS0VJUlRlQXd2RHlxZlpyZ1Izbl9n?oc=5"
+  },
   {
    "d": "05/12/2026",
    "c": "chuva",
@@ -45,20 +59,6 @@
    "v": "Folha de Alphaville",
    "t": "Defesa Civil alerta para temporais em SP até domingo",
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaWJlSWhnejRzMXFYb1NOaWdDMkx3QjlqS1RONGNZTExTYmlTY185eFk4R3prM09zdDY2NzBkcmpKU09MbWtwbTVMZV9tYXYtRzVQMmJUVDl3eWhheVF6WW9iV0l2YlU3NVpEZ1hzTFY4aGlNN1NRYUFRaEVBbVNxQzdQZG9QR0ZCUFJ4Z2NiNmdQbXJmblBCYzZvNDRqMXBkS0VB?oc=5"
-  },
-  {
-   "d": "03/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "Após 10 dias de buscas, bombeiros passam a monitorar região à procura de argentina desaparecida durante temporal em Ubatuba, SP",
-   "u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOUDg5LWQxQW5NdFRib2pOTDZ2N041RklHQUVEUzhadGo0Ulg4Zm00TXRUcmpuSzU5Zkw4Umg2bjI1Mmo5MllmUm4wVDRCcEhtT0pubWQxWkF0U0xNY0hHZ0NsTGRYclZHMUZuRjMycHZpbEM2bzIwNVBjSXMyY0xsdVNMdzV6QnZSQ2ZZLXQ5MTFtMGZlbkZvWTBXb0NDWmVNNFAza0V1MnZtb0tmR2pHcVh4cW5tSXhodXNPb2pKX0xLcDNiRDhMZlBQSTlKV21IaFY5cF9Ob1A2ai0zak5PX0RuUmxYTVh5czE1M2hGd0lVeHZKSkFheUdHU0lWbk1CZk5tWDdBSnJqLS1Cb1NWRUpLcWxtLXJLZS1WUUxYMG84YzTSAbICQVVfeXFMTTNwN3lmYmNZdW9na3lJWUJfMGVVZ2RFRENnY1FvdUhLNTU1YU9CVHEwMHMzaTZLdXB2X1IwSXVvNzAweVlRWnYweHoxbmlVUzNQTFBocy1PY0hDNXVxRnZPcTJnaF9ZTWpNMUl5aEI2Z0RLYUVRSGtBUnVLRlNnYUI0SkVsZzYyRUl6c09Qa0xHVzhrZy01R0lxNmhhbUVSSWJCeEc2NmpUblhZUVJKdF8zOW9xc29zYzlXdUgyYjRFNXlvdVN2cmFCbVItT3c2SDhNUENzdzktMnV5MjRNempRcC1fbDNDdjM2Yks3M3BlWnVvWUNVdWFBMjgxWUZLT3ZfRFFuendyWHlvQlhuMFRnYWk3aFU0blZ1OVAxVHgxeURXUV9mek9KSmNLVVA1RDBB?oc=5"
-  },
-  {
-   "d": "03/12/2026",
-   "c": "arvore",
-   "v": "R7",
-   "t": "Temporal causa estragos em cidades do interior de São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMFVNOTNKejQ3SnB5WjN1WUVCUklaRWpzUjdzanB3YWNobDloQ1c3NUx4ektWdldOUlYzRXA4SlNlR0VfUngzZ0lnaEV6eUVmX0xtN1puRWpnS1JENnN2TVAzRUtLblg3T3JnbHpYZVhRSXQ0RzZ2RVhpSXlDM2RaVlNyQjRBYVltTGVKelhHeHBvc0J5MDhJV1F6Z1ItVHdNZ0o3ZW1DRkVJakZJTXc?oc=5"
   }
  ]
 }

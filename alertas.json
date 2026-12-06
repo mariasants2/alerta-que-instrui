@@ -1,8 +1,151 @@
 {
- "atualizado": "2026-12-06T02:40:06+00:00",
+ "atualizado": "2026-12-06T10:55:20+00:00",
  "fonte": "Defesa Civil (IDAP, Ministério da Integração)",
  "fonte_ok": true,
  "erro": null,
- "total_no_feed": 42,
- "alertas": []
+ "total_no_feed": 28,
+ "alertas": [
+  {
+   "id": "202202/2026",
+   "enviado": "2026-12-06T02:50:53-03:00",
+   "expira": "2026-12-06T08:00:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Moderate",
+   "titulo": "Defesa Civil:02h50 Chuva se espalhando pela regiao de Getulina, Birigui e municipios vizinhos. Tem vento. Tenha cuidado nas proximas horas.",
+   "descricao": "02h50 Chuva se espalhando pela região de Getulina, Birigui e municípios vizinhos. Tem vento. Tenha cuidado nas próximas horas.",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -21.249,
+      -50.193
+     ],
+     [
+      -21.256,
+      -50.394
+     ],
+     [
+      -21.676,
+      -50.644
+     ],
+     [
+      -21.892,
+      -50.773
+     ],
+     [
+      -21.981,
+      -50.792
+     ],
+     [
+      -22.144,
+      -50.611
+     ],
+     [
+      -22.188,
+      -50.383
+     ],
+     [
+      -22.221,
+      -50.193
+     ],
+     [
+      -22.129,
+      -50.02
+     ],
+     [
+      -22.017,
+      -49.792
+     ],
+     [
+      -21.913,
+      -49.622
+     ],
+     [
+      -21.801,
+      -49.46
+     ],
+     [
+      -21.67,
+      -49.515
+     ],
+     [
+      -21.474,
+      -49.63
+     ],
+     [
+      -21.341,
+      -49.806
+     ],
+     [
+      -21.279,
+      -50.034
+     ],
+     [
+      -21.249,
+      -50.193
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "202218/2026",
+   "enviado": "2026-12-06T06:37:43-03:00",
+   "expira": "2026-12-06T08:35:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Moderate",
+   "titulo": "Defesa Civil:06h36 Chuva na regiao de Bebedouro, Jaboticabal, Ribeirao Preto e Morro Agudo. Tem ventos. Atinge municipios vizinhos. Tenha cuidado!",
+   "descricao": "06h36 Chuva na região de Bebedouro, Jaboticabal, Ribeirão Preto e Morro Agudo. Tem ventos. Atinge municípios vizinhos. Tenha cuidado!",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -20.818,
+      -48.663
+     ],
+     [
+      -21.189,
+      -48.694
+     ],
+     [
+      -21.374,
+      -48.532
+     ],
+     [
+      -21.394,
+      -48.053
+     ],
+     [
+      -21.368,
+      -47.763
+     ],
+     [
+      -21.126,
+      -47.622
+     ],
+     [
+      -20.413,
+      -48.181
+     ],
+     [
+      -20.51,
+      -48.364
+     ],
+     [
+      -20.721,
+      -48.739
+     ],
+     [
+      -20.79,
+      -48.654
+     ],
+     [
+      -20.818,
+      -48.663
+     ]
+    ]
+   ]
+  }
+ ]
 }
