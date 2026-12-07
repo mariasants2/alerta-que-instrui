@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-07T09:53:31Z</updated>
-  <dc:date>2026-12-07T09:53:31Z</dc:date>
+  <updated>2026-12-07T23:38:58Z</updated>
+  <dc:date>2026-12-07T23:38:58Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>202315/2026</id>
-    <updated>2026-12-06T21:59:31Z</updated>
+    <id>202392/2026</id>
+    <updated>2026-12-07T11:57:36Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202315/2026</identifier>
+        <identifier>202392/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-06T18:59:31-03:00</sent>
+        <sent>2026-12-07T08:57:36-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -25,14 +25,14 @@
           <category>Met</category>
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Expected</urgency>
+          <urgency>Immediate</urgency>
           <severity>Moderate</severity>
           <certainty>Observed</certainty>
-          <onset>2026-12-06T18:59:31-03:00</onset>
-          <expires>2026-12-06T20:55:00-03:00</expires>
+          <onset>2026-12-07T08:57:36-03:00</onset>
+          <expires>2026-12-07T10:56:00-03:00</expires>
           <senderName>Defesa Civil Estadual De São Paulo</senderName>
-          <headline>Defesa Civil:19h00 Chuva isolada na regiao metropolitana de Sao Paulo. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado nas proximas horas!</headline>
-          <description>19h00 Chuva isolada na região metropolitana de São Paulo. Tem raios e vento. Atinge municípios vizinhos. Tenha cuidado nas próximas horas!</description>
+          <headline>Defesa Civil:08h56 Chuva e vendaval se espalhando pela regiao de Auriflama, Cardoso e Mirassol. Atinge municipios vizinhos. Tenha cuidado!</headline>
+          <description>08h56 Chuva e vendaval se espalhando pela região de Auriflama, Cardoso e Mirassol. Atinge municípios vizinhos. Tenha cuidado!</description>
           <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
@@ -42,7 +42,7 @@
           </parameter>
           <area>
             <areaDesc>SÃO PAULO/SP</areaDesc>
-            <polygon>-23.323,-46.574 -23.326,-46.725 -23.37,-46.852 -23.446,-47.005 -23.516,-47.146 -23.625,-47.264 -23.76,-47.24 -23.86,-47.113 -23.921,-46.894 -23.899,-46.75 -23.823,-46.619 -23.723,-46.451 -23.572,-46.382 -23.43,-46.376 -23.358,-46.516 -23.323,-46.574</polygon>
+            <polygon>-20.749,-50.657 -20.923,-50.559 -21.049,-50.256 -21.067,-50.075 -21.108,-49.68 -21.049,-49.443 -20.957,-49.372 -20.656,-49.336 -20.35,-49.421 -20.195,-49.556 -20.059,-49.839 -20.079,-50.053 -20.208,-50.309 -20.327,-50.515 -20.407,-50.611 -20.582,-50.696 -20.749,-50.657</polygon>
           </area>
         </info>
       </alert>
@@ -53,13 +53,13 @@
     <author>
       <name />
     </author>
-    <id>202316/2026</id>
-    <updated>2026-12-06T22:17:09Z</updated>
+    <id>202394/2026</id>
+    <updated>2026-12-07T12:13:06Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202316/2026</identifier>
+        <identifier>202394/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-06T19:17:09-03:00</sent>
+        <sent>2026-12-07T09:13:06-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
-        <source>Defesa Civi
+        <source>Defesa Civil</so
