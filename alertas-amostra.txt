@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-06T19:01:18Z</updated>
-  <dc:date>2026-12-06T19:01:18Z</dc:date>
+  <updated>2026-12-07T01:07:06Z</updated>
+  <dc:date>2026-12-07T01:07:06Z</dc:date>
   <entry>
-    <title>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</title>
+    <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>202207/2026</id>
-    <updated>2026-12-06T07:26:22Z</updated>
+    <id>202240/2026</id>
+    <updated>2026-12-06T13:15:44Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202207/2026</identifier>
+        <identifier>202240/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-06T04:26:22-03:00</sent>
+        <sent>2026-12-06T10:15:44-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,16 +23,16 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</event>
+          <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
           <severity>Severe</severity>
           <certainty>Likely</certainty>
-          <onset>2026-12-06T04:26:22-03:00</onset>
-          <expires>2026-12-06T07:25:00-03:00</expires>
+          <onset>2026-12-06T10:15:44-03:00</onset>
+          <expires>2026-12-06T13:15:00-03:00</expires>
           <senderName>Defesa Civil Estadual do Paraná</senderName>
-          <headline>Defesa Civil:PR LARANJA- Chuva c trovoadas e risco para fortes temporais nas prox. 3h na sua regiao. Fique atento. Ocorrencias, ligue 199 ou 193.</headline>
-          <description>LARANJA - Trovoadas com chuva pontualmente forte e condição para rajadas de vento forte e granizo na região. Evite áreas de risco e busque abrigo! Emergências 199 ou 193.</description>
+          <headline>Defesa Civil:PR LARANJA: Chuva c trovoadas e risco para fortes temporais nas prox. 3h na sua regiao. Fique atento. Ocorrencias, ligue 199 ou 193.</headline>
+          <description>Tempestades com chuva pontualmente intensa e condição para rajadas de vento forte e granizo na região. Evite áreas de risco e busque abrigo! Emergências 199 ou 193.</description>
           <instruction>Veja como proceder em casos de desastres. -
 - https://bit.ly/2W1BZxy -
 - Entenda o significado das cores do alerta:
@@ -47,4 +47,19 @@
           </parameter>
           <area>
             <areaDesc>PARANÁ/PR</areaDesc>
-            <polygon>-24.439,-54.307 -24.44,-54.308 -24.541,-54.177 -24.012,-53.994 -23.948,-54.1 -23.951,-54.101 -23.957,-54.107 -23.96,-54.11 -23.964,-54.113 -23.971,-54.117 -23.972,-54.118 -23.974,-54.12 -23.982,-54.129 -23.984,-54.132 -23.986,-54.136 -23.988,-54.14 -23.989,-54.145 -23.992,-54.154 -23.994,-54.16 -23.996,-54.164 -23.997,-54.166 -23.998,-54.169 -23.998,-54.169 -24.001,-54.172 -24.001,-54.174 -24.002,-54.174 -24.005,-54.179 -24.006,-54.18 -24.006,-54.18 -24.007,-54.181 -24.01,-54.185 -24.017,-54.193 -24.025,-54.203 -24.03,-54.21 -24.035,-54.217 -24.042,-54.225 -24.043,-54.227 -24.04
+            <polygon>-24.214,-53.171 -24.175,-53.205 -24.113,-53.273 -24.049,-53.346 -23.911,-53.534 -23.847,-53.343 -23.824,-53.265 -23.856,-53.189 -23.925,-53.041 -23.975,-52.942 -24.018,-52.851 -24.06,-52.752 -24.077,-52.714 -24.166,-52.67 -24.315,-52.656 -24.461,-52.836 -24.324,-52.963 -24.214,-53.171</polygon>
+          </area>
+        </info>
+      </alert>
+    </content>
+  </entry>
+  <entry>
+    <title>CHUVAS INTENSAS</title>
+    <author>
+      <name />
+    </author>
+    <id>202241/2026</id>
+    <updated>2026-12-06T13:16:07Z</updated>
+    <content type="text/xml">
+      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>
