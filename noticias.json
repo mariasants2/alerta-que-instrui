@@ -1,64 +1,64 @@
 {
- "atualizado": "2026-12-07T01:10:41+00:00",
+ "atualizado": "2026-12-07T09:56:21+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
   {
-   "d": "06/12/2026",
+   "d": "07/12/2026",
    "c": "alerta",
-   "v": "Estadão",
-   "t": "Inmet dispara alerta de risco de vento de até 100 km/h e chuva de granizo em SP",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORlJHSGtfbFBZYlZwSWpkdDVpMGlneC1wX0JRbVNxNDRtS1VwZXZ4NFhIZGg2TVpsUWdNanpYNGRqVVl3c0N6MzQzam1iWFJjWklBZVZKSUp1c20wem9LWDYxQ0NNTmtRRUJvQzFqUlVQYVozcVoyM3d3R2pCMUNvcEpKcFZnNUJHeDJoRjZhYUlxV2hpbmd3d1hhZlNnVXR1RkdNcmRvTnc0V2YtNFVUNUZlMll0bkVZckNZdtIBwgFBVV95cUxPakZvSUhVblVlT19TLTNDSkNrc1QxZWhrMUJ3ZWRZd1IyRWU5eUV5RDVFUWdBV3MwZkM4bUlnRGJkU3FnNzdLZG5tazc0YlNBUGMwV0gxUU9rczg5VGl3S0hBeFpxdTFPY2dicFBaYXpOVkJCQXdFYVkwanlKNXZmYThPMjFRMW15ZGl2MVp2ZGxHY0lxWmtWYm9zd0l0MU1VOE9hcWw5R0hfQm9KeVpjOGxQY1BnYno1OVFmc3EwU0Qwdw?oc=5"
+   "v": "Metrópoles",
+   "t": "Ventos em SP chegam a 75 km/h e Defesa Civil emite alerta severo",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUS1sbW5ob2Y1Ql9iblhjSVpnckEtdXc5NzY3OTFsT3BvLXB3dkxabDl5ODFfUDU0NllhRUFoTk1zWkhjeTNPemNjYlhVM3A3dGtOTEN6VnprTzNDU0otOUc4Q2tvaXFVM1lDNWJtczRyRVJxYURKVWFra0lrbVdwTkFZMnJCeEtRSmxnWXV1U1dSNXZyZWFydnNReno4UTJITUVv?oc=5"
+  },
+  {
+   "d": "07/12/2026",
+   "c": "alerta",
+   "v": "Folha de S.Paulo",
+   "t": "Ventos chegam a 75 km/h em São Paulo; Defesa Civil emite alerta severo",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX3R1eWd1U1o4cjZnbzF5dWxyNVo0OXlYR0ZYcXktclJGbG0xOWRCVWRTeldiT0JpREJnMWNlNVlmRU9fZFZMZlhLSjcwYVJqbHBVWEk4Y1YyUEM3WFJJa3liVFRObGRVaXhVUXNjMGhqOGZLSFdKdUxqR3JtQUN0VUM2ZG9sbk1xVERzZFNyUzRqWVJNMTRac3BkWktlQ3pUNU5ZLW5OeXlaNFR5dEl0cFlDTEhZTkNHaFRXdUhBMA?oc=5"
+  },
+  {
+   "d": "07/12/2026",
+   "c": "chuva",
+   "v": "Metrópoles",
+   "t": "Chuva e ventania deixa 302 mil sem luz em SP",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPa1FYREx6cVhveU0yQzF3WUxMdkVWdmYycVpSb05BTHhYM1dnWUVkLXhxSURMQ2NQOEx6SFZSVV9rWjE2T1d1OGZQblpad0pmV3hGWFF1MGFyeEVYUE5XeTE1cGtQWV8ta1R2WGRHOG9lQzQxLW5EVGxMWllrTmc5ZXhCMXVRTUE1aTVaM3JTY3JSbk0zMU5FbE9RaEJxR1hkUWt4cw?oc=5"
+  },
+  {
+   "d": "07/12/2026",
+   "c": "alerta",
+   "v": "G1",
+   "t": "Defesa Civil emite alerta severo para ventos fortes na Grande SP; rajadas podem superar 50 km/h",
+   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYmdoNlNnTFBVdjVZZWN2RFlqYXpvcmJ5ZFVRMlFHNHdERkMybVNhMmZJN3VpeXQxdTRSVzI4dHhuWjU1UzlNWnJyaWxhRkxQcDRLOHFISHEwLTNjLVQycFpGR2lJcmlDcGFtb0NaZWFtOUVVaFB0RmhqbGxPSVdnUENIT0tGeGpwRFFIRl9vS1JPekxIdktNNHV3TnUwU1BSNldfemhaQ09KNVBUTkxmam9wYWxyN192ZjhTM2RFQndSdEozc1YzMFY0NW9fN3NQaS1haDBuOVFHTkVPeGNMaVZfdm4wMDjSAfYBQVVfeXFMUGRnMmhweGlBY0FzV2JyR1pSSldsZTd4eFZfQzAyQWhMdS1KZEZLUldwVUZLN3h4MW42SFdWU3FnRkJFSHhaaEUzdVJFSzNtNTc1YUYwT1BUcE00ZU8tREdMZ0FOMlFZcHVNbVlXdFA0bkd4c2txaEYxYXAxeDVHTFQxTjVyeHRzV1QwLXJ4Q0pWbkE0VWw1TnctRERLVmJ0b2tVdHJBaTdvUENOOTMzM2xxbGtTVF9uNGpleWIxa0NFaDUwTU00YjJGOUUwOUpiVHNQZmg1bm4zc3dqQ0ZPVzVGQVJ2YVQwa1RVckJVRVZyUmhNSDhR?oc=5"
+  },
+  {
+   "d": "07/12/2026",
+   "c": "alerta",
+   "v": "CNN Brasil",
+   "t": "Defesa Civil de SP emite alerta para rajadas de vento na Grande SP",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPam5WUjVGWnhHQmJCUEI3YkREa3ctem9kSGZKeDkwVHdEeEZPV1YyZ0wxRFBHZ0xjWVBFRVRLNDFkQjhYMWNpaHAxTmhJSWV6bXQwaUYwSVU0LWpBR0xMX2NObXZRY0JmSG84OWtmb2txaHlvbzZveExVaElLR0RGWGNNbGs4TUdkZExPMUpCeGxYcThJUlotc3MyM0ZiSkQ2MmltQXlnWjdVaUFOLWNlZE1jMUowQzQ?oc=5"
+  },
+  {
+   "d": "07/12/2026",
+   "c": "alerta",
+   "v": "G1",
+   "t": "Quem envia os alertas da Defesa Civil para os celulares e como eles são definidos? Grande SP já teve 189 disparos desde dezembro de 2024",
+   "u": "https://news.google.com/rss/articles/CBMinwJBVV95cUxObW5IUkFlRnZiQlpMcU5rTTdqUG5OTkcwZVJyeFFVX1RLcWdnOEw0VEw5QzFUOXhTR0tHYldqUTNiTEduRVBJMVdFVjVOYTBURkVVanN6X29Ma20yNzl4SDBRc21vMFFUUDBLLW53YzlpYnRzSlRKYUI1Y0s0RHBXRnlWWWJNb19VTFF4YXRGamc0M0thWTlkbC1UYjFreXZ0N1FsN2RWZW1ISUtIbXVmODE1bXdtU04yVlRXb08tQWozeTlFR2V1dldULUt0YjRuaDRKRC1ubWxxU0tQUkwzaEMyWkhqbWtDeFRuN2l6dVpTd2pTVmljSk0xcGFQb0x6cE9LUU1kUFVfRGZ2akp3S1BYbmVaTWZWQ1FaQWxKaw?oc=5"
   },
   {
    "d": "06/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "Previsão do tempo hoje para Santo André (SP): sol com aumento de nuvens e pancadas de chuva no fim da manhã e à tarde; à noite, temporal",
-   "u": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPbVN5aGkwRmtEc3ZXamFMUG1NbW9WZjlucHMtcjMzYy1HVFVjUUt2VVF3ak9DZmlSTG1kV2RibnZoN2NhREVMblhINmZ6MWVOUTQ3bW5EWFE5bWlCS1c0b2pDRU9BLXhPek9DXy0tTWFURTVjM0RjMXZLMndyLTNOeDB6WXRyTG9mZ3BPWTBGd3pyWl9jMHFRMnBpdUpVcUtUanVKV1h1ZmV3WmVhVkJhZ3ExcjRtYUtWSlRhbG9JZXp6YnNQQkpYSGRQTWhVSS1jQWJvajJ5UzRPQU16WG5pLVZxZUFUVVNKbXd6Sk5ZbWthMHZpVjA3Rm8yc0pFcEFmZ2VfS2NjVnZlTmpxS3VwSDZMVDJKTHUxSUljZkJXb29IYUQxOVJ1cWZkdmg2NFVoMWfSAcACQVVfeXFMTU9CbS1BMFJGVzVFdGZSWXdEMEdsSThKTXhobkVHVjdnM0ZyX0c2UkVvZ1B1RFlXa0NWUTluTlZDVFVoV01QZ19tOVd4bl9HX2I5aTZWbFAxSkhLTWJPMHlVQ3ZRSzloUXNFdlVxX0loUjR0cVNzazd6ejNXbUQ4bVBqZmk4NkZEOW5MeE85OUM4N0ZGQU5NVkZ2bkJaandWZEJaNFJZS3Q2aS1fWnV0ZEtJcnJDMmZDcjMyYndYR29YQXpWWWY2Vlpjci1MT2ozRHNSa1dXd3JQOFJuVmxtdDZHRmxvYVc4UnNWbER5c0VBbEl1UTdhWklLTTBjNUctLXdfNXl1WHNCTkNyMHNKQm4tdkxaVWh5M09nT2tyWEVDS0M1YXBLbzd4TlJCMVprTzFqY0dQRXhUUjNGVVp0X3U?oc=5"
+   "c": "chuva",
+   "v": "Metrópoles",
+   "t": "Rodovia de São Paulo tem velocidade reduzida após deslizamento de terra.",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbEhBbzhSV3dWYTVDYmg3RU1EeXBPeGJVVi0zQ0pPd2NpOTBaeGktQVFzMnBTZVFiQ0xJVjB2QlVnWlVMR1Jqa3pGME5GaVZNdWVEbS0zWExHRnlreU5SdEw0dDNpQTFqVnh3M1E0cEpLVjlHYV91R0FNN0NJLXRVRTB3ZTg4d015MGdmeWhmdzVmVGx5VEZKbWVwSzY1V0hNQ21VWVhzcXRURWdv?oc=5"
   },
   {
-   "d": "05/12/2026",
+   "d": "06/12/2026",
    "c": "chuva",
    "v": "G1",
-   "t": "Previsão do tempo hoje para Santo André (SP): sol com muitas nuvens passando a chuvoso à tarde; noite com chuva intermitente",
-   "u": "https://news.google.com/rss/articles/CBMingJBVV95cUxNX3NJS0txLXJ5SzdCVnZselFVMFBOcUY0M1gwYlAyMlJ6VEd3SHp6dEhiTmFGMTZNUGtzM2d1M08tV1NBOVA2U3RwcEtEaThVUWhPR2c2Vk1DWUFRTHJIV0VJbUhiQVFHY3VRR2tMb0MtendoQnctMm5FWWM1cjhvRV9MN2ZqZHk4enBzRlRYVTNwM3FPN1I2QmtYUVBBY3BZSHR0dXIyeG1tN0NEV010alg4c29FdzVpS0tOLXBOVjBOTlI4ZjJwdm9GMGtURXM1SmRHYi1peXBlMVFHSU93WFZvVTdQWHJROFlRR05mQVBIb0hvejJVaUVBRWdpQnp4S205M1N0T3NyUlBJVEVjMUtPSGZ2TVlCNWxqN2FR0gGsAkFVX3lxTE9KN3VteVVLTTJNdDFVVGVkZEtHR0FKaUtZdjY2UVNjRXlLc1pvVFBGaWxvbVJ5RVZ3MG40U3dHY0phREpDSlN3TGRxenVuOW5VSHZHTUFtWXo2VTZOVGpXQkFuRVhRd0s2VUR6Q0RXVDhwQThuelNDckc4OUFNRldRdkxlRERoU0FycUt2YjFyaUZqdGtha1Q3V2FnODhMRHlsLTJmcmFCRjZyeEVSZlFxcC1NNVZvWGpLTWpLZzVsUHFHUk1OQUMzNHBadkUtZjN1RUV2M3FSaDU4YmN2Y1ZReFViNjB6NWFrZzZfWlJRdFQtOTFObzM3d01SeXBhZ3JpUUU0MF9MaWVzMzdLV3FEOUI3Z3pWbkt5MUdjQUQ5QlBtbVItUDJxMmYyOQ?oc=5"
-  },
-  {
-   "d": "05/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "Previsão do tempo hoje para Osasco (SP): sol com muitas nuvens a nublado com chuva de manhã; tarde e noite com temporal",
-   "u": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPRW4waEZmV3NxRXRFc0VJT0V2VmZqcHVtTGFyRzV4UUFLcFNrbEpacUVNV1kzZ25aVDNLaHEwSWI4RjZKYkJZdzN4YTVtUUxDdEUtdlBkeTNaY3BqV2h0LTJURmtzaF94d1B1LWNQelgxTW5zcWwzZjdrS0IyTDRIQlFneUo4M2x2aHFoX1V3ZmNodmZDNUxieGNTT3hBcFdfSHpZZGRwVjJpUXRkbDZOTmdxZ1h6RTRFQUptdmRLRF9zQW4yaVJLeG9SSlBfWmxQdURybFNjRnVJcjREWk1wYUtsRHFJSnBPVGdHbE5LRzJ5YjAwdVhQdE5iLVh0emFSRHhibURIX0pqd0FaVTZQNklOM3RwVEgxWkpiWHRlYldHUERaOXFfTWlXRdIBqwJBVV95cUxPRW4waEZmV3NxRXRFc0VJT0V2VmZqcHVtTGFyRzV4UUFLcFNrbEpacUVNV1kzZ25aVDNLaHEwSWI4RjZKYkJZdzN4YTVtUUxDdEUtdlBkeTNaY3BqV2h0LTJURmtzaF94d1B1LWNQelgxTW5zcWwzZjdrS0IyTDRIQlFneUo4M2x2aHFoX1V3ZmNodmZDNUxieGNTT3hBcFdfSHpZZGRwVjJpUXRkbDZOTmdxZ1h6RTRFQUptdmRLRF9zQW4yaVJLeG9SSlBfWmxQdURybFNjRnVJcjREWk1wYUtsRHFJSnBPVGdHbE5LRzJ5YjAwdVhQdE5iLVh0emFSRHhibURIX0pqd0FaVTZQNklOM3RwVEgxWkpiWHRlYldHUERaOXFfTWlXRQ?oc=5"
-  },
-  {
-   "d": "05/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "Previsão do tempo hoje para Guarulhos (SP): sol com muitas nuvens; pancadas de chuva à tarde e à noite",
-   "u": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQdUFISVRxUk9KV2FYQmVDTGlCbEhWS1VvUlV1WnNyLUJEM0RIWmE1VzBseFZGZkRYdUVaSnRnQ1BrZ19uUkNUb21YdjVIV01wZVQ2MGNvVkJmblZOVEtCUmVieFlHZG5NTk0xcXdZMHNma09oM3dqSkJxMEpoMDNGUFg1M0NyOGc0QmdacTQzWm1nSGozZDZkSmNGc0ctZDlFb2RSNDlkSDFSMkllTDdSQlo5VXJaS3lja1BTQkxmZFVfS3hnc05YSnpFbk9aU1N3RUNWTTN4NlB3RWJwNEpqekgzYTdSMWxEeWdqeFpLSHN6OGtjVE9yb0FsOUdab1VJdlVVOEtJTEdTaVVpS3lqOTd6aDlSSjh2a2JF0gGqAkFVX3lxTE80R20zQUJBYy13b0gxNWszY0k1RFZCdnNURExuazdjOUJ2ZENZbTQxZFJTUTVoWDVQNFRTTm1MVi1oejI0THJVR1d2LWxaVmtzcUNRWFFEdDVvUEJIdkVjUHI2Y0VuNzByNjJIM0JiV0RZYnhPeXdJdFRDMy1sZ1dtR0ZYZV85ZVkzbkNSanBRei1DeS16YUZyRzBlaU5oM0RPZm5hWUNfTGpVNFo1T2tOa2FaZUxzUGFXVWFDN0o5ZGtXZmQ2eUJ0RG1FWHBtb1lTVElyZFBMQS1qUnc5Q1dVeTI2ckRJZ0pEV3BKaXBCbHU5eUN1ckNRekpJeDZ5cFFWaHdpNkFpRzdrbE5velRmcW5ES2hFT2FjR21DdVZmdUdBVDhIdENlM2c?oc=5"
-  },
-  {
-   "d": "05/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "Chuva forte deve atingir SP e MG neste fim de semana; Sul terá temporais",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYktWUGdBdUE5d3lEZmJ0SGR5amEzLTZEZWFXR3pkMGd4THJMWVZmZVNPbDlvYTRUMk9DSERxZ2h5SU50czY1SU53T2IwLXZsd3djQTNESTdUVUFYeGVJSkR3dVhsWjJ0NjJUTkRFQ25MeExxbWJFWlM0XzdBeXI4cnBMRHhlVWM4cjJBeWpTekVzVjdNX005OXhIRXJXVEdmaktiVExkSmVLQ2hZVk52Q0Etc094cEpiRzBGTTZ2OG1oWW5XM21SeW9DVdIB2gFBVV95cUxNYXlDNmxXUml0TnNBVEZRVzNsaGFjeGFTdkdSTE1DUVFwa1hYdlNTbDJCNmpNVldXbzVmTnZLU21Xc1UzSnlQNHQxQVJ2MGVVbzh1UUJCRlFQOWhibnJDYl9tUW5UNEtubS02QXVkTUY3ZDAyRTBrSFBMY0ZNTjlpWFlLLTZkRGUyVXpZQ0R1TzBmOUdJM2l4dnh2aUprYXUyVXVUbkNncHEzbDdKWE1zV0tXYXc1Z0xwbkV2eUc2QWFXZU8yajFRSlNkTEhCYllLSHBMQ0VnMVpEdw?oc=5"
-  },
-  {
-   "d": "04/12/2026",
-   "c": "calor",
-   "v": "G1",
-   "t": "Fim de semana terá temperaturas amenas e chuva persistente no interior de SP; veja previsão",
-   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWmlfcnI3SlV1Rk9XUUhoUE9Yd3NFSU9XRnAxdUpYeGhmNE00TURzWFE3TTl6V3hWUzdWSGY2SUxDWml4RUpObTZwcllueHIzRFpTQ21ENDVnU0t6YmVBWmZnS1dZb1h6OEI1Slg1MGdSQ0h4RXg1UTUtNnBkc0lON2RsSExJMmhTd3VJcVZUOVc0TDg2SmZSZjNnMmJOcDNST2MyMDd1Z29rX0RjM2V5cXhzblc5N0JxRmVNWkVYdFBJZDFqd051bmdWcVBWLW51T3pLZ2Y0LTJwa245dzY2MjJpM1V3LXRlOHNacm92ZE0wdFhvZGNJbk9wMNIB-wFBVV95cUxOWmlfcnI3SlV1Rk9XUUhoUE9Yd3NFSU9XRnAxdUpYeGhmNE00TURzWFE3TTl6V3hWUzdWSGY2SUxDWml4RUpObTZwcllueHIzRFpTQ21ENDVnU0t6YmVBWmZnS1dZb1h6OEI1Slg1MGdSQ0h4RXg1UTUtNnBkc0lON2RsSExJMmhTd3VJcVZUOVc0TDg2SmZSZjNnMmJOcDNST2MyMDd1Z29rX0RjM2V5cXhzblc5N0JxRmVNWkVYdFBJZDFqd051bmdWcVBWLW51T3pLZ2Y0LTJwa245dzY2MjJpM1V3LXRlOHNacm92ZE0wdFhvZGNJbk9wMA?oc=5"
-  },
-  {
-   "d": "03/12/2026",
-   "c": "alerta",
-   "v": "Folha de Alphaville",
-   "t": "Defesa Civil alerta para temporais em SP até domingo",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaWJlSWhnejRzMXFYb1NOaWdDMkx3QjlqS1RONGNZTExTYmlTY185eFk4R3prM09zdDY2NzBkcmpKU09MbWtwbTVMZV9tYXYtRzVQMmJUVDl3eWhheVF6WW9iV0l2YlU3NVpEZ1hzTFY4aGlNN1NRYUFRaEVBbVNxQzdQZG9QR0ZCUFJ4Z2NiNmdQbXJmblBCYzZvNDRqMXBkS0VB?oc=5"
+   "t": "Chuva alaga mercado em Americana",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNd3dCY0FxcGZ5WHRXNFFFa3l1NHliVWJPNEVCd3B0TEF2LTNTMUhrWEY5MzNLdEVuZi1wTXkyNXVuY2MwcEVHUURuR2FvWWJnSnRjT1BHRzJZUW5CT184MU1rbWRCMmlOaThpNXBhVWNhb0IxMHh6S3NqNFUxWGJweVR2RUVvVEhZdExnbFRwVUV1REZTVkpIUEdpbG45UdIBrAFBVV95cUxQckNZbEZCVm9FS3Y1b01yV0hPdnBwdmVXWk5qa0RCdDdxeFNFeFkzY0lJSlJyQnRQcnd2REwxNlEzSUU1MUpDUmRoTDJMd015SGwtZ3Rrd3BuRTlrekZ3VzNyTi0zWFdXcHhwZlgweEhwWDc3SnFiaEhkMHdGLTRobEMwWTUzYXlUUTZ2LXZ2TEhsR1N0NUs2TlJnMlhMQ1BzR2JERXN2N2hUM2c5?oc=5"
   }
  ]
 }

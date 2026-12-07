@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-07T01:07:06Z</updated>
-  <dc:date>2026-12-07T01:07:06Z</dc:date>
+  <updated>2026-12-07T09:53:31Z</updated>
+  <dc:date>2026-12-07T09:53:31Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>202240/2026</id>
-    <updated>2026-12-06T13:15:44Z</updated>
+    <id>202315/2026</id>
+    <updated>2026-12-06T21:59:31Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202240/2026</identifier>
+        <identifier>202315/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-06T10:15:44-03:00</sent>
+        <sent>2026-12-06T18:59:31-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -26,19 +26,14 @@
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Severe</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-12-06T10:15:44-03:00</onset>
-          <expires>2026-12-06T13:15:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Paraná</senderName>
-          <headline>Defesa Civil:PR LARANJA: Chuva c trovoadas e risco para fortes temporais nas prox. 3h na sua regiao. Fique atento. Ocorrencias, ligue 199 ou 193.</headline>
-          <description>Tempestades com chuva pontualmente intensa e condição para rajadas de vento forte e granizo na região. Evite áreas de risco e busque abrigo! Emergências 199 ou 193.</description>
-          <instruction>Veja como proceder em casos de desastres. -
-- https://bit.ly/2W1BZxy -
-- Entenda o significado das cores do alerta:
-- http://www.defesacivil.pr.gov.br/Pagina/Significado-das-cores-dos-alertas -
-- Veja a área do alerta: -
-- https://www.defesacivil.pr.gov.br/alertas-vigentes -</instruction>
+          <severity>Moderate</severity>
+          <certainty>Observed</certainty>
+          <onset>2026-12-06T18:59:31-03:00</onset>
+          <expires>2026-12-06T20:55:00-03:00</expires>
+          <senderName>Defesa Civil Estadual De São Paulo</senderName>
+          <headline>Defesa Civil:19h00 Chuva isolada na regiao metropolitana de Sao Paulo. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado nas proximas horas!</headline>
+          <description>19h00 Chuva isolada na região metropolitana de São Paulo. Tem raios e vento. Atinge municípios vizinhos. Tenha cuidado nas próximas horas!</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -46,8 +41,8 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>PARANÁ/PR</areaDesc>
-            <polygon>-24.214,-53.171 -24.175,-53.205 -24.113,-53.273 -24.049,-53.346 -23.911,-53.534 -23.847,-53.343 -23.824,-53.265 -23.856,-53.189 -23.925,-53.041 -23.975,-52.942 -24.018,-52.851 -24.06,-52.752 -24.077,-52.714 -24.166,-52.67 -24.315,-52.656 -24.461,-52.836 -24.324,-52.963 -24.214,-53.171</polygon>
+            <areaDesc>SÃO PAULO/SP</areaDesc>
+            <polygon>-23.323,-46.574 -23.326,-46.725 -23.37,-46.852 -23.446,-47.005 -23.516,-47.146 -23.625,-47.264 -23.76,-47.24 -23.86,-47.113 -23.921,-46.894 -23.899,-46.75 -23.823,-46.619 -23.723,-46.451 -23.572,-46.382 -23.43,-46.376 -23.358,-46.516 -23.323,-46.574</polygon>
           </area>
         </info>
       </alert>
@@ -58,8 +53,13 @@
     <author>
       <name />
     </author>
-    <id>202241/2026</id>
-    <updated>2026-12-06T13:16:07Z</updated>
+    <id>202316/2026</id>
+    <updated>2026-12-06T22:17:09Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>
+        <identifier>202316/2026</identifier>
+        <sender>CENAD-SEDEC</sender>
+        <sent>2026-12-06T19:17:09-03:00</sent>
+        <status>Actual</status>
+        <msgType>Alert</msgType>
+        <source>Defesa Civi
