@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-07T23:38:58Z</updated>
-  <dc:date>2026-12-07T23:38:58Z</dc:date>
+  <updated>2026-12-08T08:35:36Z</updated>
+  <dc:date>2026-12-08T08:35:36Z</dc:date>
   <entry>
-    <title>CHUVAS INTENSAS</title>
+    <title>VENDAVAL</title>
     <author>
       <name />
     </author>
-    <id>202392/2026</id>
-    <updated>2026-12-07T11:57:36Z</updated>
+    <id>202475/2026</id>
+    <updated>2026-12-07T20:43:25Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202392/2026</identifier>
+        <identifier>202475/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-07T08:57:36-03:00</sent>
+        <sent>2026-12-07T17:43:25-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,16 +23,16 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
+          <event>VENDAVAL</event>
           <responseType>Execute</responseType>
-          <urgency>Immediate</urgency>
-          <severity>Moderate</severity>
+          <urgency>Expected</urgency>
+          <severity>Severe</severity>
           <certainty>Observed</certainty>
-          <onset>2026-12-07T08:57:36-03:00</onset>
-          <expires>2026-12-07T10:56:00-03:00</expires>
-          <senderName>Defesa Civil Estadual De São Paulo</senderName>
-          <headline>Defesa Civil:08h56 Chuva e vendaval se espalhando pela regiao de Auriflama, Cardoso e Mirassol. Atinge municipios vizinhos. Tenha cuidado!</headline>
-          <description>08h56 Chuva e vendaval se espalhando pela região de Auriflama, Cardoso e Mirassol. Atinge municípios vizinhos. Tenha cuidado!</description>
+          <onset>2026-12-07T17:43:25-03:00</onset>
+          <expires>2026-12-07T19:30:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Rio Grande do Sul</senderName>
+          <headline>Defesa Civil:RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de destelhamento. Val. ate 19h30. Mantenha-se seguro</headline>
+          <description>RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de destelhamento. Val. ate 19h30. Mantenha-se seguro</description>
           <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
@@ -41,8 +41,8 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>SÃO PAULO/SP</areaDesc>
-            <polygon>-20.749,-50.657 -20.923,-50.559 -21.049,-50.256 -21.067,-50.075 -21.108,-49.68 -21.049,-49.443 -20.957,-49.372 -20.656,-49.336 -20.35,-49.421 -20.195,-49.556 -20.059,-49.839 -20.079,-50.053 -20.208,-50.309 -20.327,-50.515 -20.407,-50.611 -20.582,-50.696 -20.749,-50.657</polygon>
+            <areaDesc>RIO GRANDE DO SUL/RS</areaDesc>
+            <polygon>-31.604,-53.324 -31.851,-53.036 -31.508,-52.495 -31.204,-52.833 -31.604,-53.324</polygon>
           </area>
         </info>
       </alert>
@@ -53,13 +53,18 @@
     <author>
       <name />
     </author>
-    <id>202394/2026</id>
-    <updated>2026-12-07T12:13:06Z</updated>
+    <id>202476/2026</id>
+    <updated>2026-12-07T20:52:57Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202394/2026</identifier>
+        <identifier>202476/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-07T09:13:06-03:00</sent>
+        <sent>2026-12-07T17:52:57-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
-        <source>Defesa Civil</so
+        <source>Defesa Civil</source>
+        <scope>Public</scope>
+        <info>
+          <language>pt-BR</language>
+          <category>Met</category>
+          <event>CHUVAS INTENSAS</event>

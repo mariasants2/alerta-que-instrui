@@ -1,14 +1,35 @@
 {
- "atualizado": "2026-12-07T23:42:33+00:00",
+ "atualizado": "2026-12-08T08:40:04+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
   {
+   "d": "08/12/2026",
+   "c": "chuva",
+   "v": "Exame",
+   "t": "Após ventania e apagão, SP terá semana de chuvas intensas e risco de temporais",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbjhtVXpiTTdoZWQ0anlGZE1yUDZHQ2ZmbFJMQVNGZkFfUkhyMm91dHBubEo3WmRTQ256NnJldEhtTENZWmdpcmlhU2s2MGRINjg3VmRad25PbHNJbEtna0FKWW5RRU83SnU2VmpOZ1BsVWVvMnJMU0pwUzREQmFYdmZRVWtPal9qaFRXamRWV05OUWtmd1Q1N1BKV0xVXzd5OU8xZ0pB?oc=5"
+  },
+  {
    "d": "07/12/2026",
    "c": "chuva",
    "v": "Metrópoles",
-   "t": "O que explicam a chuva e ventania que atingiram São Paulo e o que esperar",
+   "t": "Defesa Civil: Capivari recebe ajuda humanitária após enchente.",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkcySHJLd1dSTHZZZGlkYmMwcGw5SjlOc2ZxV0RibzU0X040dkFSRWVaWTcyc3NCZlFRTUM3T1RBZ2hidjVKdTVwcDFXblN0WnlXVHFfcy1jMFpNMHJ4YWQtUURzZENPdHQxRk0yVHJLdGx3b0syUkxJQm9DdElZdU11ajBwYmpma2JTWVo3RGtXeFdJZzhSeU5KRERvQQ?oc=5"
+  },
+  {
+   "d": "07/12/2026",
+   "c": "chuva",
+   "v": "G1",
+   "t": "Estragos, vias interditadas, 1 mil desalojados e 2 mil casas afetadas: veja o balanço das chuvas nas regiões de Campinas e Piracicaba",
+   "u": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPR3FGYXVxM2RkS2hDeFA0TU94bktEYUhETTdLTTNhX3ctWTlHTl9FRWtKNktPVHlvM1A2U0czbmRCWVM4R0lucVY4eW1oei1MMUMwS3Jxd2JNYVlxdjZwUzA1QmMwdEZ3TUVMZzJfOS15d3QwMGNBTWZkUFd4WGhhV1V0V2p4MU1XZEVYdWJpUVBlbnVEbTNJX1plWm5iVmJBTGJaVTV6bUVubFhkR29BT2hjeXpzRUNCbDFuVE1oY0RZRWlFdExKXzUyLXVDRlE4S0h2X2xTQ3lzQXh2dkcyQUZXdi04bFVrbVlLTS0xOWVMNVJPSFZlLTlGZTdFYXlkOUhWNEl2RnI3YWNKLV9Jckk4cVp4WTh3c1hLcGZCS07SAa8CQVVfeXFMUHd4ai14VjNvbmRMTU1vaGVQRk5QYzdLdWpLS1lQYjNFdG82TWwxX2x4SkNwMGstbkotbDJ6eHpicnlVaHUtcDVsc3RfbEJ5c1piaS0wcFo4c0lrbGRZTkJVN1NCLUcydnJlcXlSdmo4THQtQ2pnQ0NJaHFTQnU2eVFqb3FqWl9tOXVlcUlpRHNySng3U2N0WXdIaTc5V25qLWxJQkFMWUtTZTdZVGVKRlo4N0Z1VXJ2dFpDYUtSMTZiVVdSc3BkOGRKQmtJXzZMTlNkZExjMlQ0R1VvVWdjLUFYNWd6bjQ3emctZzdYYWd2dFZVdWc2UVNXbjRsZkszYzgwNzEzbENNVVdmZC1aWVY3SE1vR01TMXFfZEU1T3JCWjJzZndCMUEyQmZCeXFN?oc=5"
+  },
+  {
+   "d": "07/12/2026",
+   "c": "chuva",
+   "v": "Metrópoles",
+   "t": "O que explica a chuva e ventania que atingiram São Paulo e o que esperar",
    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQlRvYkZXbDl2dExXMVp2eVRTMmJUeWh1aDB2RWtxWVVaLVd0cjRDVm1UakxvUHJPMi0xQUJzY2ptbGFDc2hmWGIwOVFLdVVjTy1SMjdMNTh0d2ppVDJhVDloM0NEdURSVElHdE1hSko3ZWV3alJ5MVRlbHlWQS05MVFtVVhWT0gxZHF1WWZoYTFTemNxSzlodGpyQ1pPbDlUZXVlSHYtenRyUjlEMWRJ?oc=5"
   },
   {
@@ -38,27 +59,6 @@
    "v": "G1",
    "t": "Temporal provoca estragos em SP, derruba árvores, deixa mais de 800 mil imóveis sem luz e causa prejuízos na Grande SP",
    "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVEp4c25XQnRBR3lXMFAwejB6dUV1VV8wY0NxdWVOaTloZ0lqb09QV3RXM1dSTmhaTFhyaFJPOWx0cEIwaDRzeTFheHZLUTdlQkJRTWtieG5sZ0tKamdyb2ZLTjRSbThqOG1EcExfSXQ3VDBFQTVSMVRxSjFlU3FVbVFhNTdLbGJmM2hKT1dlQ2FhZDdiNGNrZEsxZks0SDllOEk2V0V0Nm52d2docGM2VVFETXphWlRCVUdkWEl1YnhNc2JpdUdyR0xuS3ZZVllxaEJKc1FOaFk2UTJhVlF6SXlOVzE3NFlaTlBRT3lmRmg0NzMzVDlIc19GM1kxNUt40gGPAkFVX3lxTE5ySHAzUHZ3d0puWjZMdFlKZFB4clhaNG9zeWh4TDJXRTh1eVhmSGxlY2NjSGFQaFlPNEdwSGFLb1FZUU1tWWhQQ0JrUkFzc3NVUHoxellPY3k1RWpVYzNvSFhCRnZaU3dmM2h1ODFmUG1haEE3YUJUT0NoV1E5X2MwR0k1ZHFEXzZEYmx0X29EbUVZUjhFT2s3U2xIRWhYVFM5YXFLLXFPT2hZUHJhTDNUa2k2T3BqYUlWbVo3eHNsUGl3VktxVU1kS0pSd3ZVT2l4RmMxejVwZFlnNTNHbElDVnlaX010eHU1VGVQazFFWnlUMzdEc0VIQmNXM04wc0JwRFBCVWNtS1dXWEVzSjQ?oc=5"
-  },
-  {
-   "d": "07/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "'Há muitos anos não víamos algo dessa magnitude', diz Defesa Civil após temporais e alagamentos nas regiões de Campinas e Piracicaba",
-   "u": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNQ0piRjBLemZza0hYLUtiZHFXN3lOTHRKeGxzUzduYXhhN1hsVTBJRmdKcUljZ3loVk1RN0pGUk1OWWczSzRDWi1Id29yc0N6MkZsZWNuUWRxLThNUENGUTIxWFNfWHBpcEpIRDBqcGtPRDh2dWluSkJ3bEg4aURSOUd6UC13V2gxeGoxYjV2a2VKdjdSVDJNZGZxV2hTZmc3RG9pV285N29Eb2ZZXzlGUk1XZWpEY2c2eHprLXRhWHc5Z2JYSzFzYXRTWi05V3RpeUJZYWpQNFFaWWNsT3F4UHVSNWpTaEdRX2V0d20tZjM3anQyMzNJekJ3UFROZzd6WVpQUHJZaExHTldZLUtudnhObFUxZ1k0V3UwOHVLYlJXQWU4aEZ0Qk1ZUU4zYm5y0gGwAkFVX3lxTE1DSmJGMEt6ZnNrSFgtS2JkcVc3eU5MdEp4bHNTN25heGE3WGxVMElGZ0pxSWNneWhWTVE3SkZSTU5ZZzNLNENaLUh3b3JzQ3oyRmxlY25RZHEtOE1QQ0ZRMjFYU19YcGlwSkhEMGpwa09EOHZ1aW5KQndsSDhpRFI5R3pQLXdXaDF4ajFiNXZrZUp2N1JUMk1kZnFXaFNmZzdEb2lXbzk3b0RvZllfOUZSTVdlakRjZzZ4emstdGFYdzlnYlhLMXNhdFNaLTlXdGl5QllhalA0UVpZY2xPcXhQdVI1alNoR1FfZXR3bS1mMzdqdDIzM0l6QndQVE5nN3pZWlBQclloTEdOV1ktS252eE5sVTFnWTRXdTA4dUtiUldBZThoRnRCTVlRTjNibnI?oc=5"
-  },
-  {
-   "d": "07/12/2026",
-   "c": "arvore",
-   "v": "R7",
-   "t": "Temporal na madrugada de São Paulo derrubou pelo menos 302 árvores",
-   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYl9sXzBVT210bWxTbVdrRkI0TDJGbUVaUlpNSmtLS1BWaGt5RlNZTjZMSWJzcmhyWHFTOWFpaWRiWlo1NlVueHFMYUlCNXNBYjlHcENtdmE5SHZYM3d4S1RDbmFjWERvVkpsaTIwLVNGTHNNTWFMY3BDUUhKMVFCTnRRd0d4c3JtSkU1b1llMVZoMlNqTjE2RVpkeU04eVVGY0dnYmQ0VXhzUmxIVmdtT0V4d3lqSnJMQ2VxdHgwYkZFaDdRbUxkdlNIcldXTmY1?oc=5"
-  },
-  {
-   "d": "07/12/2026",
-   "c": "chuva",
-   "v": "CNN Brasil",
-   "t": "Rio Capivari sobe 4,48 metros, alaga bairros e deixa 500 desalojados",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTVNTMkhJMkRtTHRZeGFsdUNYM25IMDA4MGM2WktuM3BiRkRSVVdGTWRLZUY4Z3MtRnhXM2RBUEdRZk53ekV0TG11SXVadnlvemxvYzVlZ1g0aHlPQTlDc19Bdkk5cXhOQm55RTBjU2FyZmxNOWItQl9SVnNwSUdLZ1VBbkpyM0tTNkM3bkd5M0Rpd19fbmlvVWpsVVc4d2h4d25sT2hPWFZjbkN5OGJxQzlNck84dmc?oc=5"
   }
  ]
 }
