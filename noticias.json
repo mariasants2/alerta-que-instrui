@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T08:40:04+00:00",
+ "atualizado": "2026-12-08T20:53:41+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
@@ -7,58 +7,58 @@
   {
    "d": "08/12/2026",
    "c": "chuva",
-   "v": "Exame",
-   "t": "Após ventania e apagão, SP terá semana de chuvas intensas e risco de temporais",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbjhtVXpiTTdoZWQ0anlGZE1yUDZHQ2ZmbFJMQVNGZkFfUkhyMm91dHBubEo3WmRTQ256NnJldEhtTENZWmdpcmlhU2s2MGRINjg3VmRad25PbHNJbEtna0FKWW5RRU83SnU2VmpOZ1BsVWVvMnJMU0pwUzREQmFYdmZRVWtPal9qaFRXamRWV05OUWtmd1Q1N1BKV0xVXzd5OU8xZ0pB?oc=5"
+   "v": "Folha de S.Paulo",
+   "t": "Chuva deixa cidades do interior de SP tomadas pela água e mais de 1.600 estão fora de casa",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPUDU1U0swRE5wOWxBTG9FTTE0NFN1SjJSODhrYkwzSVpOc2RQb0ltRkNfbE12X1NJcktRR2NMUndNWXRHTXAySGNuajVyMktkMGEtbWcwNzUtUVpqRnZ3ai1hUXFWY1VoT2tRdFFYdjFHWjh2aVJrY3BVaW1uVUpaZjVnczJPb3N1MEJDTWhKbklWXzIwZkI3VUVyZGdocmNVSFhYQjcxV3puSlN3aXZER1lBWVRadm5DeDBDN3RMb1owTXl2b19nVGpxTUUtZi03bjRpREVDOEptSEE?oc=5"
   },
   {
-   "d": "07/12/2026",
+   "d": "08/12/2026",
    "c": "chuva",
-   "v": "Metrópoles",
-   "t": "Defesa Civil: Capivari recebe ajuda humanitária após enchente.",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQTkcySHJLd1dSTHZZZGlkYmMwcGw5SjlOc2ZxV0RibzU0X040dkFSRWVaWTcyc3NCZlFRTUM3T1RBZ2hidjVKdTVwcDFXblN0WnlXVHFfcy1jMFpNMHJ4YWQtUURzZENPdHQxRk0yVHJLdGx3b0syUkxJQm9DdElZdU11ajBwYmpma2JTWVo3RGtXeFdJZzhSeU5KRERvQQ?oc=5"
+   "v": "Agência Brasil",
+   "t": "Defesa Civil de SP monitora prejuízos causados por chuvas e ventanias",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMXNMeHlOTHdXcVlIZThKaGM4VzRkcXBfaC12UkdldzR4NTNVZnpMRXlXQ3lmMENXcjFldXZuQmNxNzh3dWswbmFMU3VkYzJCNWJ3d2UwX2dna21TelN4R1NxU0RELXNfN1I5eDR1dXdZX01ZV1hoSENCU2JTQkhxNUhWeGFTbmh3SktwMmpYQmJGcUUzTDJOWXYyUlV5MFNDMG1rRVdia250VzZBbDFLQkhsZ0JUNmVtMVUzclV1bUg1Zw?oc=5"
   },
   {
-   "d": "07/12/2026",
+   "d": "08/12/2026",
+   "c": "arvore",
+   "v": "CNN Brasil",
+   "t": "Cidades da Grande SP ainda têm falta de luz após temporal com ventania",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORWdrOWFWYkJueTFhQ2Z2RHRWdGdyTmtGaWxkQWRwemU2SGY4U0pVMUNKVWVPVzVnRXY3N0xfZVFSQ2VHUjZXa3FaeFZTeU9ra2ZmUTJOWUo1TmRMTGRPLUNnUldyZ3ZQQkFTNVpURzhBX1JXYTRQUHhkUmxMSEZnMDlTTHV0MWUtYlZ5WFdJeTJ3dy12ZzlfU2tKR3p5QUs5WmZLM0VqWXdkWDlWRkltRy1XSlZzbm9GTGw4Tw?oc=5"
+  },
+  {
+   "d": "08/12/2026",
    "c": "chuva",
-   "v": "G1",
-   "t": "Estragos, vias interditadas, 1 mil desalojados e 2 mil casas afetadas: veja o balanço das chuvas nas regiões de Campinas e Piracicaba",
-   "u": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPR3FGYXVxM2RkS2hDeFA0TU94bktEYUhETTdLTTNhX3ctWTlHTl9FRWtKNktPVHlvM1A2U0czbmRCWVM4R0lucVY4eW1oei1MMUMwS3Jxd2JNYVlxdjZwUzA1QmMwdEZ3TUVMZzJfOS15d3QwMGNBTWZkUFd4WGhhV1V0V2p4MU1XZEVYdWJpUVBlbnVEbTNJX1plWm5iVmJBTGJaVTV6bUVubFhkR29BT2hjeXpzRUNCbDFuVE1oY0RZRWlFdExKXzUyLXVDRlE4S0h2X2xTQ3lzQXh2dkcyQUZXdi04bFVrbVlLTS0xOWVMNVJPSFZlLTlGZTdFYXlkOUhWNEl2RnI3YWNKLV9Jckk4cVp4WTh3c1hLcGZCS07SAa8CQVVfeXFMUHd4ai14VjNvbmRMTU1vaGVQRk5QYzdLdWpLS1lQYjNFdG82TWwxX2x4SkNwMGstbkotbDJ6eHpicnlVaHUtcDVsc3RfbEJ5c1piaS0wcFo4c0lrbGRZTkJVN1NCLUcydnJlcXlSdmo4THQtQ2pnQ0NJaHFTQnU2eVFqb3FqWl9tOXVlcUlpRHNySng3U2N0WXdIaTc5V25qLWxJQkFMWUtTZTdZVGVKRlo4N0Z1VXJ2dFpDYUtSMTZiVVdSc3BkOGRKQmtJXzZMTlNkZExjMlQ0R1VvVWdjLUFYNWd6bjQ3emctZzdYYWd2dFZVdWc2UVNXbjRsZkszYzgwNzEzbENNVVdmZC1aWVY3SE1vR01TMXFfZEU1T3JCWjJzZndCMUEyQmZCeXFN?oc=5"
+   "v": "Band",
+   "t": "Capivari registra 84 pontos de alagamento e 221 pessoas desalojadas",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYzVUOUJfUFhRRnN1cDF1U0xSd09vQjczMzBjaU9iTnBUWXB5Yklpb1JVR2NESU1WX1NoamNJNUdrZnZwUmFxdXhSQTI1eVQ1OG1hLTNJcHg0MWpDcGYtX3Z0bTdUcjVxSFNIWVpFV3I1Z2xjdDg5WUl0SzF5X0xXbGlaOFFSRHlpSHJxdmUtUUt6eFVJNUcyWElQSFY2U2ZqVUhUV19n?oc=5"
   },
   {
-   "d": "07/12/2026",
+   "d": "08/12/2026",
+   "c": "calor",
+   "v": "VEJA SÃO PAULO",
+   "t": "Previsão do tempo de hoje (8): calor volta e SP chega a 27°C, mas vai chover à tarde?",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdC1yd2JqY3ZYM0hQZm1Bb3prZFB2cVNZcUptVm1kZ240b3diOTVvaG5qU1ZEM3dJa0xMbm94YS1FMnpmNFgxTkJtVDI5V2kyZW9FV1R5OVhJT3JNQTRiWEpWOTYzaXV4R0FtQ1FtSGR2M2dXRXEzNF94M2JLZXFPVkJvbTA3R3Z3TGd1d01IM21nUndZendBUk42UjlPOGdaZ0FpMXljQUlUTFF6bG9DeDk0WUJ5LVk?oc=5"
+  },
+  {
+   "d": "08/12/2026",
    "c": "chuva",
-   "v": "Metrópoles",
-   "t": "O que explica a chuva e ventania que atingiram São Paulo e o que esperar",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQlRvYkZXbDl2dExXMVp2eVRTMmJUeWh1aDB2RWtxWVVaLVd0cjRDVm1UakxvUHJPMi0xQUJzY2ptbGFDc2hmWGIwOVFLdVVjTy1SMjdMNTh0d2ppVDJhVDloM0NEdURSVElHdE1hSko3ZWV3alJ5MVRlbHlWQS05MVFtVVhWT0gxZHF1WWZoYTFTemNxSzlodGpyQ1pPbDlUZXVlSHYtenRyUjlEMWRJ?oc=5"
+   "v": "VEJA",
+   "t": "Chuvas deixam quase 3 mil pessoas fora de casa em todo o estado de São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONVNBSENzRWduYk9LblAtNGNYREJEdGRMaV9rYVlIU2ppdFNUc1ZOVjJRWFJkZ1lnbkRyR0pjYlhnZjFremVkRVdvZFhjaENGaHI3UHljNll6NVlXMmJwMk9uREszaXdsaE1kRzJLdUlMSUlNR0Njak5JWXhTUlhaekZyeWIyRW9kaHRMLVE4RmdfUzZCU3kzZXI1ekhuaDRRbnZIcURVb1A4MElzSmJ3?oc=5"
   },
   {
-   "d": "07/12/2026",
-   "c": "arvore",
-   "v": "SBT News",
-   "t": "Temporal deixa uma pessoa morta e milhares sem energia em São Paulo |",
-   "u": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLcEVNR2xUTGh3YVg4VS1nNi1aZ2MxWm0ta21rVXpNNFdnVGJvTEdJdGd2dlFGRzU4SGh5Mi13VVFwWkRrY3FNM2RxZHFpSGFHNlRHQVFQc1k?oc=5"
+   "d": "08/12/2026",
+   "c": "chuva",
+   "v": "O GLOBO",
+   "t": "Após chuvas, cidades do interior de SP estão alagadas e centenas ficam desalojados",
+   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRVFEMl9jQTdwZVZwQzF4Sk5FdmZYZHpQVHRqeEUwWFE1TkEwUDVRcDJiZ1RtYU5Sd0J4U2gxN1hUZDl5cndEV0lYTG10V19XZE5ENDkxVmp5ckdJSEJiT0Q1UGRVWk1mZC1NTUNkb0hSWXk0LWdhX2xPV0VsMmE0eGdiblJaWDZlY1Q1Z1hvWU8xbDFIZ2pJMVd0alg5ZmFiV2FWdk9ZZjNSZF9BNEtIOHp3S01MdWdna3NSVy1xbi1oOVh6NUVNMUFJVTRXZkFsNlBlTmNkVS1LODY5WDNIb19aONIB8gFBVV95cUxQS25WaHdGQ3dEeDdmaHV6bVhxeVJJZGpnOFprMnlJcGlhXzFwZ0RYQ2ttR0hVUTI2eUtKbDRTQWxENl81aktjRC1jMURRS0RLQ1BndnVfQmNvVmM5ZmV6WkNDZHdkWFg3blZSSjIyLVdVWHlEaHZvU2NsNXk2TEFNUi1DdS1JbzVjQU9hVXJFdE8xSnp3emdISnZBcW9UTlZzWXY0Nm1NLUhxeC14SGhIZXVYU2pweE9KSVZMS3JERHdUNnlFbmpLNGdwT19FMmRfaWg1SUpSRG91eDBSbWwzZGlBclI0NWE5Nm9Mc1BzZzdrdw?oc=5"
   },
   {
-   "d": "07/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "Temporal com ventania provoca estragos, derruba árvores, deixa mais de 800 mil imóveis sem luz e causa prejuízos na Grande SP",
-   "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQX2Q2cVRhSzFfQlNmU2hMWWt1cVNueWUzYVl6WnVjdGhyQS1rWDNTbm1FN3dfTEplWGhkemxfZGtlNTVSYUNFTTR4QXFRTkd4TUZVYjljV1Bkc2RwMWVZc3hkQzFrVndaZVotYkFDX1VmRmI0RWRkdDZzX3gwSlBzSTVnTmdWYVFIM0VJTnd6U1VlbzBKckt2Qmc5OUkzbnRtczF1OENjdFNuOGYzWkhad0k1T1cyZHBuNzNJenJpQTdMa3NnanBvb2dFM1F6a0oxSUdpV1VXbmE0amgxUmpua2hUa2ljYVFERXRwZ0d6bnFpNW1IVXlNVm9Ia2NMNFVNd3FVNG9qOGhrUGZuRzA00gGeAkFVX3lxTE5SWThjSGZJbTFkVHhyWE1BWjJIYkRDM0ZuWE5xWExpU0xnbW9RQkNyZzBsUzU1ZEhqekdLTl9Bbi1WZWplbWlYckVpbkY3OXRSdHZvbERRUzVwbk10bWk3OWtNTnp6dWpLYnRjS2hWUUU0UE90ZWlRVXl4VGlGdVRxNThXS1J1NmpMNXBkWW11WEU1ZWYyRGFyTWF2eHRmdjNGV0xnaktWWFJjeXNZTExIX0hIckdpeWgwQWxieDRVOTBWV25qRDhnUnVnWGNERE5kbEQ3azctT3g3UUVhd2U0bFVvWllycElneXo2WVZ1ZkVLeUkwb2cxN1ptX0dIeUE3S3FCb0lja2NtblNZU1pxSUxmU0dxN0RNMFBodmc?oc=5"
-  },
-  {
-   "d": "07/12/2026",
-   "c": "arvore",
-   "v": "SBT News",
-   "t": "Enel restabelece energia para 80% dos clientes afetados por temporal em SP",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSFo2VS1Ba2tjRlJoQTNnNnNXd2JTMTlDcTlSc3lnb2pLN2Y4NEJBOWF2bGQ0akxTSDBGRUU2Y0loYlBNaDRRbDd6SkowVE9MYXVPZjBxbG5IOVV2eWV0bGlfMkUxNnZoZjQ0S2txOVBwdnlRMEtNOFc1YWY5aV9sRVZRVENtTFZwTHZVMlZZeFZLZ1lZbWREZGVGdlI1bkRvWHEzV2J1c2ZNS0lxWEFhZi1hb3NrQQ?oc=5"
-  },
-  {
-   "d": "07/12/2026",
+   "d": "08/12/2026",
    "c": "arvore",
    "v": "G1",
-   "t": "Temporal provoca estragos em SP, derruba árvores, deixa mais de 800 mil imóveis sem luz e causa prejuízos na Grande SP",
-   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVEp4c25XQnRBR3lXMFAwejB6dUV1VV8wY0NxdWVOaTloZ0lqb09QV3RXM1dSTmhaTFhyaFJPOWx0cEIwaDRzeTFheHZLUTdlQkJRTWtieG5sZ0tKamdyb2ZLTjRSbThqOG1EcExfSXQ3VDBFQTVSMVRxSjFlU3FVbVFhNTdLbGJmM2hKT1dlQ2FhZDdiNGNrZEsxZks0SDllOEk2V0V0Nm52d2docGM2VVFETXphWlRCVUdkWEl1YnhNc2JpdUdyR0xuS3ZZVllxaEJKc1FOaFk2UTJhVlF6SXlOVzE3NFlaTlBRT3lmRmg0NzMzVDlIc19GM1kxNUt40gGPAkFVX3lxTE5ySHAzUHZ3d0puWjZMdFlKZFB4clhaNG9zeWh4TDJXRTh1eVhmSGxlY2NjSGFQaFlPNEdwSGFLb1FZUU1tWWhQQ0JrUkFzc3NVUHoxellPY3k1RWpVYzNvSFhCRnZaU3dmM2h1ODFmUG1haEE3YUJUT0NoV1E5X2MwR0k1ZHFEXzZEYmx0X29EbUVZUjhFT2s3U2xIRWhYVFM5YXFLLXFPT2hZUHJhTDNUa2k2T3BqYUlWbVo3eHNsUGl3VktxVU1kS0pSd3ZVT2l4RmMxejVwZFlnNTNHbElDVnlaX010eHU1VGVQazFFWnlUMzdEc0VIQmNXM04wc0JwRFBCVWNtS1dXWEVzSjQ?oc=5"
+   "t": "Cerca de 50 mil clientes seguem sem luz na Grande SP um dia após temporal, diz Enel",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPREtuMVlTdWc2QkxuNW9CSVZsS25JTUZuRlV0NkpjV0x3ejZCenc3cWdwN2Y1dFM3clp5Sms5U0k4S3AwMnZ0LVdFdFFZY3dXRnc1N2lNQUtka3lkdnlvZUFVWXdLWG1YcFBWdkpEQ002Tm5DM3R0M0EzYUhuU2pSYlhSOWlYYzhzZ0xaTXg0SDlud1J1cDYyMzhXTnBqMV82UzhpN09ES1Q5VTd5a1NPY09FbWlPQ0toWWlZejE2UWtWNXVQQ1J1ODl0OGd5WFM1a19pb0RhOUfSAecBQVVfeXFMTmZvSVBSb1hYcm00TnlxaUtxaWlTbHVoeEh1Q2ZXaHNNU1Vlb2k3ZDBMR3czTHVGTE1POHdhYWdQZDBQV1phdlVYSU9STGF5YUVEdFF2aVpWUXBZTmlEOGZPNWhORzYtNWRSUVhEdThnZkJzQ1lFNDAzdy1tMGhYQWtlMFJfOVc0ZG51V1FhQ1h1QktpYmpzOHpxUTFaVi1DWS1WZ0diVXlhQ200SVFIQWhUckQwbTlLalhDV3NyVTV2bnVFNVZzclU3d2E0eTA2V2J3U25ZQ1RFOFNPVjlMdkE4OFpjN3dB?oc=5"
   }
  ]
 }

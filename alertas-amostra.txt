@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-08T08:35:36Z</updated>
-  <dc:date>2026-12-08T08:35:36Z</dc:date>
+  <updated>2026-12-08T20:48:58Z</updated>
+  <dc:date>2026-12-08T20:48:58Z</dc:date>
   <entry>
-    <title>VENDAVAL</title>
+    <title>TEMPESTADE LOCAL/CONVECTIVA - GRANIZO</title>
     <author>
       <name />
     </author>
-    <id>202475/2026</id>
-    <updated>2026-12-07T20:43:25Z</updated>
+    <id>202496/2026</id>
+    <updated>2026-12-08T10:07:14Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202475/2026</identifier>
+        <identifier>202496/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-07T17:43:25-03:00</sent>
+        <sent>2026-12-08T07:07:14-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>VENDAVAL</event>
+          <event>TEMPESTADE LOCAL/CONVECTIVA - GRANIZO</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Severe</severity>
-          <certainty>Observed</certainty>
-          <onset>2026-12-07T17:43:25-03:00</onset>
-          <expires>2026-12-07T19:30:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Rio Grande do Sul</senderName>
-          <headline>Defesa Civil:RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de destelhamento. Val. ate 19h30. Mantenha-se seguro</headline>
-          <description>RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de destelhamento. Val. ate 19h30. Mantenha-se seguro</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <severity>Moderate</severity>
+          <certainty>Likely</certainty>
+          <onset>2026-12-08T07:07:14-03:00</onset>
+          <expires>2026-12-09T00:00:00-03:00</expires>
+          <senderName>Defesa Civil Estadual de Goiás</senderName>
+          <headline>Defesa Civil: Possibilidade de chuvas e ventos intensos nas proximas 24 horas, com risco de alagamento e raios. Emergencia 193.</headline>
+          <description>NMET publica aviso iniciando em: 08/12/2026 07:00. Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.</description>
+          <instruction>Em caso de rajadas de ventos NÃO se abrigue debaixo de árvores, pois há risco de queda e descargas elétricas; NÃO estacione veículos próximos a torres de transmissão ou placas de propaganda; EVITE usar aparelhos eletrônicos ligados à tomada; EVITE transitar em ruas alagadas e andar nas águas de enchentes e NÃO deixe as crianças brincarem nestas águas; NÃO se aventure a enfrentar correntezas; Se abrigue em local seguro; Em caso de emergência, ligue para o Corpo de Bombeiros (193).</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,30 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>RIO GRANDE DO SUL/RS</areaDesc>
-            <polygon>-31.604,-53.324 -31.851,-53.036 -31.508,-52.495 -31.204,-52.833 -31.604,-53.324</polygon>
-          </area>
-        </info>
-      </alert>
-    </content>
-  </entry>
-  <entry>
-    <title>CHUVAS INTENSAS</title>
-    <author>
-      <name />
-    </author>
-    <id>202476/2026</id>
-    <updated>2026-12-07T20:52:57Z</updated>
-    <content type="text/xml">
-      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202476/2026</identifier>
-        <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-07T17:52:57-03:00</sent>
-        <status>Actual</status>
-        <msgType>Alert</msgType>
-        <source>Defesa Civil</source>
-        <scope>Public</scope>
-        <info>
-          <language>pt-BR</language>
-          <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
+            <areaDesc>/GO</areaDesc>
+            <polygon>-12.42,-50.16 -12.416,-50.159 -12.412,-50.158 -12.409,-50.156 -12.402,-50.151 -12.398,-50.146 -12.396,-50.143 -12.395,-50.142 -12.395,-50.144 -12.395,-50.144 -12.395,-50.146 -12.395,-50.146 -12.396,-50.148 -12.397,-50.149 -12.398,-50.15 -12.4,-50.154 -12.4,-50.155 -12.401,-50.157 -12.402,-50.158 -12.404,-50.159 -12.404,-50.161 -12.405
