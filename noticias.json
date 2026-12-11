@@ -1,9 +1,44 @@
 {
- "atualizado": "2026-12-11T01:51:27+00:00",
+ "atualizado": "2026-12-11T17:47:23+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "11/12/2026",
+   "c": "chuva",
+   "v": "Folha de S.Paulo",
+   "t": "Chuva em São Paulo cresce 82,4% entre novembro de 2025 e 2026, com destaque para o litoral norte",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOS09PaXZGMm52Q2U2SnR1RERxTGE1Rlo4T0VWNUIzQzFOUGU4YjJiamNfZElqaXFjSXU1Tmo4VjZ4SExhOHlDalhqWF93T08zOUxhcS0zOHl1UlVlM0p1ZmFCZWYzdWJwRzJFVzRrc25RSUFrRGZtNUp4WHNJaGhDNWJ4bFlpOWxMM1gtcG1HcUk0NFR3Q0djb3g5cHFNNFg5RTdoT1RWVi0zZTVrRmRIT3VqckhaRWtvazdJRXpNTHhDczdIYnBFYVBwaV9FZzhsV3BQRElTcXlnbEo4aENYQg?oc=5"
+  },
+  {
+   "d": "11/12/2026",
+   "c": "chuva",
+   "v": "R7",
+   "t": "Deslizamento interdita rodovia entre Rio e São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORW44eDl0UDFRVXdndDRRSllRblYzWmFtcU5TVGxWcHBlRVNlREhqOXZNMUJqMnJ1MllIMGQ3Rnpvak44SzNDRUVVc0dISDdpcnNRbzk4SVBteVJ4MHdPTUpuLTJxWjZfUGtXMDEyQV90Y2YtZjhYRG1EU2pHZnVUdlg3cUYxcThFeWdsSWVOMmJTOGRnTWVpNDRKeWRhWjFiVnNjZg?oc=5"
+  },
+  {
+   "d": "11/12/2026",
+   "c": "alerta",
+   "v": "CNN Brasil",
+   "t": "Defesa Civil alerta para chuvas fortes em grande parte do estado de SP",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNktVNWhraWlJMmZPNUpVNmE5dE5VY0UyXzJTa1laUDhjaWFpX2Y1Z0dOLW5kNTdubVZmajdCbk5uSG9jSHN3bUxCb3FBckxaNVBhYTVTQWltWFJ3a3hmcFJBblhQMjNZaGhMQ1JDVTNibVlxUHpnYnFGeWZOcFU2WEw4TElQRnpRRk96dEFMYWpyMDc3SnEtSk1sM0pRbERMSlBFd3dMUzNYQ3RLdDhGWHZ2eHI1WC1FVl9zVA?oc=5"
+  },
+  {
+   "d": "11/12/2026",
+   "c": "chuva",
+   "v": "Metrópoles",
+   "t": "Temporais e ventania em SP podem se estender até domingo, diz Defesa Civil",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdnI5SUdIalNtczYzWkdyTUs0R05yNWRxTGQ3M0ttNUE5NlRWNFpGY3pWR2szOU1QbnFkY2U4YVZMMUI1ZkMtb082NmVTNHRVVXJDcUZoaXUwTmYybzk3SjlSd2xFWF84b3NlcW1SN0NibWJvUmVWdlBUdmloN09fSEpEN0xnR3dhS1ZLdlVtZ1FHRGxicEpkckNyQ0I4eW9nd0NKbmVQMHFYdUdvdU1Z?oc=5"
+  },
+  {
+   "d": "11/12/2026",
+   "c": "chuva",
+   "v": "O GLOBO",
+   "t": "Ciclone extratropical se afasta, mas mantém tempestades em São Paulo, PR e SC; veja previsão para o fim de semana",
+   "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNeDhfMTVIV0FNWHk5SU0tV3ZnV2ZPeXUzN1hPQlRQbW81N3lxV0ZTWVVjZjNoWmdJaERsRU5nRGR3QUQxWWFiZzNJZVhHYktVcjNpQnJvN1U3SmpIVE1CQWRrZm82UjNTRVBOYmdBVk1xOEg5dGJLbk9aWDZFSlBKcFA4TWdJTlZlYmFtWEhRbk9yR29tTW10V0VuSGhCUl9uVlpRX2lydnVpZ1QyU1dsZWhFeGlpNmlJRUxhaWxDTF9oaU1hbnRCc01ib0l6dDltUVM2N0NoNVFjTkk4UUpCUmVJcHFnZ0JFSDNabzFqcUxNRk83SWM2ekhzSEJBOUwycWV6YtIBkwJBVV95cUxQS3o1djBMZDh3VUF3bi1oczlIdmozRzVZbUFaVHNjYzBLblYyY2hVM2VUWGhIMXJuWVVyLV9Eb3dDWWJoTGpkTlF2ZTdDQmNsX3l1R2FubFZhM2NGUW1za21HUFFtUGRqY1JhVmM1R3RFVy1iZGYwc0M3QTBiMk1KeTFMTGt3SklyYlVCV1hHS2dydlZNNlUzWkxsb3ZFRTM5Nzk3RE9TbERmcDRjVHp5eW51Z0tOek51M3ZjbTJrZm1JZ2RkeXZKNHFsdHk1N0Ita3VfVlZnOXVaTllmZlNjbzM0MEpUR2xVd2JMU3JuenlPOUtKcXc0OS1zY3ROUXBsYkFIdGxIZEg4bDFLTWpqcHhqMA?oc=5"
+  },
   {
    "d": "10/12/2026",
    "c": "alerta",
@@ -24,41 +59,6 @@
    "v": "Estadão",
    "t": "Pancadas de chuva persistem em SP um dia após temporal causar desabamentos",
    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeUFZYy1LN0ozeXIyOTBjNDdGRXctbkdDdmhWcUdxcUhObVpRNjV0NGh2WjN3QklLcWlwN1VKUmh3MDJuQzNHU3lHd2dCbk1FazBrRXItaG55NjNDeDlSWVg5RDFzRjFPM0NmZWNOaXg1N1hyY2x6Wm5ZRXFTWEZtU3RxNEQ1RXI2SllOXzhoWmpuYmpTdGJjNW5fb2oySloyVXRybUFtMzk2TUJfY2pVVVU0OE9pVzJtZ0tJc29Gd3MyN2xVcy1pbHg2ZUg1U01ucWNEbENjSmM?oc=5"
-  },
-  {
-   "d": "10/12/2026",
-   "c": "chuva",
-   "v": "Poder360",
-   "t": "Chuvas deixam desalojados em SP; nova frente fria avança",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjVrTzJLZnRkakVFQU9LQzVBd01yaHBTMElHb2tPbWFzWWJJUWFJU3lCeEFOVENIYTNuTGVGZHpHbGk4bE1WcjBDUS1QWUljbGpOR0x5ZXFKNXByLWJfRUQ3ak5YUEt2eHpPTm5STW5vQXNvUnNxVXlJa3g5cGFUc2dkeXVMcFhWLWh6ZGRZS1JncF9vOWZkVDNObjc5QQ?oc=5"
-  },
-  {
-   "d": "10/12/2026",
-   "c": "alerta",
-   "v": "VEJA SÃO PAULO",
-   "t": "Previsão do tempo de hoje (10): SP entra em alerta laranja para temporal com granizo",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSjFhVER4ZHh3OElPLWVHdS1rQWhER3RLMGk2aWZNekY1UUZBRnU1VjlmQjlOQ1EzeVN2Q1lpSHdIVlhyQ3BPUF9YYm82S2ExaXVxRDdjZDZHQ0NLQVNQZTRfcjV2NE04UnhrcGdxUXdXc2syV0p3ZEFoX2Z0b0NidVVOaklIMmtrYWR3cXotT2F1cXRWSWNYMGNRa0RSVW1KemVsblBtbDVWbVdpOXYzZFNubFhOUWkyNEE?oc=5"
-  },
-  {
-   "d": "10/12/2026",
-   "c": "chuva",
-   "v": "Exame",
-   "t": "São Paulo decreta emergência em 10 cidades e prevê mais chuva",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWnctRU1oTFh2Y2N6Q0RPOXgydHA5U2FiQnBiSXVLRDVySF9hbEs0ZlI5TS1YNUE2NEI1R0pkUDAyWWZ6SmotYW5JU3VISDNJeHZkYWJVd0N2Y3NRSXBfNThsNXdoZXhmVHBPb3NLckJNVjNDRF9SQ20zb2pibDRlaFdqVjZhdk9sa19xc19hR0E?oc=5"
-  },
-  {
-   "d": "10/12/2026",
-   "c": "arvore",
-   "v": "R7",
-   "t": "Temporal em São Paulo provoca destruição e arrasta cinco carros e um ônibus",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZWJrZ1NXOF93WklBMVg3RWJNNENlQ0FfZEVFbC11VmhVSGFmbU8wU1NqdDRMYWE4WW9Xd3RkXzZhVVVBbW1VWmZIdE9ZblN4Njd0WjdxZlhNbzRudEVMQWdXbXRzR2l3ZTR6a2wzZVJEU25LRVNQQ0xrWi01eHlZLWNGT0dyLVFSYzNyWi1sMGduMlVpaVpNVkJhd3lDNHdsT3o2MW5iblRWdmdTeGYyTmx1OHFiNVlXZEFHVXA3YUJZU1U?oc=5"
-  },
-  {
-   "d": "10/12/2026",
-   "c": "chuva",
-   "v": "O GLOBO",
-   "t": "Chuvas fazem SP decretar situação de emergência em dez cidades do interior",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON19VRTl0MDRnTmd0S2FnVmxGbTAtLXNubXRDZUtScFJnaUY4d3VfeEJfNUQ2ZGtndW5EYTFrdzhvLXNXZkNrampkTnBreWc3TVRiRExuUXNtWGxHemtyRlE3ZU1ZcUpzd0JlcDJXRWlHME1vUWdBMDBKVEJUcXFnVzZtSEhKZjgxWWFDNXFFV3BxWE4yb1ZlaEsyWFB3T0JoOHVQcGFhMzF2QU9JU2hxTU5pejZHUGY4RlFFdENJV0dyUndINjFRM3JUUV8wYzdwVW0tVDUxMULSAecBQVVfeXFMUGRESUM3NmlEN2lIbUl3XzFvbWhJbGUwdEFFanpxWWU2WVNaMG1ubHJOZ05wa05wQmpxbXVoRlVsV2xrbmgzREhwTVhZX2dFX1pDQnJTMzJySjhrbF9GNW9nMmFCcWR1NGxCcHpUSGxjZVdIOEVQSk5SazF4SGJObnlWWGQ0czdzaDdDVkJxVUpKRGlXUS1hUGFhRDY1RlMyeUMtV0x6VElZb1dFVUxGU0JlbzVlMGF6VEFkc0JJUWtLUkRnQUwwbDlPbVM0UkdwTG9tQzJUWWhQckdZQ0tlVmdMREYxZ1hZ?oc=5"
   }
  ]
 }
