@@ -2,38 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-10T08:21:10Z</updated>
-  <dc:date>2026-12-10T08:21:10Z</dc:date>
+  <updated>2026-12-11T01:48:46Z</updated>
+  <dc:date>2026-12-11T01:48:46Z</dc:date>
   <entry>
-    <title>CHUVAS INTENSAS</title>
+    <title>DESLIZAMENTOS</title>
     <author>
       <name />
     </author>
-    <id>202795/2026</id>
-    <updated>2026-12-09T20:23:20Z</updated>
+    <id>202979/2026</id>
+    <updated>2026-12-10T13:56:29Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>202795/2026</identifier>
+        <identifier>202979/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-09T17:23:20-03:00</sent>
+        <sent>2026-12-10T10:56:29-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
         <scope>Public</scope>
         <info>
           <language>pt-BR</language>
-          <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
+          <category>Geo</category>
+          <event>DESLIZAMENTOS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Severe</severity>
-          <certainty>Possible</certainty>
-          <onset>2026-12-09T17:22:00-03:00</onset>
-          <expires>2026-12-09T19:25:00-03:00</expires>
+          <severity>Extreme</severity>
+          <certainty>Likely</certainty>
+          <onset>2026-12-10T10:56:29-03:00</onset>
+          <expires>2026-12-11T10:00:00-03:00</expires>
           <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
-          <headline>Defesa Civil:Alerta de Tempestade Severa com vendaval e chuva forte. Proteja-se!</headline>
-          <description>Alerta de Tempestade Severa com vendaval e chuva forte. Proteja-se!</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <headline>Defesa Civil:ALERTA DE RISCO GEOLOGICO: Risco Muito alto de Deslizamentos em Andradas/MG. Atente-se a locais de encostas, quedas de muros e desabamentos.</headline>
+          <description>ALERTA DE RISCO GEOLÓGICO: Risco Muito alto de Deslizamentos em Andradas/MG. Atente-se a locais de encostas, quedas de muros e desabamentos.</description>
+          <instruction>Fique atento a rachaduras em paredes e no solo, inclinação de árvores e postes, surgimento de água nas encostas e movimentação do terreno. Ao identificar sinais de deslizamento, abandone imediatamente o imóvel e procure um local seguro, afastado da encosta. Não retorne à área de risco sem autorização dos órgãos competentes. Acione a Defesa Civil pelo 199 ou os Bombeiros pelo 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>MINAS GERAIS/MG</areaDesc>
-            <polygon>-22.135,-46.209 -22.135,-46.21 -22.135,-46.21 -22.135,-46.211 -22.135,-46.211 -22.135,-46.211 -22.135,-46.211 -22.135,-46.212 -22.135,-46.212 -22.135,-46.212 -22.135,-46.212 -22.135,-46.213 -22.135,-46.213 -22.135,-46.213 -22.136,-46.213 -22.136,-46.213 -22.136,-46.213 -22.136,-46.213 -22.136,-46.213 -22.137,-46.214 -22.137,-46.214 -22.137,-46.214 -22.137,-46.214 -22.138,-46.214 -22.138,-46.214 -22.138,-46.214 -22.138,-46.214 -22.139,-46.215 -22.139,-46.215 -22.139,-46.215 -22.139,-46.216 -22.139,-46.216 -22.139,-46.216 -22.139,-46.217 -22.139,-46.217 -22.14,-46.217 -22.14,-46.217 -22.14,-46.217 -22.14,-46.218 -22.14,-46.218 -22.14,-46.218 -22.14,-46.218 -22.141,-46.219 -22.141,-46.219 -22.141,-46.219 -22.141,-46.219 -22.141,-46.219 -22.142,-46.22 -22.142,-46.22 -22.142,-46.22 -22.142,-46.22 -22.142,-46.22 -22.143,-46.22 -22.143,-46.221 -22.143,-46.221 -22.143,-46.221 -22.143,-46.222 -22.143,-46.222 -22.143,-46.222 -22.143,-46.222 -22.143,-46.22
+            <areaDesc>Andradas/MG</areaDesc>
+            <polygon>-21.926,-46.57 -21.926,-46.57 -21.926,-46.57 -21.926,-46.571 -21.926,-46.571 -21.926,-46.571 -21.926,-46.571 -21.926,-46.572 -21.925,-46.572 -21.925,-46.572 -21.925,-46.572 -21.925,-46.573 -21.925,-46.573 -21.925,-46.573 -21.925,-46.573 -21.925,-46.574 -21.925,-46.574 -21.925,-46.574 -21.926,-46.574 -21.926,-46.574 -21.926,-46.574 -21.926,-46.574 -21.926,-46.574 -21.927,-46.575 -21.927,-46.575 -21.927,-46.575 -21.926,-46.575 -21.926,-46.576 -21.926,-46.576 -21.926,-46.576 -21.926,-46.576 -21.927,-46.577 -21.927,-46.577 -21.927,-46.577 -21.927,-46.577 -21

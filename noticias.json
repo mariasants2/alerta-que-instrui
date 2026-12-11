@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T08:23:27+00:00",
+ "atualizado": "2026-12-11T01:51:27+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
@@ -7,58 +7,58 @@
   {
    "d": "10/12/2026",
    "c": "alerta",
+   "v": "UOL Notícias",
+   "t": "SP alerta para temporais em todo o estado; chuva pode chegar a 60 mm",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNUFZdHhleXBwSjJHOUJ1Zk9ibFd1T1doYWJSQmpxcWpuN2xodTZ5M1dNSWpyR3NYZHZacEtSVjZuYkR5cmhEeml6WWg0VDlTUXRoRDhsX1I5cElsM0VBendOQkI2RWltMnlGUlpZeWpLRjliN1M4cnZTOHRTLTNuOHFnSjh5Q2pJYXYzV3BfQlRycWRsNlFsb0s5VlgxWmlFVm5qQlp1anhjRGs4ODAwXzBFWEhTcFdQd05HODFVVHdHSExxS2Y0dXFjMmZDWTk1S1lZVQ?oc=5"
+  },
+  {
+   "d": "10/12/2026",
+   "c": "chuva",
    "v": "CNN Brasil",
-   "t": "São Paulo volta a entrar em alerta de perigo para chuva nesta quinta (10)",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWkozaVZyeFFYaUd0S2lUcE9Vc0F3ZHpsSXNqcTBYb2lpd0FFOW44Umx4RWk2NE1kdHpFTDdaN3FKdDloU1JlWl9BOUdYMmdzbVU4dnFZMGx6eldEejQxWEFUaDBQdFpSR0FyczY1LVJscTdpVVNTV0Y3Y1c2QzFaU1VlcUNWUFl2N1ZMN1g2SHVzTks2SmhjNkJwenZ4eXQ0eTdJVzZtVUJhVFRPSER0QWg5WG1yWjBvWGNBNU93?oc=5"
+   "t": "Força Tarefa realiza trabalho de limpeza após alagamentos em Capivari",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUFB2NHZmVlBmdWN0cVo5MExJcTIwUnRtODRKZ3lrMDIyeVZreWtBdlBEUmxfUnFEU3FJTHRYYlFCbHRXNEFBN1hBS0F0ckJIeHpMUldfSlJBZkpNQm5mT2E1Zk5VNTRSMTR1VzRTUF8zcHlsYzJ6dVZwaVp4Q1c4OS0xd3liV0QxYVlUYnJad214ZnF4Ukhud18zOG93bWc0SThLN2t6WG5lYUFSUlo0SVpSVERXa2wwcVUw?oc=5"
+  },
+  {
+   "d": "10/12/2026",
+   "c": "arvore",
+   "v": "Estadão",
+   "t": "Pancadas de chuva persistem em SP um dia após temporal causar desabamentos",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeUFZYy1LN0ozeXIyOTBjNDdGRXctbkdDdmhWcUdxcUhObVpRNjV0NGh2WjN3QklLcWlwN1VKUmh3MDJuQzNHU3lHd2dCbk1FazBrRXItaG55NjNDeDlSWVg5RDFzRjFPM0NmZWNOaXg1N1hyY2x6Wm5ZRXFTWEZtU3RxNEQ1RXI2SllOXzhoWmpuYmpTdGJjNW5fb2oySloyVXRybUFtMzk2TUJfY2pVVVU0OE9pVzJtZ0tJc29Gd3MyN2xVcy1pbHg2ZUg1U01ucWNEbENjSmM?oc=5"
+  },
+  {
+   "d": "10/12/2026",
+   "c": "chuva",
+   "v": "Poder360",
+   "t": "Chuvas deixam desalojados em SP; nova frente fria avança",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjVrTzJLZnRkakVFQU9LQzVBd01yaHBTMElHb2tPbWFzWWJJUWFJU3lCeEFOVENIYTNuTGVGZHpHbGk4bE1WcjBDUS1QWUljbGpOR0x5ZXFKNXByLWJfRUQ3ak5YUEt2eHpPTm5STW5vQXNvUnNxVXlJa3g5cGFUc2dkeXVMcFhWLWh6ZGRZS1JncF9vOWZkVDNObjc5QQ?oc=5"
   },
   {
    "d": "10/12/2026",
    "c": "alerta",
-   "v": "Folha do ABC",
-   "t": "Defesa Civil de SP emite 27 alertas em atenção a ventos fortes na Região Metropolitana",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQVFZUzFUX1RQaGxRbTJVZVoyWU14WHEtVWtXSnhLRE92ZnlTX19yZm9HblFxZ0lWRUlFYUZYdVlzbG9sVUZEYlMyMXRkTnI1cEVoVTdjdzF0NmRvYmllMHFlRkEzUEEwUHlWTVRadkRDWVg1NmJINVg5NXd1T2RWNkk2M3JmeFQ4SW5NVlJ0YWhlY2Y2QjIxU1RuRFdFWlZEZW5sNEMzUGV2YWFTc2VFRVFVSQ?oc=5"
+   "v": "VEJA SÃO PAULO",
+   "t": "Previsão do tempo de hoje (10): SP entra em alerta laranja para temporal com granizo",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSjFhVER4ZHh3OElPLWVHdS1rQWhER3RLMGk2aWZNekY1UUZBRnU1VjlmQjlOQ1EzeVN2Q1lpSHdIVlhyQ3BPUF9YYm82S2ExaXVxRDdjZDZHQ0NLQVNQZTRfcjV2NE04UnhrcGdxUXdXc2syV0p3ZEFoX2Z0b0NidVVOaklIMmtrYWR3cXotT2F1cXRWSWNYMGNRa0RSVW1KemVsblBtbDVWbVdpOXYzZFNubFhOUWkyNEE?oc=5"
   },
   {
-   "d": "09/12/2026",
-   "c": "arvore",
-   "v": "Metrópoles",
-   "t": "Cidade de SP registrou 678 raios durante temporal desta quarta (9/12)",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSHE3V0pPX0Z2Z05DMF9rb2wxeW5vR2UyLTFpYkJ4SG1vZmxaLUdwSmFsX0I0bVh3c0F6Z2JvWjZ3dkRSdTJQUUZCX3lmOTAzSGNHTER1WjRXalV0Ykt0UGZ6V0VDRXAxWnlBVjIwakNUSWJoQnNzdmJaZUpsYk9Bbk9pOVhaOWpGT1dwV3ZKaHhlcnZNZUp4S1dRb0UtcnJkRTJCNnR0WQ?oc=5"
-  },
-  {
-   "d": "09/12/2026",
-   "c": "alerta",
-   "v": "Metrópoles",
-   "t": "Defesa Civil alerta para risco de temporais em SP até quinta-feira (10/12)",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEdQTjNVT1lCa2t3cTROSk00RzVLTmVyTl90UVVaNmRNMkNJa3o0aFlFNXQwZGxqNnlPX3ZDcGlROWs5VnBqV3g4d3pqNUl4eXZfQjl0bWZvZmFjLUpYN0FHU2RzQUxucWNlTjM5bHR4UFM3aEY5anVpQ21zWmNDNzYwLVR0YzI1dHROYWFqZ09mX0dlSE1abTloalBBczExMTNZdVRCc2pzVi1hbFE?oc=5"
-  },
-  {
-   "d": "09/12/2026",
+   "d": "10/12/2026",
    "c": "chuva",
-   "v": "Agência Brasil",
-   "t": "Estado de São Paulo registra enchentes e alagamentos com chuvas fortes",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeVJYUExXRjZGNmNNeGtKdkFCZ0VVdGFoTnZfWG90MEI4NmNDX1dpS3c4clRJZ0E3X2ZjYUpiZDRhOUtvUVowTXRBNVd2NllUSEFaZ3RQTU1RSWdBMENBUGZ5Mkw2aVdVZHR4aTJrelJyM29ndTY0SlRURTNXdnZ0cTBWaEJ4anBFU0ZZUlpUd1JMejJ4MzhjYi1xWmxpUl9hVmVpdDlWcUlJbjI1bkRSRWx1eThZX3J6MXpIdEtGeE45Nmp0WWhF?oc=5"
+   "v": "Exame",
+   "t": "São Paulo decreta emergência em 10 cidades e prevê mais chuva",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWnctRU1oTFh2Y2N6Q0RPOXgydHA5U2FiQnBiSXVLRDVySF9hbEs0ZlI5TS1YNUE2NEI1R0pkUDAyWWZ6SmotYW5JU3VISDNJeHZkYWJVd0N2Y3NRSXBfNThsNXdoZXhmVHBPb3NLckJNVjNDRF9SQ20zb2pibDRlaFdqVjZhdk9sa19xc19hR0E?oc=5"
   },
   {
-   "d": "09/12/2026",
+   "d": "10/12/2026",
    "c": "arvore",
-   "v": "band.com.br",
-   "t": "Temporal provoca estragos e empilha carros na Zona Sul de São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQUUtT0RGN2w4eGJpejdySkxTbGRtNmlQUWdSQmVzM1FPdHJWenp2bUJfX0J0ZmItM2xCM2p0VWxMZ1YwNjF2MWh1T3pEN0pCT2FYd1M4MF93QjVqd2IyRUx3VUg4XzU5bVlEcmx3bDktWlZPWC1IYjAteF9ia1RTR19kNGs4SmRNOTZ1WUJPUWFrWldtS0dWQkV3T2pwNUtUV25zbEJrZG15M09iZFlfdVVCSTFSTlRXVi1zUw?oc=5"
+   "v": "R7",
+   "t": "Temporal em São Paulo provoca destruição e arrasta cinco carros e um ônibus",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZWJrZ1NXOF93WklBMVg3RWJNNENlQ0FfZEVFbC11VmhVSGFmbU8wU1NqdDRMYWE4WW9Xd3RkXzZhVVVBbW1VWmZIdE9ZblN4Njd0WjdxZlhNbzRudEVMQWdXbXRzR2l3ZTR6a2wzZVJEU25LRVNQQ0xrWi01eHlZLWNGT0dyLVFSYzNyWi1sMGduMlVpaVpNVkJhd3lDNHdsT3o2MW5iblRWdmdTeGYyTmx1OHFiNVlXZEFHVXA3YUJZU1U?oc=5"
   },
   {
-   "d": "09/12/2026",
-   "c": "alerta",
-   "v": "CBN São José dos Campos e Vale",
-   "t": "Defesa Civil emite alerta severo para temporal em São José dos Campos e Jacareí",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdktESVRVNXpzY2NWVTdxMGp3WFBxSW4zOUtGUE5JZHEwMHpIZkdLb21GRUpoRENvdmlqQ2JJMzhCeVp4eUQ1Sm5LVXk1NEVCd1BHWldfOUQxSkduUE0tbzZKajR3YVYtem54UEx6X1g1V214Z1MxN05SbmNUODZGZmlwQXZIQ2Fabm1KVzNZS093eGh0TWtBaU4tMXAxZXpfTmRtWUlSR04xTDQ?oc=5"
-  },
-  {
-   "d": "09/12/2026",
+   "d": "10/12/2026",
    "c": "chuva",
-   "v": "band.com.br",
-   "t": "CET atua na retirada de carros após alagamento em São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMDYyS2piRjZRVHpxbTFUVTdSaVFoVE1ycFpIMUE5cFhjUEplVjczQkVLRzJEM05yZnc3WkIzb2xfNjJwR0lJN0lRamhoZnB5dFhEa19MaU1MVXNORDFpSUFhQTNQRm5Gd01mXzdxT1NzdzQ0MWxkcTNmTHhsX1p5R013QXU1SVJyd1ZOcF9FQ0hpTWFreUFCLU85VjR5Zk1tTVd1TDZ2aEQyS0ppTXkwYy1B?oc=5"
+   "v": "O GLOBO",
+   "t": "Chuvas fazem SP decretar situação de emergência em dez cidades do interior",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxON19VRTl0MDRnTmd0S2FnVmxGbTAtLXNubXRDZUtScFJnaUY4d3VfeEJfNUQ2ZGtndW5EYTFrdzhvLXNXZkNrampkTnBreWc3TVRiRExuUXNtWGxHemtyRlE3ZU1ZcUpzd0JlcDJXRWlHME1vUWdBMDBKVEJUcXFnVzZtSEhKZjgxWWFDNXFFV3BxWE4yb1ZlaEsyWFB3T0JoOHVQcGFhMzF2QU9JU2hxTU5pejZHUGY4RlFFdENJV0dyUndINjFRM3JUUV8wYzdwVW0tVDUxMULSAecBQVVfeXFMUGRESUM3NmlEN2lIbUl3XzFvbWhJbGUwdEFFanpxWWU2WVNaMG1ubHJOZ05wa05wQmpxbXVoRlVsV2xrbmgzREhwTVhZX2dFX1pDQnJTMzJySjhrbF9GNW9nMmFCcWR1NGxCcHpUSGxjZVdIOEVQSk5SazF4SGJObnlWWGQ0czdzaDdDVkJxVUpKRGlXUS1hUGFhRDY1RlMyeUMtV0x6VElZb1dFVUxGU0JlbzVlMGF6VEFkc0JJUWtLUkRnQUwwbDlPbVM0UkdwTG9tQzJUWWhQckdZQ0tlVmdMREYxZ1hZ?oc=5"
   }
  ]
 }
