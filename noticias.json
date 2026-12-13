@@ -1,9 +1,23 @@
 {
- "atualizado": "2026-12-12T08:57:53+00:00",
+ "atualizado": "2026-12-13T01:04:48+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "12/12/2026",
+   "c": "alerta",
+   "v": "G1",
+   "t": "Defesa Civil emite alerta de chuva forte e rajadas de vento no Alto Tietê até domingo",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOEx5ZVluNVozVHZDbDlLcDBBRDlBVjV4Rk9YR1VCYm5ual9HMTBiT1Z0LXJPSzFfdzRTSHlhS1d4SDZJWkVtNlBTY0x5c21ITG1vdTVrVElYd2RQcGs1VTVsdXBkX08wdDByLTdsLWlrQkxZUl9yUklEQU9ITWRXcU1lTFdaSW51eWFQWU1IMUt3X245Z3JmQjM0RVFRa1g5clAtcDk3UWdpUWVXZUpPeWFmSmNOb2NpSVZuTVJFYnhhVGR3VHpGQlI4OFAydnRxWU1ZemUwc1U1bWpuV1JRSWM5RlpYR0Zn0gH3AUFVX3lxTE8yTHoyTGIzSXlNdWZLemlURTNySXI3cHVYcW0xN3FDR3BCZGFHUVhSLWo2d0tHZW5DQnJfbUdVWWVOamRYZFNFUDlPZHNWZU83cEJLYTYyUHdreGJKMEJva1Z2RXg0bmZna19BMXNKM1BMSWExZlhjMmRTb1NmdzFxOHh1dzRRWmRmNEd2MmFnSERGaW5Va002QjhuZFVKRGExaVkxNFdZOVBWOUo5NnNWY1NRbEpodXhaLUZYcE1acnJNRTNLRlRzRDdVeEg5aDBqaHdBWE9rc0NwQnFhc2VMYlNRaVh1TjdLWXlWMmFWZ1pRVjBQUU0?oc=5"
+  },
+  {
+   "d": "12/12/2026",
+   "c": "alerta",
+   "v": "Agência Brasil",
+   "t": "Defesa Civil alerta para temporais no estado de SP até domingo",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1ZJdzU5cW9UQjd6NThucmJiZG9PaFdEdkYwUE1XUE9haHQyRWZ3RWRFbUtuY1QycTU3T3k5SUFBOFJTUGl1UzNJWG5qUjVFS1NFZnNLSklPRlFuZVlyaTFhblVOazYyWWhmdS1xUzc2REwyRzV4Z2ZKRTVLQS1xM3lQRGtrMks4dWF5Zlk3LXpKQ053VTVZc0xKd2JXczFYMXI3c1ZvYW9DMkxlNFlHYkNnX3Nxd0VoMUJoUmxZakw1SXM?oc=5"
+  },
   {
    "d": "12/12/2026",
    "c": "alerta",
@@ -20,13 +34,6 @@
   },
   {
    "d": "11/12/2026",
-   "c": "chuva",
-   "v": "CNN Brasil",
-   "t": "Chuva deixa vários pontos de alagamento em São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU2pndGNWa3ZzTnQ5RU03TmVSY2hHU1haOG1aRHlCOXBRTGEtTkdSSU9pMndrNDZrZkZJSHBURGF2R0szUms0eEw5b1AzMDl1d1hSUUlyMzFZNkY3S1hNZkJyUzl0UUgtWGh2M0xfTVgwUmJtaUw4dERUWTl6OXRyZjRwWTR6a21GLU5Rck82alJLNlJLdHFaNGJiY1ByU2tEb0NZdg?oc=5"
-  },
-  {
-   "d": "11/12/2026",
    "c": "alerta",
    "v": "CNN Brasil",
    "t": "Chuva em SP: 500 desabrigados, alerta na capital e vítima atingida por raio",
@@ -36,8 +43,15 @@
    "d": "11/12/2026",
    "c": "chuva",
    "v": "G1",
-   "t": "Deslizamento de terra derruba casa na Grande SP; bombeiros fazem buscas por duas pessoas da mesma família",
+   "t": "Deslizamento de terra derruba casa na Grande SP; não houve registro de vítimas",
    "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVDc2V0ZpWU1qNzdjVTkxMDJ4X1hRWTRRM1JkcDg2MTMwRW1YN2JTeS1ldzVTbDFBN0NQX0huM1BtNW5MRjdYRFVMTm05Um1pWFNoUWRYYk5DZEFxZms2cjNORzFrM0Mxalp5ak9pV0ZURDVZMDFnbko5cy04VTRnQlN2XzdwQ0dtN1hlbkk2dDRVYjQ3Rm5VWEVaVjk5QzRUOEYzYVNtNjJFVEpnMHZQSkk5ZW1CVkVBZlJOeHhzNG0wdWNMNFZ5cGZmZ0x0UmpRTWZUSFNkb2hjRDFOcHk4aUVISGtEWFlhUjh5S3hJb3RpVVMtWmfSAYQCQVVfeXFMTS1tbm5Hb2g5VnN4WGNTd3JtWndwNG00a0lhME5jRkJ5ck5vZXIwZDNpLWlVVk01U1Nod1M2aXJmeEVpc29jRnN2Qjk3SXo1b1laY1FWT0FmMkdHVFpuSm5rc0dvejcxWE5jN0hqRVd0WWRQcmdOMW5mSGJrbTV1ZE04UXVZV1ZERzVRSDVyeUFxNVVKY0dhYzNHZWFOUXc0UDFYSXg3TzcxQlQ4QVRWWUN3d21zMjdsOEdZTHhfRjFfdVdmeDA0QzRick8tazlkX2lfOGx6bDUwYllJb3UyV2h5VVhhSnpBMkNSR0FEWVdmeFFUa1hjNTVmSW5HenBna0tCRHk?oc=5"
+  },
+  {
+   "d": "11/12/2026",
+   "c": "chuva",
+   "v": "G1",
+   "t": "Deslizamento de terra atinge três carros e interdita duas casas em Serra Negra",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc3FIMFB1WldQUDlDRzFCZUFPNjhYbUx2UE83cVpSNER1UG1ib2lLODdsdnhiZ2NHN0ZDTzNEUFR0MzJ3WmpxZ2VodUhicDRkOEw5MWZmT2xpaUM1Z2QtN0pvVHBQNFhTYk5rcnh5cVBkSkJrR2VsVzRrdXc3d0F5R09fUklnbVBZWHAyX2g3Y3B4alR0ejcxSEwzUUlfa0xzZzBPRUh6dWlRSUR2QU4zU0hVYUQ4cjNjSlhwY3V2ZWNkczZuSUc2MGhoZVFLZDAtbEw5QlN2eVNzQTDSAeoBQVVfeXFMTWYzMUFReXlYeDNNMzhhU0lTTjloZS0yQjc5OUx5aVc5a2tQX2RFRVhRejlMR3RWNUo5U25MREFURS1EZTVwcUpaQkJNVE5id0hVTUdvTFFJUVBsdUhqZW1xUHEzTHBTaU0yZFVKQ0VaZXc3WUJ1Sk1aRnJVNU5hc3R0aG9PcnNOUFloM19lSXhMZlNoblE4dUpBazFGa2w4SDF4T1RkTnpKYnppZXRFMlNiNDdwbjdBQTg4aWpaUHFZdkl0bHhCa2FYTExrbE1fdkpzekNlNDRVRlR3dl9pR1pzeGRLOXIzOGJ3?oc=5"
   },
   {
    "d": "11/12/2026",
@@ -45,20 +59,6 @@
    "v": "G1",
    "t": "Vídeo mostra força de tempestade que atingiu litoral de SP; VEJA",
    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYjlfQmJGNE81Sms3eDFVRHVfWHMxeGRlYWlCTHJHNG1kZGtFTUdxS3BNZC1xamtYRnZfM3ZHUlFDLWNRSTNNME11SnlRZ2dOSmhIYTJ1QjR2OGVxRGpOdmJSQnEzRFdlRDlHT2lHMU45QzlscmJIOFY2cFpzVXAtTzhGQkZaTXBzQXU1dmljbHVMSVFCOWRSZzlIa1Zac3RTQXRQWkNsal8zUGt0RWpJUXJzZ2tITllEQUZKZFkxLXdqMGZn0gHTAUFVX3lxTFB3OEJFQzZ3NGNheERvVUt5dnBOX1ZOTGVGOUxLNkdlV3lGd0lPUWtzdmlKcVpFVkFNeC1VTW9GTXcyOXM0dG5vS2xkNm1RckpGcnR2ZFh5QndZeWRKUjhzS19TYXRZYWpjRzgtQmRHcTloY1JtVUItczhxLW9tSTFBazkzTHMzeVNzNXVFbENyYmNJcmNwUXpaeEprdzBIMlBWeUVSenREdlA4MXR0NWFtNm1yQ0k2UkpoS1l1ZFBKRmtZY09rVGJNZ2pieE9BUEJkcGc?oc=5"
-  },
-  {
-   "d": "11/12/2026",
-   "c": "chuva",
-   "v": "SBT News",
-   "t": "São Paulo registra chuva todos os dias há mais de dois meses",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU09VMVhiWjJmTEIzVWZ3VDdjaDBhc2NtZ3czaHNjS3ViZkI4TzBUbzVEOVlNTVdZN3k3UUVGNTJUS1h3dF9mZ1k3WksydTktRkQ5NnJiU3ZTTjQwTFJyaDZqbUpzaG1wc2FLWmxkb2p5dkhKQ3M1bmU0ZHlRVk51SFZXbm8zMm5JUk9WU0JWcEIyc3pUcUk3OFE5UHIwTmRaZk1qbTFB?oc=5"
-  },
-  {
-   "d": "11/12/2026",
-   "c": "alerta",
-   "v": "Metrópoles",
-   "t": "Toda a cidade de São Paulo está em alerta para alagamentos em meio a chuvas",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNY3NsLU5VYjhyODJGVC1hU2l4cnBadHJGZmJFc3l4V1dFLWE3X1Y5eE5aS3NOdnZWUXNycEtVWDZuNEJQNmRGalFieTZWNGw3WEZvdTY4R0VaR1NVVUI5RjloRGZZcTgwQTBtMVNkVGRqVHZVMlJ6ZkRDdzZ1MnBwdktJZDNWTWp5cmoxdHAzSUQ3eDMydmY3RHE3NzNULVJiaXF2VmhLb0RnTjY4YjJCSXVB?oc=5"
   }
  ]
 }
