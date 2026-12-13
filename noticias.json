@@ -1,9 +1,16 @@
 {
- "atualizado": "2026-12-13T01:04:48+00:00",
+ "atualizado": "2026-12-13T14:24:01+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "13/12/2026",
+   "c": "chuva",
+   "v": "G1",
+   "t": "Após mais de 70 dias de chuva, Grande SP registra nove deslizamentos e desabamentos em uma semana",
+   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX0lSN0dqenZIY0hzU21hWnhmb1JyR1Y3d3EwMDd2MXAtMVFhLWlwb1NhZmlXMmtPZm9ZdWVSY1UtY2ZKclgxdXZrQUEwbC1zSlF4SFJpQ1BZWEVwME5kd3RvM3hVZUVBMW5xRnViN3ItamltRDJKVTRrWjhvLUsyQXFDYzBFYjFSWkJIUnZYYkFsQnhManZLZThIMXRhcFhXSFdFNGtzV2l1VEVCNEJVQjA0ckRwR0FjeG5KdW5oa2NNblhibnFscDFhRDBQeDhPeEY5RkVpYnpiNlZyclppMzBCRWdiNE9jOWlv0gH6AUFVX3lxTFBqSVhZSWdoSzI1ZDBWSmlvMlRoZXRLTjJGY1NySW0yVk9FVkJlNzNveTdOS0MwSUhtaHVrUll4Z2hKVnEzTkFIQ3Boc2UtcGZTa3NDSkxWOVpKaGZodXkyb28tU1NjWHpPMjVBODVDUFdVOUl1NnMydFNiZ0dQem1hbFY2c1M2Rlp6MDJJWE5GQUJBaVJQWklpYmhRVlFKZGFDRUxvWUhMMmJEWUxsbU9lM2NLc2lMeU10VDJQQkFMb2hIbGR1QVdkXzE3YUtCbEhibnotaDFuSVp5QjA0T21UMFBNYXBoVUthdFZneVRQWWl0UWg1NFREOHc?oc=5"
+  },
   {
    "d": "12/12/2026",
    "c": "alerta",
@@ -52,13 +59,6 @@
    "v": "G1",
    "t": "Deslizamento de terra atinge três carros e interdita duas casas em Serra Negra",
    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPc3FIMFB1WldQUDlDRzFCZUFPNjhYbUx2UE83cVpSNER1UG1ib2lLODdsdnhiZ2NHN0ZDTzNEUFR0MzJ3WmpxZ2VodUhicDRkOEw5MWZmT2xpaUM1Z2QtN0pvVHBQNFhTYk5rcnh5cVBkSkJrR2VsVzRrdXc3d0F5R09fUklnbVBZWHAyX2g3Y3B4alR0ejcxSEwzUUlfa0xzZzBPRUh6dWlRSUR2QU4zU0hVYUQ4cjNjSlhwY3V2ZWNkczZuSUc2MGhoZVFLZDAtbEw5QlN2eVNzQTDSAeoBQVVfeXFMTWYzMUFReXlYeDNNMzhhU0lTTjloZS0yQjc5OUx5aVc5a2tQX2RFRVhRejlMR3RWNUo5U25MREFURS1EZTVwcUpaQkJNVE5id0hVTUdvTFFJUVBsdUhqZW1xUHEzTHBTaU0yZFVKQ0VaZXc3WUJ1Sk1aRnJVNU5hc3R0aG9PcnNOUFloM19lSXhMZlNoblE4dUpBazFGa2w4SDF4T1RkTnpKYnppZXRFMlNiNDdwbjdBQTg4aWpaUHFZdkl0bHhCa2FYTExrbE1fdkpzekNlNDRVRlR3dl9pR1pzeGRLOXIzOGJ3?oc=5"
-  },
-  {
-   "d": "11/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "Vídeo mostra força de tempestade que atingiu litoral de SP; VEJA",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYjlfQmJGNE81Sms3eDFVRHVfWHMxeGRlYWlCTHJHNG1kZGtFTUdxS3BNZC1xamtYRnZfM3ZHUlFDLWNRSTNNME11SnlRZ2dOSmhIYTJ1QjR2OGVxRGpOdmJSQnEzRFdlRDlHT2lHMU45QzlscmJIOFY2cFpzVXAtTzhGQkZaTXBzQXU1dmljbHVMSVFCOWRSZzlIa1Zac3RTQXRQWkNsal8zUGt0RWpJUXJzZ2tITllEQUZKZFkxLXdqMGZn0gHTAUFVX3lxTFB3OEJFQzZ3NGNheERvVUt5dnBOX1ZOTGVGOUxLNkdlV3lGd0lPUWtzdmlKcVpFVkFNeC1VTW9GTXcyOXM0dG5vS2xkNm1RckpGcnR2ZFh5QndZeWRKUjhzS19TYXRZYWpjRzgtQmRHcTloY1JtVUItczhxLW9tSTFBazkzTHMzeVNzNXVFbENyYmNJcmNwUXpaeEprdzBIMlBWeUVSenREdlA4MXR0NWFtNm1yQ0k2UkpoS1l1ZFBKRmtZY09rVGJNZ2pieE9BUEJkcGc?oc=5"
   }
  ]
 }

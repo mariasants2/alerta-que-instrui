@@ -2,38 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-13T01:01:07Z</updated>
-  <dc:date>2026-12-13T01:01:07Z</dc:date>
+  <updated>2026-12-13T14:19:39Z</updated>
+  <dc:date>2026-12-13T14:19:39Z</dc:date>
   <entry>
-    <title>INCÊNDIO FLORESTAL - INCÊNDIOS EM ÁREAS NÃO PROTEGIDAS, COM REFLEXOS NA QUALIDADE DO AR</title>
+    <title>TEMPESTADE LOCAL/CONVECTIVA - GRANIZO</title>
     <author>
       <name />
     </author>
-    <id>203335/2026</id>
-    <updated>2026-12-12T13:04:39Z</updated>
+    <id>203493/2026</id>
+    <updated>2026-12-13T02:22:21Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>203335/2026</identifier>
+        <identifier>203493/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-12T10:04:39-03:00</sent>
+        <sent>2026-12-12T23:22:21-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
         <scope>Public</scope>
         <info>
           <language>pt-BR</language>
-          <category>Fire</category>
-          <event>INCÊNDIO FLORESTAL - INCÊNDIOS EM ÁREAS NÃO PROTEGIDAS, COM REFLEXOS NA QUALIDADE DO AR</event>
+          <category>Met</category>
+          <event>TEMPESTADE LOCAL/CONVECTIVA - GRANIZO</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Moderate</severity>
-          <certainty>Possible</certainty>
-          <onset>2026-12-12T10:04:39-03:00</onset>
-          <expires>2026-12-13T10:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Amazonas</senderName>
-          <headline>Defesa Civil:ALERTA RISCO MODERADO: Qualidade do Ar.  Acompanhar as previsoes meteorologicas. Siga as orientacoes da defesa civil local.</headline>
-          <description>Na manhã do dia 12/12/2026, os sensores de qualidade do ar instalados nos municípios citados acima registraram concentrações de material particulado fino (MP2,5) superiores a 15 µg/m³, considerando a média de 24 horas. Esses registros classificam a qualidade do ar como MODERADA. Nessa condição, parte da população em geral pode apresentar efeitos à saúde após 24 horas de exposição.</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Beba líquidos para proteger as vias aéreas. Evite trabalho pesado, atividades e exercícios ao ar livre. Umidifique o ambiente com umidificadores, bacias de água ou toalhas úmidas próximos à cama. O uso de máscaras do tipo ¿cirúrgica¿, pano, lenços ou bandanas podem reduzir a exposição às partículas grossas. Pessoas vulneráveis e doentes crônicos devem evitar exposição. Procure uma unidade médica ao notar dificuldade</instruction>
+          <severity>Extreme</severity>
+          <certainty>Observed</certainty>
+          <onset>2026-12-12T23:22:21-03:00</onset>
+          <expires>2026-12-13T00:10:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Rio Grande do Sul</senderName>
+          <headline>Defesa Civil:RS: Alerta VERMELHO p/ tempestade c/ GRANIZO GRANDE na prox. hora. Risco MUITO ALTO de destelhamento. ABRIGUE-SE. Emerg.190/193</headline>
+          <description>RS: Alerta VERMELHO p/ tempestade c/ GRANIZO GRANDE na prox. hora. Risco MUITO ALTO de destelhamento. ABRIGUE-SE. Emerg.190/193</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 190 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,30 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>AMAZONAS/AM</areaDesc>
-            <polygon>-3.283,-59.138 -3.279,-59.152 -3.276,-59.159 -3.272,-59.17 -3.265,-59
+            <areaDesc>RIO GRANDE DO SUL/RS</areaDesc>
+            <polygon>-29.197,-56.207 -29.461,-56.142 -29.353,-55.206 -28.791,-55.491 -29.197,-56.207</polygon>
+          </area>
+        </info>
+      </alert>
+    </content>
+  </entry>
+  <entry>
+    <title>GRANIZO</title>
+    <author>
+      <name />
+    </author>
+    <id>203494/2026</id>
+    <updated>2026-12-13T02:29:37Z</updated>
+    <content type="text/xml">
+      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>203494/2026</identifier>
+        <sender>CENAD-SEDEC</sender>
+        <sent>2026-12-12T23:29:37-03:00</sent>
+        <status>Actual</status>
+        <msgType>Alert</msgType>
+        <source>Defesa Civil</source>
+        <scope>Public</scope>
+        <info>
+          <language>pt-BR</language>
+          <category>Met</category>
+        
