@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-14T05:14:12Z</updated>
-  <dc:date>2026-12-14T05:14:12Z</dc:date>
+  <updated>2026-12-14T22:52:42Z</updated>
+  <dc:date>2026-12-14T22:52:42Z</dc:date>
   <entry>
-    <title>CHUVAS INTENSAS</title>
+    <title>TEMPESTADE LOCAL/CONVECTIVA - VENDAVAL</title>
     <author>
       <name />
     </author>
-    <id>203563/2026</id>
-    <updated>2026-12-13T17:25:12Z</updated>
+    <id>203686/2026</id>
+    <updated>2026-12-14T10:53:54Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>203563/2026</identifier>
+        <identifier>203686/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-13T14:25:12-03:00</sent>
+        <sent>2026-12-14T07:53:54-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
+          <event>TEMPESTADE LOCAL/CONVECTIVA - VENDAVAL</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
           <severity>Severe</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-12-13T14:25:00-03:00</onset>
-          <expires>2026-12-14T10:00:00-03:00</expires>
-          <senderName>Defesa Civil de Petrópolis (RJ)</senderName>
-          <headline>Defesa Civil:PETROPOLIS Previsao de chuva moderada a forte podendo vir com raios. Evite areas alagadas/inundadas. Emergencia 199. 13/12 14:25</headline>
-          <description>Devido a áreas de instabilidade, há previsão de pancadas de chuva moderada a ocasionalmente forte, podendo vir com raios e rajadas de vento em Petrópolis.</description>
-          <instruction>Não trafegue em áreas inundadas; fique atento aos sinais de deslizamento. Em caso de raios: desligue aparelhos elétricos, fique longe de tomadas e não fique em atrás descampadas. Em caso de rajadas de vento: evite áreas abertas; fique longe de árvores, estruturas metálicas ou objetos soltos. Procure local seguro. Em caso de emergência: ligue 199 (Defesa Civil) ou 193 (Corpo de Bombeiros). Fique atento aos comunicados oficiais da Defesa Civil.</instruction>
+          <certainty>Observed</certainty>
+          <onset>2026-12-14T07:53:54-03:00</onset>
+          <expires>2026-12-14T09:50:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Rio Grande do Sul</senderName>
+          <headline>Defesa Civil:RS: Alerta LARANJA Condicao de ALERTA p tempestade c vento e granizo Risco ALTO de alagamentos e destelhamento. Val. ate 09h50 Mantenha-se seguro</headline>
+          <description>RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de alagamentos e destelhamento. Val. ate 09h50. Mantenha-se seguro</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 190 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Petrópolis/RJ</areaDesc>
-            <polygon>-22.206,-43.026 -22.205,-43.026 -22.205,-43.027 -22.204,-43.028 -22.203,-43.028 -22.202,-43.028 -22.202,-43.029 -22.202,-43.029 -22.202,-43.029 -22.202,-43.03 -22.202,-43.031 -22.202,-43.032 -22.203,-43.032 -22.203,-43.032 -22.204,-43.032 -22.205,-43.034 -22.206,-43.034 -22.206,-43.035 -22.206,-43.035 -22.206,-43.036 -22.207,-43.037 -22.207,-43.037 -22.206,-43.038 -22.206,-43.038 -22.205,-43.038 -22.205,-43.038 -22.205,-43.038 -22.204,-43.039 -22.204,-43.039 -22.204,-43.039 -22.204,-43.039 
+            <areaDesc>RIO GRANDE DO SUL/RS</areaDesc>
+            <polygon>-27.117,-53.348 -27.117,-53.348 -27.118,-53.344 -27.119,-53.34 -27.118,-53.31 -27.126,-53.298 -27.126,-53.297 -27.129,-53.296 -27.129,-53.296 -27.129,-53.296 -27.129,-53.296 -27.133,-53.292 -27.135,-53.292 -27.141,-53.292 -27.163,-53.301 -27.178,-53.309 -27.194,-53.318 -27.209,-53.32 -27.216,-53.318 -27.217,-53.313 -27.217,-53.31 -27.21,-53.303 -27.196,-53.291 -27.189,-53.277 -27.185,-53.268 -27.17,-53.242 -27.171,-53.23 -27.171,-53.229 -27.171,-53.229 -27.177,-53.219 -27.191,-53.196 -27.191,-53.191 -27.191,-53.188 -27.183,-53.181 -27.18,-53.178 -27.159,-53.174 -27.154,-53.173 -27.15,-53.172 -27.14,-53.165 -27.139,-53.161 -27.138,-53.157 -27.14,-53.151 -27.141,-53.149 -27.17,-53.14 -27.17,-53.14 -27.17,-53.14 -27.177,-53.133 -27.178

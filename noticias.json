@@ -1,9 +1,16 @@
 {
- "atualizado": "2026-12-14T05:15:01+00:00",
+ "atualizado": "2026-12-14T22:55:40+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "14/12/2026",
+   "c": "arvore",
+   "v": "G1",
+   "t": "Estrutura de posto desaba durante temporal no interior de São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeUlKNDgyTVNORWtiemRnaFVyZkVlUWFUWjhaSW4wNlFjYVYzeC1UUW5uSGVaT2FLel9CZUZSeUhlMkxXQktXUVNkSzdTaEVzS2pZR2hzU0FxZ1luR0lUQ011RGJtbWJCUjJqelNFMDRNazJGeGgyLS01bHVsTnRFbFpBVUc2MjJnSjFxeE04c2J0NWd1NlNJZ1dFLUtqTmNDUnRoQlBzOHRfYXhBYlVLN09WRi1oOF84SktpXzRDSkhac09JUjQ0YW5yS3lIU2ZCSFJSRtIB4wFBVV95cUxPYjdZRHBGMXBNWkRYQ1k1U3Z0cnRWb21rcDZHbDdJNWxBeEJlYUFhdW5GUGtyZzBKckhCZVBNdS00WnR4UDlNSHdUVEk3THhZYW1yMnJtOEx3ZXRMOTNQNmVSdG9rUU9OSDBmeHBPZVBmQUhLN0E1ZkVMUHcxWG96VDlDMlB4S3VTMFVjczludHVCVERvNmE3WGZxcDJmZFJ5WVJlZWYwYWk3Z29sM2Y2MlZsMmN4Y3ZCeTc5SFNkUkxaSEdoRXg5OUNvRGZobUdQdnRPWGk1VUlhV0I5d0ppM0c4VQ?oc=5"
+  },
   {
    "d": "13/12/2026",
    "c": "calor",
@@ -20,10 +27,24 @@
   },
   {
    "d": "13/12/2026",
+   "c": "arvore",
+   "v": "G1",
+   "t": "VÍDEO: Ventania arrasta guarda-sóis e carrinho de praia durante temporal que matou trabalhador no litoral de SP",
+   "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOUFBHQ2M5RUNqVEFRek1zcjdaUVpuUVZtYnhtUEhWdlFWWHI2dDZBbWNOdVhJcDdmbFBlVWQ2UlhYc0Z1QnVheXZfclhvQXV2VjZnOVY0OVNCV3Z2SW1YR3hxRk9faDd6emhRY2NEUXBEQ096ZFdyZVhuTFhMS2tmMHRiM1B3QTlENVBQUG8tY0tCQ2VFN0FrbWdranoteU1MVzhMUWNGZ2szNDVBMzdMS2p5c1oxSnVsLWJMV3Q0VmZvUG5OSHpJSEJ2MFJTQjN3U1Y5V2lYQmFnaWtFQUxOUmdlLTdqQkZiWVkxZm9LSVN6WHdTcjB6TG9NeGRlcmpMTDBR0gGSAkFVX3lxTE5VcHJodnRob1UzQUdMaWNCQTV5NWRwY3E3dzRlN2wzcG5SU0t3Y3o5RXc2aDV2S1NIdDFwNE9rTFFhT29xWEh4SWRrM1dvWUdEa01ENmRZekJUSnMwSTJlNjA5Z1lGQkN5bTgyeHNWekRDNFlQY25ibmZ2bFdXUjVkRkV0X3Z6MkVwNDhvMmhreWJHd1JqQjBKM0hhTmY1Tzk4QzhJV2wxR1ljeV9mVmZEbkpxR1VvOEdkSGVNZGxURUxPRlpZWVZUcnBfT01xb2lkUmZoWXVyRmo4RWNnNDUzVkxYZmhGd0NfVF83WGtCTkZ4MWFvcmRacDhNOXkwQnNoYUNXRGlzRjFrV3NGeVdpMEE?oc=5"
+  },
+  {
+   "d": "13/12/2026",
    "c": "chuva",
    "v": "G1",
    "t": "Após mais de 70 dias de chuva, Grande SP registra nove deslizamentos e desabamentos em uma semana",
    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQX0lSN0dqenZIY0hzU21hWnhmb1JyR1Y3d3EwMDd2MXAtMVFhLWlwb1NhZmlXMmtPZm9ZdWVSY1UtY2ZKclgxdXZrQUEwbC1zSlF4SFJpQ1BZWEVwME5kd3RvM3hVZUVBMW5xRnViN3ItamltRDJKVTRrWjhvLUsyQXFDYzBFYjFSWkJIUnZYYkFsQnhManZLZThIMXRhcFhXSFdFNGtzV2l1VEVCNEJVQjA0ckRwR0FjeG5KdW5oa2NNblhibnFscDFhRDBQeDhPeEY5RkVpYnpiNlZyclppMzBCRWdiNE9jOWlv0gH6AUFVX3lxTFBqSVhZSWdoSzI1ZDBWSmlvMlRoZXRLTjJGY1NySW0yVk9FVkJlNzNveTdOS0MwSUhtaHVrUll4Z2hKVnEzTkFIQ3Boc2UtcGZTa3NDSkxWOVpKaGZodXkyb28tU1NjWHpPMjVBODVDUFdVOUl1NnMydFNiZ0dQem1hbFY2c1M2Rlp6MDJJWE5GQUJBaVJQWklpYmhRVlFKZGFDRUxvWUhMMmJEWUxsbU9lM2NLc2lMeU10VDJQQkFMb2hIbGR1QVdkXzE3YUtCbEhibnotaDFuSVp5QjA0T21UMFBNYXBoVUthdFZneVRQWWl0UWg1NFREOHc?oc=5"
+  },
+  {
+   "d": "12/12/2026",
+   "c": "chuva",
+   "v": "BandNews",
+   "t": "São Paulo não teve um dia sem chuva em outubro",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOERPOTYtNHRCVkpWVTJWVkxuVUJSei02WjRtbzY1TU5SSHcyd29nMWpDRFR2emhZRHpGbk9GckRNcHpFamNpNnRKV3dQQjFuRVpiZkNfZnUxdkFFOVdhaW93UTV1OWtJVlhjVjdfZXN1eG1UUU1fQ1hpSVBNSnk1LWRiWWFYbVFfcmc?oc=5"
   },
   {
    "d": "12/12/2026",
@@ -38,27 +59,6 @@
    "v": "Agência Brasil",
    "t": "Defesa Civil alerta para temporais no estado de SP até domingo",
    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ1ZJdzU5cW9UQjd6NThucmJiZG9PaFdEdkYwUE1XUE9haHQyRWZ3RWRFbUtuY1QycTU3T3k5SUFBOFJTUGl1UzNJWG5qUjVFS1NFZnNLSklPRlFuZVlyaTFhblVOazYyWWhmdS1xUzc2REwyRzV4Z2ZKRTVLQS1xM3lQRGtrMks4dWF5Zlk3LXpKQ053VTVZc0xKd2JXczFYMXI3c1ZvYW9DMkxlNFlHYkNnX3Nxd0VoMUJoUmxZakw1SXM?oc=5"
-  },
-  {
-   "d": "12/12/2026",
-   "c": "alerta",
-   "v": "Folha de S.Paulo",
-   "t": "Cidades paulistas têm alerta para chuva intensa com rajadas de ventos no fim de semana",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmRsRk1ENDFWSlIzdkROem9zTUJMb1VJTGFlMmR5OTB2ck8zaFZFQWtsb3ViRkVsRUR5M0hBY0o4bWtUVGhRRXBna3pTWXF0YkhoVHE1V2NGcmxaOHRuU0tKcEhLYmJxa0owdVdCSTFDR0NuS2Y1U2JTZFVVWjJRNnVxUEtxY0FpMDljdDg0dGVsQmpRMHpZaHVZNWJ5Z0trVENqSVl5LS1hbHlHVGVvZFozbk5mTE5Gc2FaZ3VQTW1zY19ZYkRlTk40cHhiZzNsTlVtTk1wTQ?oc=5"
-  },
-  {
-   "d": "11/12/2026",
-   "c": "chuva",
-   "v": "CNN Brasil",
-   "t": "São Paulo não teve um único dia sem registro de chuva desde outubro",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTXVXamplNlphbzlDOTB3Q2gyczJ0emNrUkw3T182Qkk4bzJlX0I3U1FCWGFNa2pDcjlsa1I4QlNCOEpxMV8teThlcXZHQVdFVFpZTnlvZlZWUENHVmgtcGhHSi1kOTJsbGRWZGFmbURCWWYwa3BHOXg3S1BEblN2UnJ4R29FUmZFcnEwd25jalh3SVRnS3k0bDNNSjUzU1dQblVOTVhRSjR1SjVnY19lZUsxVDdfcmwt?oc=5"
-  },
-  {
-   "d": "11/12/2026",
-   "c": "alerta",
-   "v": "CNN Brasil",
-   "t": "Chuva em SP: 500 desabrigados, alerta na capital e vítima atingida por raio",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQzdxeW5rckIxZUl0Y0RGcU5RYW5Rc1lNdDdFcFBrMFNlSlFQSXBId2cxamExVzVFMFVrS3dadGl0M1d3QlA3ME9kTV84M2VWWXhwbDFWSTdyT2xuNHZGT2RnU0tfMS1LbjlGd1JsTzM3dklaa09Rdzd1bzZLVXFuTC1sZ0FVdUl1TzY1OElhSnJLZ3dFeUw5NHEyUlJiOXg3TnpfQklZY3RycWVVLUxrNVIydWN0UW01Wl8tcmd3VWk?oc=5"
   }
  ]
 }
