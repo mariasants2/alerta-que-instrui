@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-13T14:19:39Z</updated>
-  <dc:date>2026-12-13T14:19:39Z</dc:date>
+  <updated>2026-12-14T05:14:12Z</updated>
+  <dc:date>2026-12-14T05:14:12Z</dc:date>
   <entry>
-    <title>TEMPESTADE LOCAL/CONVECTIVA - GRANIZO</title>
+    <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>203493/2026</id>
-    <updated>2026-12-13T02:22:21Z</updated>
+    <id>203563/2026</id>
+    <updated>2026-12-13T17:25:12Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>203493/2026</identifier>
+        <identifier>203563/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-12T23:22:21-03:00</sent>
+        <sent>2026-12-13T14:25:12-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>TEMPESTADE LOCAL/CONVECTIVA - GRANIZO</event>
+          <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Extreme</severity>
-          <certainty>Observed</certainty>
-          <onset>2026-12-12T23:22:21-03:00</onset>
-          <expires>2026-12-13T00:10:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Rio Grande do Sul</senderName>
-          <headline>Defesa Civil:RS: Alerta VERMELHO p/ tempestade c/ GRANIZO GRANDE na prox. hora. Risco MUITO ALTO de destelhamento. ABRIGUE-SE. Emerg.190/193</headline>
-          <description>RS: Alerta VERMELHO p/ tempestade c/ GRANIZO GRANDE na prox. hora. Risco MUITO ALTO de destelhamento. ABRIGUE-SE. Emerg.190/193</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 190 ou 193.</instruction>
+          <severity>Severe</severity>
+          <certainty>Likely</certainty>
+          <onset>2026-12-13T14:25:00-03:00</onset>
+          <expires>2026-12-14T10:00:00-03:00</expires>
+          <senderName>Defesa Civil de Petrópolis (RJ)</senderName>
+          <headline>Defesa Civil:PETROPOLIS Previsao de chuva moderada a forte podendo vir com raios. Evite areas alagadas/inundadas. Emergencia 199. 13/12 14:25</headline>
+          <description>Devido a áreas de instabilidade, há previsão de pancadas de chuva moderada a ocasionalmente forte, podendo vir com raios e rajadas de vento em Petrópolis.</description>
+          <instruction>Não trafegue em áreas inundadas; fique atento aos sinais de deslizamento. Em caso de raios: desligue aparelhos elétricos, fique longe de tomadas e não fique em atrás descampadas. Em caso de rajadas de vento: evite áreas abertas; fique longe de árvores, estruturas metálicas ou objetos soltos. Procure local seguro. Em caso de emergência: ligue 199 (Defesa Civil) ou 193 (Corpo de Bombeiros). Fique atento aos comunicados oficiais da Defesa Civil.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,30 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>RIO GRANDE DO SUL/RS</areaDesc>
-            <polygon>-29.197,-56.207 -29.461,-56.142 -29.353,-55.206 -28.791,-55.491 -29.197,-56.207</polygon>
-          </area>
-        </info>
-      </alert>
-    </content>
-  </entry>
-  <entry>
-    <title>GRANIZO</title>
-    <author>
-      <name />
-    </author>
-    <id>203494/2026</id>
-    <updated>2026-12-13T02:29:37Z</updated>
-    <content type="text/xml">
-      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>203494/2026</identifier>
-        <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-12T23:29:37-03:00</sent>
-        <status>Actual</status>
-        <msgType>Alert</msgType>
-        <source>Defesa Civil</source>
-        <scope>Public</scope>
-        <info>
-          <language>pt-BR</language>
-          <category>Met</category>
-        
+            <areaDesc>Petrópolis/RJ</areaDesc>
+            <polygon>-22.206,-43.026 -22.205,-43.026 -22.205,-43.027 -22.204,-43.028 -22.203,-43.028 -22.202,-43.028 -22.202,-43.029 -22.202,-43.029 -22.202,-43.029 -22.202,-43.03 -22.202,-43.031 -22.202,-43.032 -22.203,-43.032 -22.203,-43.032 -22.204,-43.032 -22.205,-43.034 -22.206,-43.034 -22.206,-43.035 -22.206,-43.035 -22.206,-43.036 -22.207,-43.037 -22.207,-43.037 -22.206,-43.038 -22.206,-43.038 -22.205,-43.038 -22.205,-43.038 -22.205,-43.038 -22.204,-43.039 -22.204,-43.039 -22.204,-43.039 -22.204,-43.039 
