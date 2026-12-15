@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-14T22:52:42Z</updated>
-  <dc:date>2026-12-14T22:52:42Z</dc:date>
+  <updated>2026-12-15T16:29:05Z</updated>
+  <dc:date>2026-12-15T16:29:05Z</dc:date>
   <entry>
-    <title>TEMPESTADE LOCAL/CONVECTIVA - VENDAVAL</title>
+    <title>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>203686/2026</id>
-    <updated>2026-12-14T10:53:54Z</updated>
+    <id>203912/2026</id>
+    <updated>2026-12-15T05:08:26Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>203686/2026</identifier>
+        <identifier>203912/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-14T07:53:54-03:00</sent>
+        <sent>2026-12-15T02:08:26-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>TEMPESTADE LOCAL/CONVECTIVA - VENDAVAL</event>
+          <event>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
           <severity>Severe</severity>
-          <certainty>Observed</certainty>
-          <onset>2026-12-14T07:53:54-03:00</onset>
-          <expires>2026-12-14T09:50:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Rio Grande do Sul</senderName>
-          <headline>Defesa Civil:RS: Alerta LARANJA Condicao de ALERTA p tempestade c vento e granizo Risco ALTO de alagamentos e destelhamento. Val. ate 09h50 Mantenha-se seguro</headline>
-          <description>RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de alagamentos e destelhamento. Val. ate 09h50. Mantenha-se seguro</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 190 ou 193.</instruction>
+          <certainty>Likely</certainty>
+          <onset>2026-12-15T02:08:26-03:00</onset>
+          <expires>2026-12-15T04:05:00-03:00</expires>
+          <senderName>Defesa Civil Estadual de Santa Catarina</senderName>
+          <headline>Defesa Civil:ATENCAO - 15/12 02:06 - TEMPORAIS com RAIOS, RAJADAS DE VENTO e ALAGAMENTOS nas proximas 2 horas. Ocorrencias ligue 199 ou 193.</headline>
+          <description>ATENÇÃO - 15/12 02:06 - TEMPORAIS com RAIOS, RAJADAS DE VENTO e ALAGAMENTOS para os municípios de Itaiópolis, Mafra, Papanduva e Três Barras nas próximas 2 horas. Ocorrências ligue 199 ou 193.</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>RIO GRANDE DO SUL/RS</areaDesc>
-            <polygon>-27.117,-53.348 -27.117,-53.348 -27.118,-53.344 -27.119,-53.34 -27.118,-53.31 -27.126,-53.298 -27.126,-53.297 -27.129,-53.296 -27.129,-53.296 -27.129,-53.296 -27.129,-53.296 -27.133,-53.292 -27.135,-53.292 -27.141,-53.292 -27.163,-53.301 -27.178,-53.309 -27.194,-53.318 -27.209,-53.32 -27.216,-53.318 -27.217,-53.313 -27.217,-53.31 -27.21,-53.303 -27.196,-53.291 -27.189,-53.277 -27.185,-53.268 -27.17,-53.242 -27.171,-53.23 -27.171,-53.229 -27.171,-53.229 -27.177,-53.219 -27.191,-53.196 -27.191,-53.191 -27.191,-53.188 -27.183,-53.181 -27.18,-53.178 -27.159,-53.174 -27.154,-53.173 -27.15,-53.172 -27.14,-53.165 -27.139,-53.161 -27.138,-53.157 -27.14,-53.151 -27.141,-53.149 -27.17,-53.14 -27.17,-53.14 -27.17,-53.14 -27.177,-53.133 -27.178
+            <areaDesc>SANTA CATARINA/SC</areaDesc>
+            <polygon>-26.081,-50.322 -26.08,-50.321 -26.08,-50.321 -26.079,-50.321 -26.079,-50.321 -26.078,-50.321 -26.077,-50.321 -26.077,-50.321 -26.077,-50.321 -26.076,-50.321 -26.076,-50.321 -26.076,-50.321 -26.075,-50.321 -26.075,-50.321 -26.074,-50.321 -26.074,-50.321 -26.073,-50.321 -26.073,-50.321 -26.073,-50.321 -26.072,-50.321 -26.072,-50.321 -26.071,-50.321 -26.071,-50.32 -26.071,-50.32 -26.07,-50.32 -26.07,-50.32 -26.07,-50.32 -26.069,-50.319 -26.069,-50.319 -26.069,-50.319 -26.068,-50.318 -26.068,-50.318 -26.068,-50.318 -26.067,-50.317 -26.067,-50.316 -26.066,-50.315 -26.066,-50.315 -26.066,-50.314 -26.066,-50.314 -26.065,-50.314 -26.065,-50.313 -26.065,-50.313 -26.065,-50.313 -26.065,-50.312 -26.065,-50.312 -2

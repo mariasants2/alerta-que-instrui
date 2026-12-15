@@ -19,13 +19,63 @@ Dicas
 Sala de Imprensa
 Contato
 Alagamentos
-Não há registros de alagamentos para essa data.
+Zona Norte
+Casa Verde
+2 pts.
+De 00:07 a 00:17
+R BARTHOLOMEU DO CANTO
+Sentido: UNICO
+Referência: AV NSRA DO O
+De 01:41 a 03:36
+AV ORDEM E PROGRESSO
+Sentido: AMBOS
+Referência: PC DEL AMOROSO NETO
+Centro
+Sé
+3 pts.
+De 00:08 a 00:48
+AV DO ESTADO
+Sentido: IPIRANGA/SANTANA
+Referência: R S CAETANO (BOM RETIRO)
+De 05:01 a 08:31
+AV DO ESTADO
+Sentido: IPIRANGA/SANTANA
+Referência: 2319
+De 06:39 a 11:59
+R DA CANTAREIRA (BOM RETIRO)
+Sentido: UNICO
+Referência: 851
+Zona Oeste
+Lapa
+1 pts.
+De 00:41 a 01:03
+PC PASCOAL MARTINS
+Sentido: ÚNICO
+Referência: AV MARQ DE SAO VICENTE
+Zona Leste
+Mooca
+2 pts.
+De 05:36 a 07:16
+AV CRUZEIRO DO SUL
+Sentido: IPIRANGA/SANTANA
+Referência: 400
+De 06:07 a 07:18
+AV CRUZEIRO DO SUL
+Sentido: SANTANA/IPIRANGA
+Referência: 937
+Zona Sul
+Santo Amaro
+1 pts.
+De 07:32 a 09:37
+R PAUL VALERY
+Sentido: CENTRO/BAIRRO
+Referência: R BOOKER PITTMAN
 Transitáveis = 0 pts
 Intransitáveis = 0 pts
 }
 Ativos
-Transitáveis = 0 pts
-Intransitáveis = 0 pts
+Transitáveis = 5 pts
+Intransitáveis = 4 pts
 }
 Inativos
 Entenda a classificação dos pontos de alagamento.
