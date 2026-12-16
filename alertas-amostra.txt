@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-15T16:29:05Z</updated>
-  <dc:date>2026-12-15T16:29:05Z</dc:date>
+  <updated>2026-12-16T07:42:53Z</updated>
+  <dc:date>2026-12-16T07:42:53Z</dc:date>
   <entry>
-    <title>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</title>
+    <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>203912/2026</id>
-    <updated>2026-12-15T05:08:26Z</updated>
+    <id>203993/2026</id>
+    <updated>2026-12-15T19:56:10Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>203912/2026</identifier>
+        <identifier>203993/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-15T02:08:26-03:00</sent>
+        <sent>2026-12-15T16:56:10-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</event>
+          <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
           <severity>Severe</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-12-15T02:08:26-03:00</onset>
-          <expires>2026-12-15T04:05:00-03:00</expires>
-          <senderName>Defesa Civil Estadual de Santa Catarina</senderName>
-          <headline>Defesa Civil:ATENCAO - 15/12 02:06 - TEMPORAIS com RAIOS, RAJADAS DE VENTO e ALAGAMENTOS nas proximas 2 horas. Ocorrencias ligue 199 ou 193.</headline>
-          <description>ATENÇÃO - 15/12 02:06 - TEMPORAIS com RAIOS, RAJADAS DE VENTO e ALAGAMENTOS para os municípios de Itaiópolis, Mafra, Papanduva e Três Barras nas próximas 2 horas. Ocorrências ligue 199 ou 193.</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <certainty>Possible</certainty>
+          <onset>2026-12-15T16:53:00-03:00</onset>
+          <expires>2026-12-15T23:50:00-03:00</expires>
+          <senderName>Defesa Civil de Guapimirim (RJ)</senderName>
+          <headline>Defesa Civil:Guapimirim informa-previsao de chuva moderada a forte com raios e ventos intensos nas proximas horas. Emergencia Ligue: 2632-2947 ou 199.</headline>
+          <description>Previsão de pancadas de chuva moderada a ocasionalmente forte, podendo ser acompanhadas de raios e vendaval, nas próximas horas em Guapimirim/RJ, em acordo com a previsão do Centro Estadual de Monitoramento e Alerta de Desastres Naturais (CEMADEN/RJ).</description>
+          <instruction>Permaneça atento (a) aos alertas e informações oficiais da Defesa Civil Municipal. Durante a ocorrência de chuva forte evite deslocamentos. Emergência (21) 2632-2947 /199.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>SANTA CATARINA/SC</areaDesc>
-            <polygon>-26.081,-50.322 -26.08,-50.321 -26.08,-50.321 -26.079,-50.321 -26.079,-50.321 -26.078,-50.321 -26.077,-50.321 -26.077,-50.321 -26.077,-50.321 -26.076,-50.321 -26.076,-50.321 -26.076,-50.321 -26.075,-50.321 -26.075,-50.321 -26.074,-50.321 -26.074,-50.321 -26.073,-50.321 -26.073,-50.321 -26.073,-50.321 -26.072,-50.321 -26.072,-50.321 -26.071,-50.321 -26.071,-50.32 -26.071,-50.32 -26.07,-50.32 -26.07,-50.32 -26.07,-50.32 -26.069,-50.319 -26.069,-50.319 -26.069,-50.319 -26.068,-50.318 -26.068,-50.318 -26.068,-50.318 -26.067,-50.317 -26.067,-50.316 -26.066,-50.315 -26.066,-50.315 -26.066,-50.314 -26.066,-50.314 -26.065,-50.314 -26.065,-50.313 -26.065,-50.313 -26.065,-50.313 -26.065,-50.312 -26.065,-50.312 -2
+            <areaDesc>Guapimirim/RJ</areaDesc>
+            <polygon>-22.451,-42.927 -22.45,-42.927 -22.45,-42.927 -22.449,-42.928 -22.449,-42.928 -22.45,-42.929 -22.45,-42.93 -22.451,-42.931 -22.451,-42.932 -22.452,-42.933 -22.451,-42.934 -22.453,-42.936 -22.453,-42.936 -22.455,-42.937 -22.457,-42.94 -22.457,-42.94 -22.457,-42.941 -22.457,-42.941 -22.457,-42.942 -22.457,-42.942 -22.456,-42.944 -22.455,-42.945 -22.455,-42.945 -22.455,-42.945 -22.455,-42.945 -22.455,-42.946 -22.456,-42.947 -22.456,-42.949 -22.456,-42.95 -22.456,-42.951 -22.456,-42.952 -22.457,-42.953 -22.457,-42.954 -22.457,-42.955 -22.457,-42.955 -22.458,-42.955 -22.459,-42.954 -22.46,-42.954 -22.462,-42.954 -22.463,-42.954 -22.464,-42.955 -22.465,-42.955
