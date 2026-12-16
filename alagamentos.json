@@ -1,11 +1,108 @@
 {
- "atualizado": "2026-12-16T07:46:25+00:00",
+ "atualizado": "2026-12-16T18:27:07+00:00",
  "fonte": "CGE, Prefeitura de São Paulo",
  "fonte_ok": true,
  "erro": null,
  "ativos": {
-  "transitaveis": 0,
-  "intransitaveis": 0
+  "transitaveis": 3,
+  "intransitaveis": 3
  },
- "pontos": []
+ "pontos": [
+  {
+   "local": "AV NSRA DO O",
+   "detalhe": "Sentido: CENTRO/BAIRRO Referência: AV ANTONIO MUNHOZ BONILHA"
+  },
+  {
+   "local": "AV OTAVIANO ALVES DE LIMA",
+   "detalhe": "Sentido: A SENNA/CASTELO B Referência: PTE ATTILIO FONTANA"
+  },
+  {
+   "local": "AV MORVAN DIAS DE FIGUEIREDO",
+   "detalhe": "Sentido: A SENNA/CASTELO B Referência: PTE DAS BANDEIRAS SEN ROMEU TUMA"
+  },
+  {
+   "local": "AV PAULISTA",
+   "detalhe": "Sentido: CONSOLACAO/PARAISO Referência: 2421"
+  },
+  {
+   "local": "AV SANTOS DUMONT",
+   "detalhe": "Sentido: AEROPORTO/SANTANA Referência: 600"
+  },
+  {
+   "local": "AV PRES CASTELO BRANCO",
+   "detalhe": "Sentido: CASTELO B/A SENNA Referência: PTE DAS BANDEIRAS SEN ROMEU TUMA"
+  },
+  {
+   "local": "AV DO ESTADO",
+   "detalhe": "Sentido: SANTANA/IPIRANGA Referência: AV MERCURIO"
+  },
+  {
+   "local": "AV JULES RIMET",
+   "detalhe": "Sentido: NAO INFORMADO Referência: R SERGIO PAULO FREDDI"
+  },
+  {
+   "local": "AV PDE LEBRET",
+   "detalhe": "Sentido: AMBOS Referência: AV JULES RIMET"
+  },
+  {
+   "local": "MARGINAL TIETE ASCB EXPRESSA",
+   "detalhe": "Sentido: A SENNA/CASTELO B Referência: PTE ATTILIO FONTANA"
+  },
+  {
+   "local": "AV MARQ DE SAO VICENTE",
+   "detalhe": "Sentido: LAPA/B FUNDA Referência: PC PASCOAL MARTINS"
+  },
+  {
+   "local": "MARGINAL TIETE CBAS CENTRAL",
+   "detalhe": "Sentido: CASTELO B/A SENNA Referência: PTE ATTILIO FONTANA"
+  },
+  {
+   "local": "MARGINAL TIETE ASCB EXPRESSA",
+   "detalhe": "Sentido: A SENNA/CASTELO B Referência: 132904"
+  },
+  {
+   "local": "MARGINAL TIETE CBAS CENTRAL",
+   "detalhe": "Sentido: CASTELO B/A SENNA Referência: PTE ATTILIO FONTANA"
+  },
+  {
+   "local": "MARGINAL PINHEIROS INTCB",
+   "detalhe": "Sentido: INTERLAGOS/CASTELO Referência: PTE EUSEBIO MATOSO"
+  },
+  {
+   "local": "AV STO AMARO",
+   "detalhe": "Sentido: AMBOS Referência: AV PROF VICENTE RAO"
+  },
+  {
+   "local": "AV STO AMARO",
+   "detalhe": "Sentido: AMBOS Referência: R ROQUE PETRELLA"
+  },
+  {
+   "local": "AV DR EDUARDO COTCHING",
+   "detalhe": "Sentido: CENTRO/BAIRRO Referência: AV REG FEIJO"
+  },
+  {
+   "local": "AV ITAQUERA",
+   "detalhe": "Sentido: CENTRO/BAIRRO Referência: 8065"
+  },
+  {
+   "local": "AV PIRES DO RIO",
+   "detalhe": "Sentido: AMBOS Referência: 4703"
+  },
+  {
+   "local": "AV DOM HELDER CAMARA",
+   "detalhe": "Sentido: AMBOS Referência: 10"
+  },
+  {
+   "local": "AV INTERLAGOS",
+   "detalhe": "Sentido: CENTRO/BAIRRO Referência: R ENG ALLYRIO HUGUENEY DE MATTOS"
+  },
+  {
+   "local": "AV DR RICARDO JAFET",
+   "detalhe": "Sentido: S PAULO/SANTOS Referência: R VERGUEIRO"
+  },
+  {
+   "local": "AV PEDRO ALVARES CABRAL",
+   "detalhe": "Sentido: V MARIANA/PINHEIROS Referência: AV VINTE E TRES DE MAIO"
+  }
+ ]
 }

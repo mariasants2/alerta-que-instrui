@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-16T07:42:53Z</updated>
-  <dc:date>2026-12-16T07:42:53Z</dc:date>
+  <updated>2026-12-16T18:25:09Z</updated>
+  <dc:date>2026-12-16T18:25:09Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>203993/2026</id>
-    <updated>2026-12-15T19:56:10Z</updated>
+    <id>204061/2026</id>
+    <updated>2026-12-16T06:36:18Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>203993/2026</identifier>
+        <identifier>204061/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-15T16:56:10-03:00</sent>
+        <sent>2026-12-16T03:36:18-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -25,15 +25,15 @@
           <category>Met</category>
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Expected</urgency>
+          <urgency>Immediate</urgency>
           <severity>Severe</severity>
-          <certainty>Possible</certainty>
-          <onset>2026-12-15T16:53:00-03:00</onset>
-          <expires>2026-12-15T23:50:00-03:00</expires>
-          <senderName>Defesa Civil de Guapimirim (RJ)</senderName>
-          <headline>Defesa Civil:Guapimirim informa-previsao de chuva moderada a forte com raios e ventos intensos nas proximas horas. Emergencia Ligue: 2632-2947 ou 199.</headline>
-          <description>Previsão de pancadas de chuva moderada a ocasionalmente forte, podendo ser acompanhadas de raios e vendaval, nas próximas horas em Guapimirim/RJ, em acordo com a previsão do Centro Estadual de Monitoramento e Alerta de Desastres Naturais (CEMADEN/RJ).</description>
-          <instruction>Permaneça atento (a) aos alertas e informações oficiais da Defesa Civil Municipal. Durante a ocorrência de chuva forte evite deslocamentos. Emergência (21) 2632-2947 /199.</instruction>
+          <certainty>Observed</certainty>
+          <onset>2026-12-16T03:36:18-03:00</onset>
+          <expires>2026-12-16T07:30:00-03:00</expires>
+          <senderName>Defesa Civil Estadual De São Paulo</senderName>
+          <headline>Defesa Civil:03h36 Chuva se espalhando por Franca e Patrocinio Paulista. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado!</headline>
+          <description>03h36 Chuva se espalhando por Franca e Patrocínio Paulista. Tem raios e vento. Atinge municípios vizinhos. Tenha cuidado!</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Guapimirim/RJ</areaDesc>
-            <polygon>-22.451,-42.927 -22.45,-42.927 -22.45,-42.927 -22.449,-42.928 -22.449,-42.928 -22.45,-42.929 -22.45,-42.93 -22.451,-42.931 -22.451,-42.932 -22.452,-42.933 -22.451,-42.934 -22.453,-42.936 -22.453,-42.936 -22.455,-42.937 -22.457,-42.94 -22.457,-42.94 -22.457,-42.941 -22.457,-42.941 -22.457,-42.942 -22.457,-42.942 -22.456,-42.944 -22.455,-42.945 -22.455,-42.945 -22.455,-42.945 -22.455,-42.945 -22.455,-42.946 -22.456,-42.947 -22.456,-42.949 -22.456,-42.95 -22.456,-42.951 -22.456,-42.952 -22.457,-42.953 -22.457,-42.954 -22.457,-42.955 -22.457,-42.955 -22.458,-42.955 -22.459,-42.954 -22.46,-42.954 -22.462,-42.954 -22.463,-42.954 -22.464,-42.955 -22.465,-42.955
+            <areaDesc>SÃO PAULO/SP</areaDesc>
+            <polygon>-20.942,-47.192 -20.942,-47.192 -20.928,-47.19 -20.924,-47.206 -20.924,-47.21 -20.911,-47.224 -20.885,-47.24 -20.868,-47.232 -20.856,-47.227 -20.856,-47.227 -20.856,-47.227 -20.855,-47.226 -20.855,-47.226 -20.855,-47.226 -20.829,-47.215 -20.827,-47.214 -20.827,-47.214 -20.827,-47.214 -20.825,-47.214 -20.823,-47.214 -20.821,-47.214 -20.819,-47.215 -20.819,-47.216 -20.816,-47.218 -20.815,-47.219 -20.814,-47.219 -20.808,-47.222 -20.806,-47.223 -20.805,-47.223 -20.805,-47.223 -20.8,-47.224 -20.8,-47.224 -20.797,-47.222 -20.796,-47.221 -20.796,-47.221 -20.794,-47.218 -20.793,-47.217 -20.792,-47.213 -20.791,-47.213 -20.791,-47.213 -20.786,-47.212 -20.78,-47.211 -20.777,-47.209 -20.775,-47.207 -20.774,-47.204 -20.774,-47.201 -20.774,-47.196 -20.774,-47.195 -20.772,-47.193 -20.771,-47.193 -20.77,-47.191 -20.77,-47.189 -20.77,-47.188 -20.768,-47.187 -20

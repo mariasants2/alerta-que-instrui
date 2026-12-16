@@ -19,29 +19,139 @@ Dicas
 Sala de Imprensa
 Contato
 Alagamentos
-Não há registros de alagamentos para essa data.
-Transitáveis = 0 pts
-Intransitáveis = 0 pts
-}
-Ativos
-Transitáveis = 0 pts
-Intransitáveis = 0 pts
-}
-Inativos
-Entenda a classificação dos pontos de alagamento.
-Alagamentos
-Histórico
-Dicas
-Sala de Imprensa
-Tempo
-Estações Meteorológicas
-Imagem de Satélite
-Previsão Estendida
-O CGE
-Quem Somos
-Monitoramento
-Operação Verão
-Umidade do Ar
-Baixas Temperaturas
-Fontes de Informação
-Contato
+Zona Norte
+Casa Verde
+1 pts.
+De 10:21 a 12:01
+AV NSRA DO O
+Sentido: CENTRO/BAIRRO
+Referência: AV ANTONIO MUNHOZ BONILHA
+Vila Maria/ Vila Guilherme
+1 pts.
+De 10:28 a 12:03
+R CHICO PONTES
+Sentido: NAO INFORMADO
+Referência: R CARANA
+Pirituba/Jaraguá
+1 pts.
+De 10:19 a 12:02
+AV OTAVIANO ALVES DE LIMA
+Sentido: A SENNA/CASTELO B
+Referência: PTE ATTILIO FONTANA
+Santana
+1 pts.
+De 12:20 a
+AV MORVAN DIAS DE FIGUEIREDO
+Sentido: A SENNA/CASTELO B
+Referência: PTE DAS BANDEIRAS SEN ROMEU TUMA
+Centro
+Sé
+9 pts.
+De 10:19 a 10:36
+AV PAULISTA
+Sentido: CONSOLACAO/PARAISO
+Referência: 2421
+De 10:24 a 12:20
+AV SANTOS DUMONT
+Sentido: AEROPORTO/SANTANA
+Referência: 600
+De 10:31 a 11:58
+R GLICERIO
+Sentido: UNICO
+Referência: R S PAULO (LIBERDADE)
+De 10:31 a 12:04
+R TEIXEIRA LEITE
+Sentido: BAIRRO/CENTRO
+Referência: R GLICERIO
+De 10:52 a
+AV PRES CASTELO BRANCO
+Sentido: CASTELO B/A SENNA
+Referência: PTE DAS BANDEIRAS SEN ROMEU TUMA
+De 11:01 a 11:58
+R TEIXEIRA LEITE
+Sentido: CENTRO/BAIRRO
+Referência: R LEOPOLDO MIGUEZ
+De 11:05 a 11:15
+AV DO ESTADO
+Sentido: SANTANA/IPIRANGA
+Referência: AV MERCURIO
+De 11:37 a 12:24
+R GAL JULIO MARCONDES SALGADO
+Sentido: AMBOS
+Referência: AL NOTHMANN
+De 12:08 a 12:19
+R PEDRO ALVARES CABRAL (BOM RETIRO)
+Sentido: UNICO
+Referência: R S CAETANO (BOM RETIRO)
+Zona Oeste
+Butantã
+4 pts.
+De 10:50 a 11:43
+AV JULES RIMET
+Sentido: NAO INFORMADO
+Referência: R SERGIO PAULO FREDDI
+De 11:01 a 11:54
+PC ALFREDO GOMES
+Sentido: AMBOS
+Referência: R HORACIO BANDIERI
+De 12:54 a
+PC ALFREDO GOMES
+Sentido: AMBOS
+Referência: R FLORIANO PEIXOTO SANTOS
+De 13:07 a
+AV PDE LEBRET
+Sentido: AMBOS
+Referência: AV JULES RIMET
+Lapa
+6 pts.
+De 10:14 a 12:02
+MARGINAL TIETE ASCB EXPRESSA
+Sentido: A SENNA/CASTELO B
+Referência: PTE ATTILIO FONTANA
+De 10:16 a 11:47
+AV MARQ DE SAO VICENTE
+Sentido: LAPA/B FUNDA
+Referência: PC PASCOAL MARTINS
+De 10:23 a 12:05
+MARGINAL TIETE CBAS CENTRAL
+Sentido: CASTELO B/A SENNA
+Referência: PTE ATTILIO FONTANA
+De 10:35 a 12:04
+MARGINAL TIETE ASCB EXPRESSA
+Sentido: A SENNA/CASTELO B
+Referência: 132904
+De 11:21 a 11:48
+PC PASCOAL MARTINS
+Sentido: BAIRRO/CENTRO
+Referência: AV MARQ DE SAO VICENTE
+De 13:31 a
+MARGINAL TIETE CBAS CENTRAL
+Sentido: CASTELO B/A SENNA
+Referência: PTE ATTILIO FONTANA
+Pinheiros
+3 pts.
+De 10:27 a 12:03
+MARGINAL PINHEIROS INTCB
+Sentido: INTERLAGOS/CASTELO
+Referência: PTE EUSEBIO MATOSO
+De 10:50 a 11:49
+AV STO AMARO
+Sentido: AMBOS
+Referência: AV PROF VICENTE RAO
+De 13:04 a 13:47
+AV STO AMARO
+Sentido: AMBOS
+Referência: R ROQUE PETRELLA
+Zona Leste
+Aricanduva/ Vila Formosa
+1 pts.
+De 10:01 a 11:41
+AV DR EDUARDO COTCHING
+Sentido: CENTRO/BAIRRO
+Referência: AV REG FEIJO
+Itaquera
+3 pts.
+De 09:32 a 11:36
+AV ITAQUERA
+Sentido: CENTRO/BAIRRO
+Referência: 8065
