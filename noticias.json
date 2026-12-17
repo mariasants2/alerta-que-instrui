@@ -1,64 +1,64 @@
 {
- "atualizado": "2026-12-17T06:35:26+00:00",
+ "atualizado": "2026-12-17T13:45:44+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
   {
    "d": "17/12/2026",
-   "c": "arvore",
-   "v": "Metrópoles",
-   "t": "Após temporal e caos no trânsito, SP tem previsão de mais chuva nesta 5ª",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkkwdDZRTTdzcGk3clZFeXBrWndPS3ZsalFhNkFSc3ZrcVlmUGlUYml5YmlPX3Q5dW9tdGtQZlJKSTQ3d3o1RUtqRXBxakotRFd2UTM1TW52a0pGLXNGak54NmZXNlduWVFWMDRtbFNBNWw0RDZMaXltT1dmLUhWQzZPellXUS0wYTNQcGx2YWh2TVNNN21KNEpaekNuWWhSWnI5c2U0dTNVVnVR?oc=5"
+   "c": "alerta",
+   "v": "R7",
+   "t": "São Paulo enfrenta novos alertas de chuva após temporal",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNS1JMFdhSGFPYnZVYnBzRTN0RDI0anVhbzBaM3hHVU9YOHg1UFVldlFtV2ZSUnVWeTEtWFB6SV9UeDRrbEluSGdMMVZTd3B2VXpGTkdIZzRiZEdLS3FzMUN4U05DVVcydGZZOHdxRjR3VWZJSGsteWNFdGRXdUZpcnhDT01NbW5NWl92QmRseTF3TmxHSnlsSGF4LVNtWTJPakkzek1WakU?oc=5"
+  },
+  {
+   "d": "17/12/2026",
+   "c": "alerta",
+   "v": "R7",
+   "t": "Morte, famílias ilhadas e cenário de caos: temporal provoca alagamentos e deixa São Paulo em alerta",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSlEwZXN5TnZBVmhLQ3diX1Y4Ujhlbk9QSHZxZVFFdW4yaTdqNFZGV0U1VXc2RHIyMmlGOFVqWk1RVGF4Z1JFbDVERHB5RTlaRzh0NTlyVzVGUTkxRWJRUUdfRGw3QlFhN3NYejJpaExJMTBlUVZqaVg4UW9vd3pJdURoSHE0eDBUNkRPMVpWc3Y1TExSRndVVFNYSGFKWmR6ZkRCZTRseloxTW0yVWxGcTk3czdQTXd1VXppMThmZjR4WHJpdWFlSXBObnRjYzZPVkVURTdiLXJ4RWpHSks3eA?oc=5"
+  },
+  {
+   "d": "17/12/2026",
+   "c": "chuva",
+   "v": "Estadão",
+   "t": "Chuva seguida de caos no trânsito em SP expõe riscos de mais transtornos em verão sob El Niño",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVTVYcnc5bms0YmpaOVAxUFhabE5ldjg4UXBtVnRGWHpnLXN2MjBWbW0yZlh4YkZVYmZJbnNwSF9yVi1pWXVsMURsVDNpcUJ4c21ld3JBMGMxNktFRDZFajNrQ0xHZkI1NUhUelJ4OWctU1lvYUp1eFQza3BXZ2xTMnljbTFmV0lsaFlSY3R5endTTENleGRiLWpVd3BTbVlwRHh6eFgtalZZUHdvYU5fYmgxVUNCbWlreWloMlV6cTh0V2M0SHVEc1J6MNIB0AFBVV95cUxOczlaUHNHeUY4Y2FzN3E2QzhBWVNiVzRfOUNuNUIzZnRaN1hZWWdxY0c2eFI4UGFPT3l4SnFCZGh2YjZFaUFqa1JJTzVIcVFWZ01qXzVtdElKWnd5bDlEZURMamlrQmVCQ1Rwa0tkeUg4ZVNSdDh5NE1DdTc3eEU2T3VDOEQzQ2s1UU1VMlFqSmlqaGV5cUtSQm5FT1Mtc0NUZ1pTT2FlSmpUMm9qcEQtTnJBQlFsdl9fNFI2bHp4RERvRjZnSnJDa041Q2tNTWo5?oc=5"
   },
   {
    "d": "17/12/2026",
    "c": "arvore",
-   "v": "G1",
-   "t": "Cidades precisam se preparar melhor para eventos extremos, diz urbanista após temporal em SP",
-   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQnhnMk1JYkxvZzlIcjhhdEZWeWR2bTFqUWhBaXBiVGtfTUJOcmZrWVdrN292bmZIWERKbGZwQ2Fnbk5wNnhRUVA5MjZ4S0VaUEpCM2VSNC1GbW43TXhyRXBfN2NOUkRCSlRoU1J6V1ktam9KQVZvYkhXa2drNEE1MWNCb2NYd0Y2dWRfR3lyOHVVVndXMmljWE84Z2YzMjRrMnh6MVY4RC1ESlNPOVFCdkZXTkwzTlYtNXZwVnJOY0ljbl9jc2xCRUlOSUZPNmlabEJfWmdYcHc2eTFyR0pRZl9jZWs?oc=5"
+   "v": "CBN",
+   "t": "Temporal deixa mais de 2 mil desalojados e provoca transtornos em São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZjFXeER5cktBcXdKTDI2djI4X3B4SW5QNGtXR0Q3dmVpcjBhb003cEJ5a0pjanJkNkRySTlKUUtNejFoVkZPQnQycG5vd2NZaW5fTVBjRUo4SE9meWMzRFpJQTFvSUxyaGFncTNSN3k0a0lXcHdULVRsNEVpY2I3UGNibC1XaVczYW9aT0lsOVp1T1poQ3BGLVNodEl0d1pIX0dFN0JHcElIaVMwbmZIcVhiNmNaVTJqWVdFZzZqWFRMbnJiYTlBN1NBMkbSAdsBQVVfeXFMTmFScXQtLTJRRnNONl90V2JNV3FFUzM5WmlYRE9DMmVnR29Nbl8zX2FuOHo2bldrTGc5d3pCcS1ONzlSRTZ6TldvNGxZWXp4ci13bTBRR2tjekZyNVlxV1Nqb0E1NnNHMml2MUpKWkZ6ZEJ1Y3I0WGdVTU5wWjRjZTllZURFSWJpZjgwRjlOS1Y4LTZsNVNjVjJEc3JNR2ltbzRTT1hqeG5XVldpcnVTbzNQMWVBLURuN2p4MnJkNEhZbWFxTmRVNXcwVWE0cS1qMGc4eXpvaFFxRUlr?oc=5"
   },
   {
-   "d": "16/12/2026",
+   "d": "17/12/2026",
    "c": "chuva",
-   "v": "CNN Brasil",
-   "t": "São Paulo tem dia de caos com chuva, alagamentos e trânsito paralisado",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSDdLVzhhV2VmRlNxdUM3d2NMUDVQdUdxYTFYaFVOVVQ5S0J6X0xxbzlvRXpWa2pCeXBrelNwVHpSYndMdXJsMzVoVmxkUS1ENE42T0VLWXlkUDNiY0Ridy1rbW5FZmlXelZkSUJ2NzZIQ2R6eFNndHQzN2dxSVFPdWlfSjdwR2J2YzJMMEYyeXlwdTUwRk5aa2UwUGhSeDFVbHFFanpEbEJRaVRkWE9FcURhWTkxZUJ6eWtR?oc=5"
+   "v": "Agência Brasil",
+   "t": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeG9DOEhIWGV6OEM3TTF0UEdGNkxWVmFrMHB5NXpndTRjUmdGN3dhcWZ6Tjc5ams4UC04Rm5uNDJfTHBFejY3RHhQM01qYTFUTWl3U1V2Nm1ENXExaVZ5ZHRabVdraC1HN2p2Sl80VEI4dVpvRFBZQjNHQjhuUW5aNEgySklIUkV2SEtRZUJ1Szd6SzB6QlIyaG04b3hraHRlQTJPVTlYVWJyTUF6NVBvSGRFU2w5bmlxUEJXSkotbWZwUQ?oc=5"
   },
   {
-   "d": "16/12/2026",
+   "d": "17/12/2026",
    "c": "chuva",
-   "v": "Estadão",
-   "t": "Ônibus atinge 10 carros parados após alagamento no centro de SP; um deles fica ‘em pé’",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUmR1czZpT2haa1ZSU2VnbkY0YmpUd28ySkJnaXQ5aU8wOWVDNkZMbXBTTmZWRFBYNTQ5d0U1Y3JRTng5RzJKREhwSlU2MGxzblltOXVhNFRLVjJEbGJoR2lKT0E3MjA5QkRlMmtLUUMtdmwtZ1NOMFlvZm9SWUhMYnJQWjRzS0c1OHFtT2FCa2p3UW1rQzBhR19R0gGfAUFVX3lxTE5kMUhlUkdfR1lQQzVpTm1tTnlKYUhNYjQtY0ZFU2VtM2dTM0NCekg0dEVaaXprOXNfQWllWDViQUlZQlhoY0dweGRTMF9PYi1zQ1VVM2ZGZzlVdWFIVTItV1lBZmdRWXVhZjlLbDA4SExFcnFDbHZXOEc5WjhOUUt4LWExbnU0bndPanJOYmEyVGh0R3ZKQlcyaXhWLUF1Zw?oc=5"
+   "v": "R7",
+   "t": "Fortes chuvas causam alagamento e circulação lenta pela cidade de São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeXlwVmpOazRyZGFaUHpWd3dnbGZlb3g4R3lVOC0ydmxMckd4RENTMno0X2lVLWZ2LW1aLUU1MGo2Qm5yTEhJWlJyckxFYkFwbHJCZEE4cEJaNGNYWWZYWjZOTFhzazB5M1I2RDlKbUpPMFN1bFpjeVdIMmdhMXktVmRzSWUwV0lqMjd3Ql9SUENnNlY5QmE2eUhKTTg4Skdqb3cxV19RZHZmQlktd2hoQ3JDVUNUZExla1VSVkEwemVWWE1qOUdCZnhLYWQ0cXNXejcydzM3Yzk?oc=5"
   },
   {
-   "d": "16/12/2026",
+   "d": "17/12/2026",
    "c": "chuva",
-   "v": "Estadão",
-   "t": "Moradores de SP ficam presos em trânsito causado por alagamento: ‘Desesperador’",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1hYemkyaUpKLUxESlRSX1A5eFZMRTBJQVdaSVMtTk03VllXbjI0TDQwUXc3NUFwOEtvcWlFdmVWSWpndVlIVlZvYllMSExlaEdpY2lBRHJWSjZ6XzlqOHVSM0tTdGJuNlpiMWxsa21Uc1laZWd0UE13dVh3OVpKcEhHWnNuaVJQOGdrWlR4WWl1UlhBNTJDUVQ1S3IyaGVNVy02cFFUT2xPZzh6Z1dYOXZNRjTSAboBQVVfeXFMTjhoTG8ybDlzNW14SUNNYkU4eFlyRXBIWG5STmFMa2JsTzF1cENMOVNWR0EyU3BEYi1Ic3hJZGlqdGFyczF0d2hERUZuZEtQbGlvME9laWdYUk9TR092S3pLRzMyUU91TEdKWXF0RUprdnRTbzlSNWp4QkloRkMxekJoQ3c3MHJQano1VkktSG95MWJGT2hHZXJ5dDJ6Q3p2MXNUa0prcjN5R0ZFbHgwYmI4a25DSUxLaENn?oc=5"
+   "v": "UOL Notícias",
+   "t": "Chuvas em SP deixam mais de 2 mil desalojados e afetam 17 cidades",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTTJTejE3UDYxTUlvbk5DblRuc3Q0VVZmMFZUMl9oM1dOd01QTmgzbGdtd0RRS2xmcHF5emZOaFp5VzZlU0tya0t6bmRqb2N6c3F0S281OTBSdi1mUjJxUFROWUFXVHhlNjFBaktIZFUxQ1NvN1V1clM4NExxS1htbE8wSDFhTlMxRzdrNC1qM3RKSk5IaGhZLVFQTEptaXU5UE1sRzJMaDNSVU9aY2xrM0tXd1FsMDl2bXlZMzJ2RmVCY2dEWndNcE9wQTNwWDRKaHc?oc=5"
   },
   {
-   "d": "16/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "Temporal provoca caos em São Paulo, deixa carros submersos e causa mais de mil quilômetros de congestionamento",
-   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOSzdZN0cyTDUwdVc3UDZ1cWVVTXlDUVprYWdpNnpyZEhacW9SQkNvbEU3MkVFS18zOW1Bdm9teHBoclBSWGVzSUk0ejVkV0JIdWtWenh2VloxN2Q1eDJsdFBYMTFSNHd3UWZQOWlmbm9JWm1LNlR1MkJNanBzX1pIenROc0ZfWW5GMmpBX2V1TDFRMWtOdE95NGxLWVJJb1c1NkpZVFg2UFBDbG02cUtWQk5pZjBaNHl6cG1JMkhjNGFBeEpZWDNtNTBkUk5VWFJNODlfR2VSa2UzUlRwWmV0QmpBTkhkeWFpNlR5TWd5Vm1PRkVORmJ1Z09FeHE5RXNz0gGPAkFVX3lxTFBkR3RvZEN1VWltTlI4OU1TVjlHaXBObzRNR2ZsTUtOM3JzU3B4dURDRUJPR2FjeUxvdDJ6WEN5LVNNNHJQSGFUb25PNW9teXZ6N0pfVHhBM3pRVTRBTUJoMU9TNW5FRHhTVDEzQ3l0bnJ1RHZORk1jZ1lZdVVhc3hrdFN5ZHVra1VBcnFJRzlxMnVQR0ZOdUR4SFp4Sjd0MnAwc0NONEhHdjhFTDFTUkJTTjlZX1RoZHRvWWpRZUpLZVVpZzJvS0cxQ19ISFR5VFJiTEx2RFViV2luNjQzRDI3NWRrdmw5TFVSaUlidkh3WkZGRUh4Ym9MenRFYV90LS1sVXNwblktT1htcUhRbFE?oc=5"
-  },
-  {
-   "d": "16/12/2026",
+   "d": "17/12/2026",
    "c": "chuva",
-   "v": "Exame",
-   "t": "Chuva forte provoca alagamentos, interdições e afeta trens e trânsito em São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdUVodVFZOC1JMW5BY1k5aEpIUmpzWk9VYnc3QzNxTG5HT3FwQ3NUNVNIZnlKcHQ3UXNuRGFVQXlFUWJCNjc2Skd4Z0NFNktkMFQ1S2Z4NVQta0VLbHBkbldSUmh6Z3RhT0xXQ1ZVYzlyZjV0ZndlODBsUW9CMnIybGo1dDgzOEtJT1FRVUhLSVRSR2V2UWRzazBRWjBGTGdZTDNUcE5aS011MWM?oc=5"
-  },
-  {
-   "d": "16/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "Ônibus elétrico desgovernado arrasta 10 carros e deixa veículo 'de pé', escorado em poste, após alagamento no Centro de SP",
-   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMS1xSnFYMms4UGJONzdvU05VU1Jsb0xUaWFsVzlKcFJiMVRHbjN2QzBpdmVCMHd6WTROVzZ6UlpOU0N4UC1RampoZmg0djFFNGZzaVJaVmVBTFQtLXBXUXpDY0F5VWk1dHg4VDQtN0Rrdk1PVG1haGM0RWZSalVlYVR3d21neWhaT3lzMnNlaEE5ODZSTjhlRk95Z01OVjV4bWlSaEU5RlVzV3ZLcko5QnhxTnFhbi00ZVZQeTRPQWp5TEVoTkt2SlZydjlnYlF3T3BBMnkxSzRueDh6SjRnSlpoNzl3X01vbVVrVmNwMFFSM2hD0gGDAkFVX3lxTE04SlBtNHotTG1LRHpOVlNYVzYyQVV4WU9fTWNhaG9ZclpPSDNiX2xiT2F6Mk1RaWN2S3VQc0hReElzc3E5ZWluVWR0cjdmOUtmV2FVM0hPNTJKTzdyTlRQQ0FWN2l4ZEFYb3JnY0VEVXloT0dheW1zWHJQMmdpSXJDa2hCbEV1Z2lOWi1aaUFBY05BY2NtRllrNFNYTEUtUWRXUVlqdG5oYlQ0d3NST0RESUNLVkM1MGJEYzBoQUl3NmZVclVtZGJnNXM5SkFWa3FrQURsZ0lnd2FaVXVJZGdhaEFXUTRZNXotVENFS01iUThqNHgweFU5VTZXVFo0QUhJeTA?oc=5"
+   "v": "CBN",
+   "t": "Motoristas enfrentam até nove horas de congestionamento em São Paulo por causa de alagamentos",
+   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSEJic0sxZUVaaEMyUGR2RWxoeHg1YTBlMmNpSUtKV2h4N1Z5aklwSjRYa2NjNFFvdnlCTlQ5SWdqQU1IWjVWcDhNTm5mb3Z5TlAwNkVzTEoyd01lVEExY3BOWDZYVzFUM0NQMmRyLUJsSXIzRWVPX3FIMjktQVc5WUU3MTFoTWo2VjA1c3dxSVd0YUZaUGlnNGZQRkFLdHAtZ1B1T0NqeV8yXzlaUTdsRFh2TGhXNV8zVjZudk1yLTlnd0g4Y0phZVBucUpnTHo5YU82WTNQdGVVaFJieS0zTnh2anrSAfMBQVVfeXFMTzVtdEJRRDhMd2dzVXhjaVZvSkRCNXJ6b3Jya3VzclI3ZUlTNndQVHNpb2RseHBMWEJXbTl4SWU4UFUxUC0xR0VwRTE4bHhfOUxBRkN2QkthQmthaWItclpRZDNoZnhnY0xaTTdzSkJtdzM1bzVNOG5MM283NHEtbktWaThkY1E4c3dScDVjSFM5VU8tQjVVbXZuVWo1eThINEZRc1dqWE1lQlVrU0NGQkFKaDhTVjhIR0ppWUVRRWpDQ1lNWkF4RTZVWWVWVnd6NVVvaVE3OVFyZzUweUxmSUtTX0JfUFhLRFZjMTA3Z2trb3Nv?oc=5"
   }
  ]
 }
