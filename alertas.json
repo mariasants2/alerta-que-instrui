@@ -1,8 +1,151 @@
 {
- "atualizado": "2026-12-17T13:45:44+00:00",
+ "atualizado": "2026-12-17T18:41:54+00:00",
  "fonte": "Defesa Civil (IDAP, Ministério da Integração)",
  "fonte_ok": true,
  "erro": null,
- "total_no_feed": 73,
- "alertas": []
+ "total_no_feed": 77,
+ "alertas": [
+  {
+   "id": "204364/2026",
+   "enviado": "2026-12-17T13:51:48-03:00",
+   "expira": "2026-12-17T18:50:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Extreme",
+   "titulo": "Defesa Civil:Chuva persistente em Sao Carlos, Itirapina e Leme. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo.",
+   "descricao": "Chuva persistente em São Carlos, Itirapina e Leme. Tem raios, vento e condição para granizo. Atinge municípios vizinhos. Busque abrigo.",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -22.046,
+      -48.075
+     ],
+     [
+      -22.22,
+      -47.88
+     ],
+     [
+      -22.407,
+      -47.987
+     ],
+     [
+      -22.457,
+      -47.828
+     ],
+     [
+      -22.292,
+      -47.643
+     ],
+     [
+      -22.267,
+      -47.45
+     ],
+     [
+      -22.197,
+      -47.211
+     ],
+     [
+      -22.111,
+      -47.184
+     ],
+     [
+      -22.034,
+      -47.426
+     ],
+     [
+      -21.932,
+      -47.621
+     ],
+     [
+      -21.855,
+      -47.819
+     ],
+     [
+      -21.876,
+      -47.929
+     ],
+     [
+      -22.046,
+      -48.075
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "204369/2026",
+   "enviado": "2026-12-17T14:45:13-03:00",
+   "expira": "2026-12-17T16:44:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Moderate",
+   "titulo": "Defesa Civil:12h45 - Chuva se espalhando pela regiao de Sao Carlos e Analandia. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado!",
+   "descricao": "14h44 - Chuva se espalhando pela região de Rancharia sentido Echaporã. Tem raios e vento. Atinge municípios vizinhos. Tenha cuidado!",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -22.609,
+      -50.152
+     ],
+     [
+      -22.548,
+      -50.045
+     ],
+     [
+      -22.467,
+      -49.957
+     ],
+     [
+      -22.272,
+      -49.985
+     ],
+     [
+      -22.251,
+      -50.229
+     ],
+     [
+      -22.251,
+      -50.493
+     ],
+     [
+      -22.269,
+      -50.715
+     ],
+     [
+      -22.282,
+      -51.004
+     ],
+     [
+      -22.366,
+      -51.193
+     ],
+     [
+      -22.508,
+      -51.182
+     ],
+     [
+      -22.599,
+      -51.047
+     ],
+     [
+      -22.617,
+      -50.828
+     ],
+     [
+      -22.69,
+      -50.545
+     ],
+     [
+      -22.642,
+      -50.265
+     ],
+     [
+      -22.609,
+      -50.152
+     ]
+    ]
+   ]
+  }
+ ]
 }

@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-17T13:44:03Z</updated>
-  <dc:date>2026-12-17T13:44:03Z</dc:date>
+  <updated>2026-12-17T18:39:24Z</updated>
+  <dc:date>2026-12-17T18:39:24Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>204275/2026</id>
-    <updated>2026-12-17T01:52:09Z</updated>
+    <id>204301/2026</id>
+    <updated>2026-12-17T07:04:10Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>204275/2026</identifier>
+        <identifier>204301/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-16T22:52:09-03:00</sent>
+        <sent>2026-12-17T04:04:10-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -26,14 +26,14 @@
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Severe</severity>
-          <certainty>Possible</certainty>
-          <onset>2026-12-16T22:52:09-03:00</onset>
-          <expires>2026-12-17T00:49:00-03:00</expires>
-          <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
-          <headline>Defesa Civil:Alerta de tempestade severa com vendaval e chuva forte com duracao de 02:00h. Proteja-se!</headline>
-          <description>Alerta de tempestade severa com vendaval e chuva forte com duração de 02:00h. Proteja-se!</description>
-          <instruction>Fique atento as orientações transmitidas pelos órgãos responsáveis; Redobre a atenção ao dirigir; Permaneça em local seguro. Evite pontos de alagamentos, há risco como correnteza, buracos e/ou doenças; Afaste-se das árvores e terrenos abertos; Não permaneça em piscinas, rios e lagos; Não utiliza aparelhos conectados ás fiações telefônica e elétrica.</instruction>
+          <severity>Extreme</severity>
+          <certainty>Observed</certainty>
+          <onset>2026-12-17T04:04:10-03:00</onset>
+          <expires>2026-12-17T10:00:00-03:00</expires>
+          <senderName>Defesa Civil de Angra dos Reis (RJ)</senderName>
+          <headline>Defesa Civil:ANGRA ALERTA: Alto volume de chuva registrado no municipio. Nao ha necessidade de deixar sua residencia. Atento a novos avisos. Tel 199/33654588</headline>
+          <description>Estão sendo registrados grandes volumes de chuva. Dúvidas ligue: 199/(24)3365-4588.</description>
+          <instruction>(ANGRA DOS REIS) - ALERTA: Não há necessidade de deixar sua residência. Evite deslocamentos desnecessários, especialmente em rodovias ou áreas de risco. Separe documentos, medicamentos, roupas e alimentos para te atender por, no mínimo, 24h. Continue atento aos próximos avisos.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,6 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>MINAS GERAIS/MG</areaDesc>
-            <polygon>-20.132,-43.649 -20.132,-43.649 -20.131,-43.649 -20.131,-43.649 -20.131,-43.649 -20.131,-43.649 -20.13,-43.649 -20.13,-43.649 -20.13,-43.649 -20.13,-43.649 -20.13,-43.65 -20.129,-43.65 -20.129,-43.65 -20.129,-43.65 -20.129,-43.65 -20.129,-43.651 -20.129,-43.651 -20.128,-43.651 -20.128,-43.651 -20.128,-43.652 -20.128,-43.652 -20.128,-43.652 -20.128,-43.652 -20.128,-43.653 -20.128,-43.653 -20.127,-43.653 -20.127,-43.654 -20.127,-43.654 -20.127,-43.654 -20.127,-43.654 -20.127,-43.655 -20.127,-43.655 -20.127,-43.655 -20.127,-43.656 -20.127,-43.656 -20.127,-43.656 -20.127,-43.656 -20.126,-43.657 -20.126,-43.657 -20.126,-43.657 -20.126,-43.657 -20.126,-43.658 -20.126,-43.658 -20.12
+            <areaDesc>Angra dos Reis/RJ</areaDesc>
+            <polygon>-23.212,-44.356 -23.212,-44.356 -23.212,-44.357 -23.212,-44.357 -23.212,-44.357 -23.212,-44.358 -23.212,-44.358 -23.212,-44.358 -23.212,-44.358 -23.212,-44.359 -23.213,-44.36 -23.213,-44.36 -23.214,-44.361 -23.215,-44.36 -23.215,-44.359 -23.214,-44.359 -23.214,-44.358 -23.214,-44.357 -23.213,-44.356 -23.213,-44.356 -23.212,-44.356 -23.212,-44.356</polygon>
+            <polygon>-23.089,-44.234 -23.088,-44.234 -23.087,-44.233 -23.086,-44.233 -23.085,-44.235 -23.085,-44.237 -23.086,-44.238 -23.087,-44.237 -23.09,-44.238 -23.092,-44.237 -23.093,-44.237 -23.093,-44.24 -23.094,-44.241 -23.095,-44.243 -23.095,-44.247 -23.095,-44.248 -23.097,-44.25 -23.099,-44.255 -23.099,-44.258 -23.099,-44.258 -23.099,-

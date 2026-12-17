@@ -1,9 +1,23 @@
 {
- "atualizado": "2026-12-17T13:45:44+00:00",
+ "atualizado": "2026-12-17T18:41:54+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "17/12/2026",
+   "c": "arvore",
+   "v": "G1",
+   "t": "Temporal provoca transtornos na Grande São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVG03LUJYTnNiQXBEbDZuRWh6RklQMG9JRmNrVTRld3RIUWJNV3M4UFNyT21Nc1M0U0JUU0ZQN1d2SnNwZ2hZZkQ0dnhJUEZXckVyd2ZmWHZxZTV6bzM1bmNjbmpNZXNPeHpfa0EyYW9CYmF3WXl3RVhZeGp0ekNZRlQ4NmVINlpUU1V1MVhFbTl5X0ZPOHZxUXZmZmRsNWVoN3lTOHVQY0nSAbcBQVVfeXFMT1hBNlg4VEFkUXNCQzMySlRBMWxkZkNrX1liOUFwOVpSTWdkQmUzWGhuSXc0TUh6bUFYNFVpaENNZEJhb1BYbHVpVDd1bXVzQllVTjJLM2o0VmtKRG1HN3hEb2otVDVmQVpnbS1TV1hrQXg4dVF5VTQ5S2Uydk1PZ2ZTRUVCamVvbjktN1VTR3lfNmY4Mzh1cDBGMHlhbWRTT2pub1dqdDJtU2JGRzRMWmpnV2NUVDJz?oc=5"
+  },
+  {
+   "d": "17/12/2026",
+   "c": "chuva",
+   "v": "CBN",
+   "t": "Sistema de drenagem de São Paulo está obsoleto para o volume atual de chuvas, diz especialista",
+   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNODZkU2ZWZnRfWW43OFVjZVEwdmxXVG5GTHVJaUtZdmg1Y0hJTnlyZDJCZExqVkhRWExIaUswMy1YMGlIYkVtVFVoU2wtZ3dpRGxUeldleGtFSFc3MGNTT1QtQ19JZ290M3Q5UlpkTzRPQjB0LTQycGhiQ1RScXQ2VGhDb1lGNEFUaGQ1WXRPUE5Qd1NlRkdocU1nMzBXZ0JxOE1GaUVpSW44cUp0YllMT1EwWGExY3NSclJMSTNfYVFENjRMd0Nod0xuNHVaV3o1cmVZS3c3UTZ1eFpXS2FTcWhURDLSAfMBQVVfeXFMTjlUNjM2Y0hfNmNHM2Uzc2xINTlSVlozbTdFRDhtVVhvOU9xRnZYejQzRUs1emFWSTd6WXo2SmhFUVZhbDZPcTl2czltSV9uWnRCQ1M0bWZFckhtNk9qNkEtdEVlbV9OMmpMYXNsa2VhQXhLbF80VmRBc3FrR0lSeFc0RnRtZDd6dWNfQTdQZi12VG91NzJtQTFTb3l6YmpoNHJ1dUV0d0plUXdPMWwwVElvQ19XVlptaVoxNXIyb2pKSWF4Z0lHUXA0bVNCNUJTNHlKVmpESXF1SFMycDR2alF1OU9VakwwR00tazYtb2VfYlc0?oc=5"
+  },
   {
    "d": "17/12/2026",
    "c": "alerta",
@@ -17,13 +31,6 @@
    "v": "R7",
    "t": "Morte, famílias ilhadas e cenário de caos: temporal provoca alagamentos e deixa São Paulo em alerta",
    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSlEwZXN5TnZBVmhLQ3diX1Y4Ujhlbk9QSHZxZVFFdW4yaTdqNFZGV0U1VXc2RHIyMmlGOFVqWk1RVGF4Z1JFbDVERHB5RTlaRzh0NTlyVzVGUTkxRWJRUUdfRGw3QlFhN3NYejJpaExJMTBlUVZqaVg4UW9vd3pJdURoSHE0eDBUNkRPMVpWc3Y1TExSRndVVFNYSGFKWmR6ZkRCZTRseloxTW0yVWxGcTk3czdQTXd1VXppMThmZjR4WHJpdWFlSXBObnRjYzZPVkVURTdiLXJ4RWpHSks3eA?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "chuva",
-   "v": "Estadão",
-   "t": "Chuva seguida de caos no trânsito em SP expõe riscos de mais transtornos em verão sob El Niño",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVTVYcnc5bms0YmpaOVAxUFhabE5ldjg4UXBtVnRGWHpnLXN2MjBWbW0yZlh4YkZVYmZJbnNwSF9yVi1pWXVsMURsVDNpcUJ4c21ld3JBMGMxNktFRDZFajNrQ0xHZkI1NUhUelJ4OWctU1lvYUp1eFQza3BXZ2xTMnljbTFmV0lsaFlSY3R5endTTENleGRiLWpVd3BTbVlwRHh6eFgtalZZUHdvYU5fYmgxVUNCbWlreWloMlV6cTh0V2M0SHVEc1J6MNIB0AFBVV95cUxOczlaUHNHeUY4Y2FzN3E2QzhBWVNiVzRfOUNuNUIzZnRaN1hZWWdxY0c2eFI4UGFPT3l4SnFCZGh2YjZFaUFqa1JJTzVIcVFWZ01qXzVtdElKWnd5bDlEZURMamlrQmVCQ1Rwa0tkeUg4ZVNSdDh5NE1DdTc3eEU2T3VDOEQzQ2s1UU1VMlFqSmlqaGV5cUtSQm5FT1Mtc0NUZ1pTT2FlSmpUMm9qcEQtTnJBQlFsdl9fNFI2bHp4RERvRjZnSnJDa041Q2tNTWo5?oc=5"
   },
   {
    "d": "17/12/2026",
@@ -45,13 +52,6 @@
    "v": "R7",
    "t": "Fortes chuvas causam alagamento e circulação lenta pela cidade de São Paulo",
    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeXlwVmpOazRyZGFaUHpWd3dnbGZlb3g4R3lVOC0ydmxMckd4RENTMno0X2lVLWZ2LW1aLUU1MGo2Qm5yTEhJWlJyckxFYkFwbHJCZEE4cEJaNGNYWWZYWjZOTFhzazB5M1I2RDlKbUpPMFN1bFpjeVdIMmdhMXktVmRzSWUwV0lqMjd3Ql9SUENnNlY5QmE2eUhKTTg4Skdqb3cxV19RZHZmQlktd2hoQ3JDVUNUZExla1VSVkEwemVWWE1qOUdCZnhLYWQ0cXNXejcydzM3Yzk?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "chuva",
-   "v": "UOL Notícias",
-   "t": "Chuvas em SP deixam mais de 2 mil desalojados e afetam 17 cidades",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTTJTejE3UDYxTUlvbk5DblRuc3Q0VVZmMFZUMl9oM1dOd01QTmgzbGdtd0RRS2xmcHF5emZOaFp5VzZlU0tya0t6bmRqb2N6c3F0S281OTBSdi1mUjJxUFROWUFXVHhlNjFBaktIZFUxQ1NvN1V1clM4NExxS1htbE8wSDFhTlMxRzdrNC1qM3RKSk5IaGhZLVFQTEptaXU5UE1sRzJMaDNSVU9aY2xrM0tXd1FsMDl2bXlZMzJ2RmVCY2dEWndNcE9wQTNwWDRKaHc?oc=5"
   },
   {
    "d": "17/12/2026",

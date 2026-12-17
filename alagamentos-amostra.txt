@@ -19,13 +19,38 @@ Dicas
 Sala de Imprensa
 Contato
 Alagamentos
-Não há registros de alagamentos para essa data.
+Zona Norte
+Pirituba/Jaraguá
+2 pts.
+De 01:29 a 02:32
+AV RAIMUNDO PEREIRA DE MAGALHAES
+Sentido: AMBOS
+Referência: 1519
+De 01:29 a 08:25
+AV RAIMUNDO PEREIRA DE MAGALHAES
+Sentido: AMBOS
+Referência: PTE COMUNIDADE HUNGARA
+Zona Oeste
+Lapa
+3 pts.
+De 00:36 a 02:57
+AV COMEN MARTINELLI
+Sentido: BAIRRO/CENTRO
+Referência: R VISC DE NANIQUE
+De 05:50 a 06:08
+AV COMEN MARTINELLI
+Sentido: BAIRRO/CENTRO
+Referência: 342
+De 08:29 a 08:36
+R SEN JOAQUIM RIBEIRO DO VALLE
+Sentido: NAO INFORMADO
+Referência: AV DR GASTAO VIDIGAL
 Transitáveis = 0 pts
 Intransitáveis = 0 pts
 }
 Ativos
-Transitáveis = 0 pts
-Intransitáveis = 0 pts
+Transitáveis = 3 pts
+Intransitáveis = 2 pts
 }
 Inativos
 Entenda a classificação dos pontos de alagamento.
