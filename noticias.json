@@ -1,9 +1,16 @@
 {
- "atualizado": "2026-12-17T18:41:54+00:00",
+ "atualizado": "2026-12-17T22:34:13+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "17/12/2026",
+   "c": "chuva",
+   "v": "Folha de S.Paulo",
+   "t": "Jardim Pantanal, na zona leste de SP, segue alagado; moradora se refugia em igreja após ter casa atingida",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT0dRY21JUUNRb1BlNENfY1N0cjRaOXhpYzNET2R5RXVKeHhMZnpkZlVFS2RqSHlvaENTQnNHYVFVVkh0cHNPVnQ4cVBueGJoaGJpU05TcW1MNzA0TFBUM1FZRU5URzA5MG9Kd1ZraWtXM3hneXF0STlDd2YxNGJaSi1aSVdKb3Q0SUktazlfdml6MFhuemM2VzVqSFhhNHN0ZFdFSjRHTVdxc3NGRVFEeWtJX1hYLVFxQzg1Y3FTNWVUc2JZQVAzLQ?oc=5"
+  },
   {
    "d": "17/12/2026",
    "c": "arvore",
@@ -27,6 +34,13 @@
   },
   {
    "d": "17/12/2026",
+   "c": "chuva",
+   "v": "CNN Brasil",
+   "t": "Chuvas intensas em SP: entenda o que provocou os temporais",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbThQdXpIblNqeFdGS2lyQldOMFZLTjdyX0lVRmdNcFJ0RkYySTZyOE16RVlDNnlDdlFMWVFmb0J4TVdRYjZONkt2TTBtVFV0eFVET3BfRURXLXFmSnhQbDlETHVILW9mVmlzcjY2cTJzWWN1cWRJc3d0M1Z0d1poT1FRV04yYUFsSlh4UEExMjNVY2dPS2o4OWFmcnh1T0FNSzlRdHA4SThCNHc?oc=5"
+  },
+  {
+   "d": "17/12/2026",
    "c": "alerta",
    "v": "R7",
    "t": "Morte, famílias ilhadas e cenário de caos: temporal provoca alagamentos e deixa São Paulo em alerta",
@@ -34,31 +48,17 @@
   },
   {
    "d": "17/12/2026",
+   "c": "chuva",
+   "v": "VEJA",
+   "t": "Após caos no trânsito e alagamentos, São Paulo amanhece com 341 km de lentidão",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUmZRejZ1N3pkR2R1U0xRa1NZLVZRaDRFdGVOdkxJTUVtYkdfZUFrcGxaZXBQb0pYb2t3S0NaM3ZEQW5wMWRDcWVJRHRXajZwam82S0lNYmRLOUFVcnctOE9ESEp4d3UtQ1pONDBSSnNHeklKQlhvOFRCWWJhQUM2RzZGd3dxV1ljZVIyTEJGT1NqOHFBX3NqWGdMUWdESDd4Z0Z4LWhEcXFHLXkwenZwMFRnTjU5bnI4am02VE4zdEU?oc=5"
+  },
+  {
+   "d": "17/12/2026",
    "c": "arvore",
    "v": "CBN",
    "t": "Temporal deixa mais de 2 mil desalojados e provoca transtornos em São Paulo",
    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZjFXeER5cktBcXdKTDI2djI4X3B4SW5QNGtXR0Q3dmVpcjBhb003cEJ5a0pjanJkNkRySTlKUUtNejFoVkZPQnQycG5vd2NZaW5fTVBjRUo4SE9meWMzRFpJQTFvSUxyaGFncTNSN3k0a0lXcHdULVRsNEVpY2I3UGNibC1XaVczYW9aT0lsOVp1T1poQ3BGLVNodEl0d1pIX0dFN0JHcElIaVMwbmZIcVhiNmNaVTJqWVdFZzZqWFRMbnJiYTlBN1NBMkbSAdsBQVVfeXFMTmFScXQtLTJRRnNONl90V2JNV3FFUzM5WmlYRE9DMmVnR29Nbl8zX2FuOHo2bldrTGc5d3pCcS1ONzlSRTZ6TldvNGxZWXp4ci13bTBRR2tjekZyNVlxV1Nqb0E1NnNHMml2MUpKWkZ6ZEJ1Y3I0WGdVTU5wWjRjZTllZURFSWJpZjgwRjlOS1Y4LTZsNVNjVjJEc3JNR2ltbzRTT1hqeG5XVldpcnVTbzNQMWVBLURuN2p4MnJkNEhZbWFxTmRVNXcwVWE0cS1qMGc4eXpvaFFxRUlr?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "chuva",
-   "v": "Agência Brasil",
-   "t": "São Paulo tem mais de 2,1 mil pessoas desalojadas pelas chuvas",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeG9DOEhIWGV6OEM3TTF0UEdGNkxWVmFrMHB5NXpndTRjUmdGN3dhcWZ6Tjc5ams4UC04Rm5uNDJfTHBFejY3RHhQM01qYTFUTWl3U1V2Nm1ENXExaVZ5ZHRabVdraC1HN2p2Sl80VEI4dVpvRFBZQjNHQjhuUW5aNEgySklIUkV2SEtRZUJ1Szd6SzB6QlIyaG04b3hraHRlQTJPVTlYVWJyTUF6NVBvSGRFU2w5bmlxUEJXSkotbWZwUQ?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "chuva",
-   "v": "R7",
-   "t": "Fortes chuvas causam alagamento e circulação lenta pela cidade de São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeXlwVmpOazRyZGFaUHpWd3dnbGZlb3g4R3lVOC0ydmxMckd4RENTMno0X2lVLWZ2LW1aLUU1MGo2Qm5yTEhJWlJyckxFYkFwbHJCZEE4cEJaNGNYWWZYWjZOTFhzazB5M1I2RDlKbUpPMFN1bFpjeVdIMmdhMXktVmRzSWUwV0lqMjd3Ql9SUENnNlY5QmE2eUhKTTg4Skdqb3cxV19RZHZmQlktd2hoQ3JDVUNUZExla1VSVkEwemVWWE1qOUdCZnhLYWQ0cXNXejcydzM3Yzk?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "chuva",
-   "v": "CBN",
-   "t": "Motoristas enfrentam até nove horas de congestionamento em São Paulo por causa de alagamentos",
-   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOSEJic0sxZUVaaEMyUGR2RWxoeHg1YTBlMmNpSUtKV2h4N1Z5aklwSjRYa2NjNFFvdnlCTlQ5SWdqQU1IWjVWcDhNTm5mb3Z5TlAwNkVzTEoyd01lVEExY3BOWDZYVzFUM0NQMmRyLUJsSXIzRWVPX3FIMjktQVc5WUU3MTFoTWo2VjA1c3dxSVd0YUZaUGlnNGZQRkFLdHAtZ1B1T0NqeV8yXzlaUTdsRFh2TGhXNV8zVjZudk1yLTlnd0g4Y0phZVBucUpnTHo5YU82WTNQdGVVaFJieS0zTnh2anrSAfMBQVVfeXFMTzVtdEJRRDhMd2dzVXhjaVZvSkRCNXJ6b3Jya3VzclI3ZUlTNndQVHNpb2RseHBMWEJXbTl4SWU4UFUxUC0xR0VwRTE4bHhfOUxBRkN2QkthQmthaWItclpRZDNoZnhnY0xaTTdzSkJtdzM1bzVNOG5MM283NHEtbktWaThkY1E4c3dScDVjSFM5VU8tQjVVbXZuVWo1eThINEZRc1dqWE1lQlVrU0NGQkFKaDhTVjhIR0ppWUVRRWpDQ1lNWkF4RTZVWWVWVnd6NVVvaVE3OVFyZzUweUxmSUtTX0JfUFhLRFZjMTA3Z2trb3Nv?oc=5"
   }
  ]
 }

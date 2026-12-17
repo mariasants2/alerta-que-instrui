@@ -1,148 +1,128 @@
 {
- "atualizado": "2026-12-17T18:41:54+00:00",
+ "atualizado": "2026-12-17T22:34:13+00:00",
  "fonte": "Defesa Civil (IDAP, Ministério da Integração)",
  "fonte_ok": true,
  "erro": null,
- "total_no_feed": 77,
+ "total_no_feed": 88,
  "alertas": [
   {
-   "id": "204364/2026",
-   "enviado": "2026-12-17T13:51:48-03:00",
-   "expira": "2026-12-17T18:50:00-03:00",
+   "id": "204401/2026",
+   "enviado": "2026-12-17T17:58:11-03:00",
+   "expira": "2026-12-17T19:59:00-03:00",
    "evento": "CHUVAS INTENSAS",
-   "gravidade": "Extreme",
-   "titulo": "Defesa Civil:Chuva persistente em Sao Carlos, Itirapina e Leme. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo.",
-   "descricao": "Chuva persistente em São Carlos, Itirapina e Leme. Tem raios, vento e condição para granizo. Atinge municípios vizinhos. Busque abrigo.",
+   "gravidade": "Moderate",
+   "titulo": "Defesa Civil:17h59 Chuva na regiao de Bariri e Boa Esperanca do Sul. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado nas proximas horas.",
+   "descricao": "17h59 Chuva na região de Bariri e Boa Esperança do Sul. Tem raios e vento. Atinge municípios vizinhos. Tenha cuidado nas próximas horas.",
    "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
    "area": "SÃO PAULO/SP",
    "poligonos": [
     [
      [
-      -22.046,
-      -48.075
+      -21.991,
+      -48.893
      ],
      [
-      -22.22,
-      -47.88
+      -22.105,
+      -48.907
      ],
      [
-      -22.407,
-      -47.987
+      -22.201,
+      -48.771
      ],
      [
-      -22.457,
-      -47.828
+      -22.204,
+      -48.676
      ],
      [
-      -22.292,
-      -47.643
+      -22.166,
+      -48.488
      ],
      [
-      -22.267,
-      -47.45
+      -22.124,
+      -48.352
      ],
      [
-      -22.197,
-      -47.211
+      -22.066,
+      -48.262
      ],
      [
-      -22.111,
-      -47.184
+      -22.0,
+      -48.217
      ],
      [
-      -22.034,
-      -47.426
+      -21.859,
+      -48.236
      ],
      [
-      -21.932,
-      -47.621
+      -21.766,
+      -48.514
      ],
      [
-      -21.855,
-      -47.819
+      -21.786,
+      -48.668
      ],
      [
-      -21.876,
-      -47.929
+      -21.852,
+      -48.81
      ],
      [
-      -22.046,
-      -48.075
+      -21.991,
+      -48.893
      ]
     ]
    ]
   },
   {
-   "id": "204369/2026",
-   "enviado": "2026-12-17T14:45:13-03:00",
-   "expira": "2026-12-17T16:44:00-03:00",
+   "id": "204403/2026",
+   "enviado": "2026-12-17T18:16:04-03:00",
+   "expira": "2026-12-17T23:50:00-03:00",
    "evento": "CHUVAS INTENSAS",
-   "gravidade": "Moderate",
-   "titulo": "Defesa Civil:12h45 - Chuva se espalhando pela regiao de Sao Carlos e Analandia. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado!",
-   "descricao": "14h44 - Chuva se espalhando pela região de Rancharia sentido Echaporã. Tem raios e vento. Atinge municípios vizinhos. Tenha cuidado!",
+   "gravidade": "Extreme",
+   "titulo": "Defesa Civil:Chuva forte em Boa Esperanca do Sul. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo em local seguro.",
+   "descricao": "Chuva forte em Boa Esperança do Sul. Tem raios, vento e condição para granizo. Atinge municípios vizinhos. Busque abrigo em local seguro.",
    "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
    "area": "SÃO PAULO/SP",
    "poligonos": [
     [
      [
-      -22.609,
-      -50.152
+      -21.93,
+      -48.677
      ],
      [
-      -22.548,
-      -50.045
+      -22.046,
+      -48.567
      ],
      [
-      -22.467,
-      -49.957
+      -22.085,
+      -48.378
      ],
      [
-      -22.272,
-      -49.985
+      -22.066,
+      -48.292
      ],
      [
-      -22.251,
-      -50.229
+      -21.954,
+      -48.225
      ],
      [
-      -22.251,
-      -50.493
+      -21.873,
+      -48.258
      ],
      [
-      -22.269,
-      -50.715
+      -21.826,
+      -48.376
      ],
      [
-      -22.282,
-      -51.004
+      -21.796,
+      -48.634
      ],
      [
-      -22.366,
-      -51.193
+      -21.835,
+      -48.678
      ],
      [
-      -22.508,
-      -51.182
-     ],
-     [
-      -22.599,
-      -51.047
-     ],
-     [
-      -22.617,
-      -50.828
-     ],
-     [
-      -22.69,
-      -50.545
-     ],
-     [
-      -22.642,
-      -50.265
-     ],
-     [
-      -22.609,
-      -50.152
+      -21.93,
+      -48.677
      ]
     ]
    ]
