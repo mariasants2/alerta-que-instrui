@@ -19,135 +19,29 @@ Dicas
 Sala de Imprensa
 Contato
 Alagamentos
-Zona Norte
-Casa Verde
-5 pts.
-De 10:21 a 12:01
-AV NSRA DO O
-Sentido: CENTRO/BAIRRO
-Referência: AV ANTONIO MUNHOZ BONILHA
-De 16:13 a 17:16
-AV ORDEM E PROGRESSO
-Sentido: NAO INFORMADO
-Referência: R SAMARITA
-De 16:33 a
-AV ANTONIO MUNHOZ BONILHA
-Sentido: AMBOS
-Referência: AV NSRA DO O
-De 17:22 a
-R DOMINGOS MARCHETTI
-Sentido: AMBOS
-Referência: R MAEST GABRIEL MIGLIORI
-De 17:25 a 17:28
-R MAEST GABRIEL MIGLIORI
-Sentido: UNICO
-Referência: R DOMINGOS MARCHETTI
-Vila Maria/ Vila Guilherme
-6 pts.
-De 10:28 a 12:03
-R CHICO PONTES
-Sentido: NAO INFORMADO
-Referência: R CARANA
-De 16:12 a 20:10
-R CEL MARQUES RIBEIRO
-Sentido: AMBOS
-Referência: 400
-De 16:26 a
-AV MOYSES ROYSEN
-Sentido: NAO INFORMADO
-Referência: AV MORVAN DIAS DE FIGUEIREDO
-De 16:55 a 17:49
-AV SANATORIO
-Sentido: AMBOS
-Referência: AV EDU CHAVES
-De 19:40 a
-AV MORVAN DIAS DE FIGUEIREDO
-Sentido: A SENNA/CASTELO B
-Referência: PTE PRES DUTRA
-De 19:57 a
-R JOSE BERNARDO PINTO
-Sentido: NAO INFORMADO
-Referência: 1164
-Pirituba/Jaraguá
-1 pts.
-De 10:19 a 12:02
-AV OTAVIANO ALVES DE LIMA
-Sentido: A SENNA/CASTELO B
-Referência: PTE ATTILIO FONTANA
-Santana
-2 pts.
-De 12:20 a
-AV MORVAN DIAS DE FIGUEIREDO
-Sentido: A SENNA/CASTELO B
-Referência: PTE DAS BANDEIRAS SEN ROMEU TUMA
-De 18:33 a
-AV MORVAN DIAS DE FIGUEIREDO
-Sentido: A SENNA/CASTELO B
-Referência: PTE DAS BANDEIRAS SEN ROMEU TUMA
-Centro
-Sé
-12 pts.
-De 10:19 a 10:36
-AV PAULISTA
-Sentido: CONSOLACAO/PARAISO
-Referência: 2421
-De 10:24 a 12:20
-AV SANTOS DUMONT
-Sentido: AEROPORTO/SANTANA
-Referência: 600
-De 10:31 a 12:04
-R TEIXEIRA LEITE
-Sentido: BAIRRO/CENTRO
-Referência: R GLICERIO
-De 10:31 a 11:58
-R GLICERIO
-Sentido: UNICO
-Referência: R S PAULO (LIBERDADE)
-De 10:52 a 20:09
-AV PRES CASTELO BRANCO
-Sentido: CASTELO B/A SENNA
-Referência: PTE DAS BANDEIRAS SEN ROMEU TUMA
-De 11:01 a 11:58
-R TEIXEIRA LEITE
-Sentido: CENTRO/BAIRRO
-Referência: R LEOPOLDO MIGUEZ
-De 11:05 a 11:15
-AV DO ESTADO
-Sentido: SANTANA/IPIRANGA
-Referência: AV MERCURIO
-De 11:37 a 12:24
-R GAL JULIO MARCONDES SALGADO
-Sentido: AMBOS
-Referência: AL NOTHMANN
-De 12:08 a 12:19
-R PEDRO ALVARES CABRAL (BOM RETIRO)
-Sentido: UNICO
-Referência: R S CAETANO (BOM RETIRO)
-De 17:13 a 18:57
-R DA CONSOLACAO
-Sentido: BAIRRO/CENTRO
-Referência: R JOAO GUIMARAES ROSA
-De 17:33 a 19:59
-AV DR ABRAAO RIBEIRO
-Sentido: ESTADIO/MARGINAL
-Referência: R BRA DE PORTO CARREIRO
-De 17:33 a
-R SERGIO TOMAS
-Sentido: BAIRRO/CENTRO
-Referência: R VISC DE TAUNAY (SANTA CECILIA)
-Zona Oeste
-Butantã
-5 pts.
-De 10:50 a 11:43
-AV JULES RIMET
-Sentido: NAO INFORMADO
-Referência: R SERGIO PAULO FREDDI
-De 11:01 a 11:54
-PC ALFREDO GOMES
-Sentido: AMBOS
-Referência: R HORACIO BANDIERI
-De 12:54 a 15:03
-PC ALFREDO GOMES
-Sentido: AMBOS
-Referência: R FLORIANO PEIXOTO SANTOS
-De 13
+Não há registros de alagamentos para essa data.
+Transitáveis = 0 pts
+Intransitáveis = 0 pts
+}
+Ativos
+Transitáveis = 0 pts
+Intransitáveis = 0 pts
+}
+Inativos
+Entenda a classificação dos pontos de alagamento.
+Alagamentos
+Histórico
+Dicas
+Sala de Imprensa
+Tempo
+Estações Meteorológicas
+Imagem de Satélite
+Previsão Estendida
+O CGE
+Quem Somos
+Monitoramento
+Operação Verão
+Umidade do Ar
+Baixas Temperaturas
+Fontes de Informação
+Contato

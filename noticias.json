@@ -1,15 +1,43 @@
 {
- "atualizado": "2026-12-17T00:32:28+00:00",
+ "atualizado": "2026-12-17T06:35:26+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
   {
+   "d": "17/12/2026",
+   "c": "arvore",
+   "v": "Metrópoles",
+   "t": "Após temporal e caos no trânsito, SP tem previsão de mais chuva nesta 5ª",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMkkwdDZRTTdzcGk3clZFeXBrWndPS3ZsalFhNkFSc3ZrcVlmUGlUYml5YmlPX3Q5dW9tdGtQZlJKSTQ3d3o1RUtqRXBxakotRFd2UTM1TW52a0pGLXNGak54NmZXNlduWVFWMDRtbFNBNWw0RDZMaXltT1dmLUhWQzZPellXUS0wYTNQcGx2YWh2TVNNN21KNEpaekNuWWhSWnI5c2U0dTNVVnVR?oc=5"
+  },
+  {
+   "d": "17/12/2026",
+   "c": "arvore",
+   "v": "G1",
+   "t": "Cidades precisam se preparar melhor para eventos extremos, diz urbanista após temporal em SP",
+   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQnhnMk1JYkxvZzlIcjhhdEZWeWR2bTFqUWhBaXBiVGtfTUJOcmZrWVdrN292bmZIWERKbGZwQ2Fnbk5wNnhRUVA5MjZ4S0VaUEpCM2VSNC1GbW43TXhyRXBfN2NOUkRCSlRoU1J6V1ktam9KQVZvYkhXa2drNEE1MWNCb2NYd0Y2dWRfR3lyOHVVVndXMmljWE84Z2YzMjRrMnh6MVY4RC1ESlNPOVFCdkZXTkwzTlYtNXZwVnJOY0ljbl9jc2xCRUlOSUZPNmlabEJfWmdYcHc2eTFyR0pRZl9jZWs?oc=5"
+  },
+  {
+   "d": "16/12/2026",
+   "c": "chuva",
+   "v": "CNN Brasil",
+   "t": "São Paulo tem dia de caos com chuva, alagamentos e trânsito paralisado",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSDdLVzhhV2VmRlNxdUM3d2NMUDVQdUdxYTFYaFVOVVQ5S0J6X0xxbzlvRXpWa2pCeXBrelNwVHpSYndMdXJsMzVoVmxkUS1ENE42T0VLWXlkUDNiY0Ridy1rbW5FZmlXelZkSUJ2NzZIQ2R6eFNndHQzN2dxSVFPdWlfSjdwR2J2YzJMMEYyeXlwdTUwRk5aa2UwUGhSeDFVbHFFanpEbEJRaVRkWE9FcURhWTkxZUJ6eWtR?oc=5"
+  },
+  {
    "d": "16/12/2026",
    "c": "chuva",
    "v": "Estadão",
-   "t": "Chuva faz Tietê transbordar, bloqueia Marginal, alaga mais de 50 vias na cidade e rodízio é suspenso",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUWlBcjVZRV9WUlR1ZkM3dUZPZVhoZGlMcEdFeUo5NjJkRWloWlIxUG0zUEhEeEItUUp1cENZbmZ5ZDM5SVRBTkdiTmd3VndZQ0NDa18yRWpyaWhZMnZNQWkwLWhiX09xQktMb1FWTmFnOTJOcEhBT0xnTlZvaWNzWlRlZkFNZVBRa0hWMnMyRE53RzdYTjhMcml4YlpfM21vUTA0VllkSnItVmNfSkZRSDJQbjRtMWlGeXpleFBR0gHDAUFVX3lxTE5LV1FHbDhWdXByYjVnSzNsZ3hQaUtFd0dmdnQybmNmYXN4Tl9mMWpPWlB0eXBSWjhZU1R0VVhPTGlmeDN1N1VqY1h4bzJjTGRmUGxacXR4ZWNoNUo5LXJ5OEQtSWQ2Yk9ESDZLRWVpejFhbDdXMTJmWFVpV1ZqS2M1dzZWeEFPZHU5U2pvTGtnLXhFUWx1RUVwNGRzUGxRWVdmWFVjZlMzSWdrT0VPcEhHSnJVaEhyeEJRaWs2SFByd01HMA?oc=5"
+   "t": "Ônibus atinge 10 carros parados após alagamento no centro de SP; um deles fica ‘em pé’",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUmR1czZpT2haa1ZSU2VnbkY0YmpUd28ySkJnaXQ5aU8wOWVDNkZMbXBTTmZWRFBYNTQ5d0U1Y3JRTng5RzJKREhwSlU2MGxzblltOXVhNFRLVjJEbGJoR2lKT0E3MjA5QkRlMmtLUUMtdmwtZ1NOMFlvZm9SWUhMYnJQWjRzS0c1OHFtT2FCa2p3UW1rQzBhR19R0gGfAUFVX3lxTE5kMUhlUkdfR1lQQzVpTm1tTnlKYUhNYjQtY0ZFU2VtM2dTM0NCekg0dEVaaXprOXNfQWllWDViQUlZQlhoY0dweGRTMF9PYi1zQ1VVM2ZGZzlVdWFIVTItV1lBZmdRWXVhZjlLbDA4SExFcnFDbHZXOEc5WjhOUUt4LWExbnU0bndPanJOYmEyVGh0R3ZKQlcyaXhWLUF1Zw?oc=5"
+  },
+  {
+   "d": "16/12/2026",
+   "c": "chuva",
+   "v": "Estadão",
+   "t": "Moradores de SP ficam presos em trânsito causado por alagamento: ‘Desesperador’",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxON1hYemkyaUpKLUxESlRSX1A5eFZMRTBJQVdaSVMtTk03VllXbjI0TDQwUXc3NUFwOEtvcWlFdmVWSWpndVlIVlZvYllMSExlaEdpY2lBRHJWSjZ6XzlqOHVSM0tTdGJuNlpiMWxsa21Uc1laZWd0UE13dVh3OVpKcEhHWnNuaVJQOGdrWlR4WWl1UlhBNTJDUVQ1S3IyaGVNVy02cFFUT2xPZzh6Z1dYOXZNRjTSAboBQVVfeXFMTjhoTG8ybDlzNW14SUNNYkU4eFlyRXBIWG5STmFMa2JsTzF1cENMOVNWR0EyU3BEYi1Ic3hJZGlqdGFyczF0d2hERUZuZEtQbGlvME9laWdYUk9TR092S3pLRzMyUU91TEdKWXF0RUprdnRTbzlSNWp4QkloRkMxekJoQ3c3MHJQano1VkktSG95MWJGT2hHZXJ5dDJ6Q3p2MXNUa0prcjN5R0ZFbHgwYmI4a25DSUxLaENn?oc=5"
   },
   {
    "d": "16/12/2026",
@@ -21,44 +49,16 @@
   {
    "d": "16/12/2026",
    "c": "chuva",
+   "v": "Exame",
+   "t": "Chuva forte provoca alagamentos, interdições e afeta trens e trânsito em São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdUVodVFZOC1JMW5BY1k5aEpIUmpzWk9VYnc3QzNxTG5HT3FwQ3NUNVNIZnlKcHQ3UXNuRGFVQXlFUWJCNjc2Skd4Z0NFNktkMFQ1S2Z4NVQta0VLbHBkbldSUmh6Z3RhT0xXQ1ZVYzlyZjV0ZndlODBsUW9CMnIybGo1dDgzOEtJT1FRVUhLSVRSR2V2UWRzazBRWjBGTGdZTDNUcE5aS011MWM?oc=5"
+  },
+  {
+   "d": "16/12/2026",
+   "c": "chuva",
    "v": "G1",
-   "t": "Ônibus elétrico desgovernado bate em ao menos 10 carros após alagamento travar trânsito no Centro de SP",
-   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMS1xSnFYMms4UGJONzdvU05VU1Jsb0xUaWFsVzlKcFJiMVRHbjN2QzBpdmVCMHd6WTROVzZ6UlpOU0N4UC1RampoZmg0djFFNGZzaVJaVmVBTFQtLXBXUXpDY0F5VWk1dHg4VDQtN0Rrdk1PVG1haGM0RWZSalVlYVR3d21neWhaT3lzMnNlaEE5ODZSTjhlRk95Z01OVjV4bWlSaEU5RlVzV3ZLcko5QnhxTnFhbi00ZVZQeTRPQWp5TEVoTkt2SlZydjlnYlF3T3BBMnkxSzRueDh6SjRnSlpoNzl3X01vbVVrVmNwMFFSM2hD?oc=5"
-  },
-  {
-   "d": "16/12/2026",
-   "c": "arvore",
-   "v": "Jovem Pan",
-   "t": "Temporal em SP causa transbordamento do rio Tietê, alagamentos e trânsito de 1.115 km",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN1FKYVBnaGlDZ3UtUjNtUVhsUkxJN3hWTktwRl84VWF0Y1o2dko3U19qT1BwaldKTmJDWTg2ZEFtRTB2cElvTnlUZEpKdjRWMFVKOEJrR01zM091ZnVSQVdyVzAzdjlxams4SHlxbEw3Z25uWlVSTTV4cjV0dGhtMFNTNnlraERfZTBySjZLYWpvV3pmcUxaMzRTRjNSekd6QV9yUGdtN1RXU2RycXZGa0FYUU1UOGc?oc=5"
-  },
-  {
-   "d": "16/12/2026",
-   "c": "chuva",
-   "v": "Agência Brasil",
-   "t": "Chuva bloqueia Marginal Tietê e prefeitura suspende rodízio em SP",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcEpVcmQ1MU9UemFFVTIzeG5oTVM5VFQ4LURpSEdZM044eXNUeGdzLTV0a2EwVC1CQ3BGNFZONVpIVUJkcHFJY0NPdWVtOXRSNF95R2tqXzYzX1hPNUdCbWNfV1dlYmVCWnlTUmdkc1lGelg3QzhlYVFSSHJQWE1tYi1KTXdlZUlQQzBCODVoZk9xalZncVRnU2t0bGF1ZndoQVdVSzZJQ2J5VjYxY2hVdFlDMF9uVkRNRV9memVBN1R1R3h6MTIw?oc=5"
-  },
-  {
-   "d": "16/12/2026",
-   "c": "chuva",
-   "v": "VEJA",
-   "t": "Chuva forte transborda Tietê, fecha marginal e trava trânsito em São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVmszU2dHeXZNMGI0VVVoR3lhTWFmV2c0bFN6ejVQSm1xQ3VqVHdXd3ZnWV9Ldjd3WXRjX1QtSTEtbWUzdzJFSTJVSzRmLWItZW1GcDFKdEdaUThQR2dLdU5TRHdNWTJPeTU5MWRyOGhWaXZoVXBBenhyQXBtQXdhNjlSTXlIMlc0SlczcFN6Q3VIM2NMU1hYY3ViWVloM1NuM2RncjJ1YkJtSDg?oc=5"
-  },
-  {
-   "d": "16/12/2026",
-   "c": "chuva",
-   "v": "SBT News",
-   "t": "São Paulo suspende rodízio após caos causado por chuva forte",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOVFhcjMyQWlMcHFyUFY3M2cwYl9Na1JOUzY1MW8tZGlxMTRLSWR6MklLelpmd19nS1dKVGNlYW54SGhMMEZwTnVreHJpb1JxbVh1dVEyYkcySm4wQmFGRkR1Q3Y1QnRTLVJ5R1JnSmZhT1k3ZjZRMjh2cXdyRXZKOFJvbjUzR2ZndDBCOE9JbGxoVnhxSEM5RnZneHpCWTJyVlJqZQ?oc=5"
-  },
-  {
-   "d": "16/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "Por que choveu tanto em São Paulo? Combinação de quatro fatores explica intensidade do temporal",
-   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOcnBlMXFBbTVPUU5BV1NUeGE2TEZLUVJ3a0xSd1ZpY3RVSUJ4OEdDSGVMOHFzbjJ3MURxVXpDX1RyUU5ONGtIS21zOVMyeklCU1FjNXZkXzdiVmdtcHFfeWozdFVXdE1qMUI1S1R0dEUtYTl0dEdKZmV2OTYyT1FPTkN3Nm4wYmx5MFVuUU5ScTVvTExDbi1BWEdPbmZGTTU0NVVtOE9BWHpqLVhuUHJ5RVR4YWF0MHU0dWdBX3lPR1p2T3dfUXdlbmJaLUQ5RE5pTmNiVldocWxod29rZzlGdVNXX1hoMGhob0HSAfgBQVVfeXFMUDJ3S0kwS3YtZ3ZnMmc4OUNQRjBEM1RTN3pYWmViYXVsd3JfOENuQkozdWZpbDlZNnJDRXNRNEVNdGE4VTFjZEhaMEZaRGhvS2lmaExJbHF0SW1tNGZubkdEZWx6bk1UUXQ2UnZudFNzYjVNZVl0V0R3U0dQYlhOeEs2SzdEWnY4OUVKc3U3ZWthQ3R6QXBpSnNCTjE0WkRzX3NXaXFsV3pqNG85b00wYy1EeFdGT1l2WWlGSWVkMmRHTHpxMUFLcU8wdzlFZkxPckZWdXJkSGdCcURIWHdGY3dyS3AtbHRDNGZJRTdPQ0RDbDlMSnN3U2s?oc=5"
+   "t": "Ônibus elétrico desgovernado arrasta 10 carros e deixa veículo 'de pé', escorado em poste, após alagamento no Centro de SP",
+   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOMS1xSnFYMms4UGJONzdvU05VU1Jsb0xUaWFsVzlKcFJiMVRHbjN2QzBpdmVCMHd6WTROVzZ6UlpOU0N4UC1RampoZmg0djFFNGZzaVJaVmVBTFQtLXBXUXpDY0F5VWk1dHg4VDQtN0Rrdk1PVG1haGM0RWZSalVlYVR3d21neWhaT3lzMnNlaEE5ODZSTjhlRk95Z01OVjV4bWlSaEU5RlVzV3ZLcko5QnhxTnFhbi00ZVZQeTRPQWp5TEVoTkt2SlZydjlnYlF3T3BBMnkxSzRueDh6SjRnSlpoNzl3X01vbVVrVmNwMFFSM2hD0gGDAkFVX3lxTE04SlBtNHotTG1LRHpOVlNYVzYyQVV4WU9fTWNhaG9ZclpPSDNiX2xiT2F6Mk1RaWN2S3VQc0hReElzc3E5ZWluVWR0cjdmOUtmV2FVM0hPNTJKTzdyTlRQQ0FWN2l4ZEFYb3JnY0VEVXloT0dheW1zWHJQMmdpSXJDa2hCbEV1Z2lOWi1aaUFBY05BY2NtRllrNFNYTEUtUWRXUVlqdG5oYlQ0d3NST0RESUNLVkM1MGJEYzBoQUl3NmZVclVtZGJnNXM5SkFWa3FrQURsZ0lnd2FaVXVJZGdhaEFXUTRZNXotVENFS01iUThqNHgweFU5VTZXVFo0QUhJeTA?oc=5"
   }
  ]
 }

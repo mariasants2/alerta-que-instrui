@@ -2,38 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-17T00:32:18Z</updated>
-  <dc:date>2026-12-17T00:32:18Z</dc:date>
+  <updated>2026-12-17T06:31:53Z</updated>
+  <dc:date>2026-12-17T06:31:53Z</dc:date>
   <entry>
-    <title>INCÊNDIO FLORESTAL - INCÊNDIOS EM ÁREAS NÃO PROTEGIDAS, COM REFLEXOS NA QUALIDADE DO AR</title>
+    <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>204094/2026</id>
-    <updated>2026-12-16T12:33:26Z</updated>
+    <id>204186/2026</id>
+    <updated>2026-12-16T18:32:30Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>204094/2026</identifier>
+        <identifier>204186/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-16T09:33:26-03:00</sent>
+        <sent>2026-12-16T15:32:30-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
         <scope>Public</scope>
         <info>
           <language>pt-BR</language>
-          <category>Fire</category>
-          <event>INCÊNDIO FLORESTAL - INCÊNDIOS EM ÁREAS NÃO PROTEGIDAS, COM REFLEXOS NA QUALIDADE DO AR</event>
+          <category>Met</category>
+          <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Severe</severity>
+          <severity>Extreme</severity>
           <certainty>Likely</certainty>
-          <onset>2026-12-16T09:33:26-03:00</onset>
-          <expires>2026-12-17T10:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Amazonas</senderName>
-          <headline>Defesa Civil:ALERTA RISCO ALTO: Qualidade do Ar. Evitar atividades e exercicios ao ar livre. Siga as orientacoes da defesa civil local.</headline>
-          <description>Na manhã do dia 16/12/26, os sensores de qualidade do ar localizados nos referido(s) município(s), registraram concentrações de material particulado fino (MP2,5) acima de 50 ¿g/m³ em 24h, qualificando o nível de qualidade do ar como RUIM. Nesse limiar, alguns membros do público em geral podem sofrer efeitos na saúde após 24 horas de exposição e grupos sensíveis podem sofrer efeitos mais sérios.</description>
-          <instruction>Siga as orientações da defesa civil local. Beba líquidos para proteger as vias aéreas. Evite trabalho pesado, atividades e exercícios ao ar livre. Umidifique o ambiente com umidificadores, bacias de água ou toalhas úmidas próximos à cama. O uso de máscaras do tipo ¿cirúrgica¿, pano, lenços ou bandanas podem reduzir a exposição às partículas grossas. Pessoas vulneráveis e doentes crônicos devem evitar exposição. Procure uma unidade médica ao notar dificuldade para respirar.</instruction>
+          <onset>2026-12-16T15:32:30-03:00</onset>
+          <expires>2026-12-16T18:00:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Rio de Janeiro</senderName>
+          <headline>Defesa Civil:DCRJ ALERTA Chuvas intensas com raios e rajadas de vento em Saquarema. ABRIGUE-SE</headline>
+          <description>Chuvas Intensas com raios e rajadas de vento em Saquarema. A Defesa Civil Estadual, em conjunto com a Municipal, orienta a população a tomar medidas preventivas.</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Parintins/AM</areaDesc>
-            <polygon>-2.266,-56.488 -2.265,-56.491 -2.264,-56.492 -2.263,-56.493 -2.26,-56.493 -2.256,
+            <areaDesc>Saquarema/RJ</areaDesc>
+            <polygon>-22.804,-42.566 -22.804,-42.566 -22.804,-42.567 -22.804,-42.567 -22.804,-42.567 -22.804,-42.568 -22.804,-42.569 -22.804,-42.57 -22.804,-42.571 -22.804,-42.572 -22.805,-42.573 -22.805,-42.574 -22.805,-42.576 -22.805,-42.576 -22.805,-42.576 -22.805,-42.577 -22.805,-42.578 -22.805,-42.578 -22.805,-42.578 -22.805,-42.579 -22.805,-42.579 -22.805,-42.58 -22.805,-42.58 -22.805,-42.581 -22.805,-42.581 -22.806,-42.583 -22.807,-42.584 -22.807,-42.585 -22.807,-42.585 -22.808,-42.587 -22.809,-42.587 -22.81,-42.589 -22.81,-42.59 -22.811,-42.59 -22.811,-42.591 -22.812,-42.593 -22.812,-42.594 -22.813,-42.595 -22.814,-42.596 -22.814,-42.596 -22.815,-42.598 -22.815,-42.599 -22.815,-42.599 -22.815,-42.6 -22.816,-42.6 -22.816,-42.601 -22.817,-42.601 -22.818,-42.601 -22.818,-42.601 -22.819,-42.602 -22.819,-42.603 -22.82,-42.603 -22.82,-42.603 -22.82,-42.604 -22
