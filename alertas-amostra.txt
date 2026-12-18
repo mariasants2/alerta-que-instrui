@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-18T01:43:00Z</updated>
-  <dc:date>2026-12-18T01:43:00Z</dc:date>
+  <updated>2026-12-18T07:19:39Z</updated>
+  <dc:date>2026-12-18T07:19:39Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>204348/2026</id>
-    <updated>2026-12-17T14:04:10Z</updated>
+    <id>204387/2026</id>
+    <updated>2026-12-17T19:36:23Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>204348/2026</identifier>
+        <identifier>204387/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-17T11:04:10-03:00</sent>
+        <sent>2026-12-17T16:36:23-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -26,14 +26,14 @@
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Moderate</severity>
+          <severity>Severe</severity>
           <certainty>Likely</certainty>
-          <onset>2026-12-17T11:04:10-03:00</onset>
-          <expires>2026-12-17T23:59:00-03:00</expires>
-          <senderName>Defesa Civil de Belford Roxo (RJ)</senderName>
-          <headline>Defesa Civil:DCBR ALERTA, chuva forte hoje (17/12) em Belford Roxo pode causar alagamentos e deslizamentos devido ao solo encharcado. Emergencia: 96720-0158/19</headline>
-          <description>Permanece a previsão de chuva moderada a forte, com possibilidade de raios e rajadas de vento. Devido aos acumulados dos últimos dias, há risco de alagamentos, transbordamentos de rios, deslizamentos e quedas de árvores.</description>
-          <instruction>Evite áreas alagadas, margens de rios e encostas. Não se abrigue debaixo de árvores durante tempestades.</instruction>
+          <onset>2026-12-17T16:36:23-03:00</onset>
+          <expires>2026-12-17T21:30:00-03:00</expires>
+          <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
+          <headline>Defesa Civil:Alerta de Tempestade com rajadas de vento e chuva moderada a forte. Proteja-se!</headline>
+          <description>Alerta de Tempestade com rajadas de vento e chuva moderada a forte. Proteja-se!</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Belford Roxo/RJ</areaDesc>
-            <polygon>-22.694,-43.354 -22.692,-43.356 -22.69,-43.358 -22.69,-43.359 -22.689,-43.359 -22.689,-43.36 -22.689,-43.36 -22.688,-43.36 -22.688,-43.361 -22.688,-43.361 -22.687,-43.362 -22.687,-43.362 -22.687,-43.362 -22.687,-43.362 -22.687,-43.363 -22.686,-43.363 -22.686,-43.363 -22.685,-43.364 -22.685,-43.365 -22.685,-43.365 -22.685,-43.365 -22.685,-43.365 -22.685,-43.365 -22.685,-43.365 -22.685,-43.366 -22.685,-43.366 -22.686,-43.367 -22.686,-43.367 -22.686,-43.367 -22.687,-43.367 -22.687,-43.367 -22.687,-43.367 -22.687,-43.367 -22.687,-43.367 -22.687,-43.367 -22.687,-43.367 -22.688,-43.367 -22.688,-43.367 -22.689,-43.367 -22.689,-43.367 -22.689,-43.367 -22.689,-43.368 -22.69,-43.368 -22.69,-43.368 -22.69,-43.368 -22.69,-43.368 -22.69,-43.368 -22.6
+            <areaDesc>MINAS GERAIS/MG</areaDesc>
+            <polygon>-16.115,-43.269 -16.134,-43.258 -16.145,-43.239 -16.161,-43.232 -16.207,-43.153 -16.232,-43.132 -16.251,-43.133 -16.286,-43.156 -16.358,-43.164 -16.389,-43.192 -16.385,-43.226 -16.42,-43.282 -16.428,-43.353 -16.413,-43.368 -16.413,-43.388 -16.49,-43.416 -16.515,-43.407 -16.558,-43.439 -16.584,-43.431 -16.625,-43.446 -16.638,-43.442 -16.662,-43.465 -16.702,-43.469 -16.731,-43.493 -16.781,-43.475 -16.815,-43.493 -16.73,-43.562 -16.726,-43.601 -16.71,-43.623 -16.725,-43.668 -16.692,-43.701 -16.693,-43.71 -16.666,-43.702 -16.624,-43.733 -16.577,-43.75 -16.542,-43.74 -16.533,-43.761 -16.518,-43.751 -16.501,-43.758 -16.489,-43.735 -16.436,-43.747 -16.416,-43.739 -16.404,-43.748 -16.416,-43.696 -16.404,-43.676 -16.296,-43.673 -16.142,-43.537 -16.12,-43.537 -16.098,-43.521 -16.086,-43.527 -16.097,-43.489 -16.082,-43.457 -16.087,-43.451 -16.072,-43.438 -16.098,-43.39 -16.121,-43.371 -16.116,-43.327 -16.133,-43.296 -16.115,-43.269</p

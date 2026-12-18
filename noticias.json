@@ -1,65 +1,64 @@
 {
- "atualizado": "2026-12-17T22:34:13+00:00",
+ "atualizado": "2026-12-18T07:21:10+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
   {
    "d": "17/12/2026",
-   "c": "chuva",
-   "v": "Folha de S.Paulo",
-   "t": "Jardim Pantanal, na zona leste de SP, segue alagado; moradora se refugia em igreja após ter casa atingida",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT0dRY21JUUNRb1BlNENfY1N0cjRaOXhpYzNET2R5RXVKeHhMZnpkZlVFS2RqSHlvaENTQnNHYVFVVkh0cHNPVnQ4cVBueGJoaGJpU05TcW1MNzA0TFBUM1FZRU5URzA5MG9Kd1ZraWtXM3hneXF0STlDd2YxNGJaSi1aSVdKb3Q0SUktazlfdml6MFhuemM2VzVqSFhhNHN0ZFdFSjRHTVdxc3NGRVFEeWtJX1hYLVFxQzg1Y3FTNWVUc2JZQVAzLQ?oc=5"
+   "c": "arvore",
+   "v": "G1",
+   "t": "Vídeo: Após temporal em São Paulo, moradores temem mais chuvas | Vídeos Curtos",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeEMwU2NTWUszY3B6SW5mU01UWVhFN01keXMzX0xzaW1ScVZyRFh5Z1hOeV9mZzJJczJTUFFGZWt0MkNTSE9FbHJ3VEpldThXU0R1Tkl1LUVXM19naHRTMlJJY182MWlKdmdsTmZvSjBKMklwNnpxWGY3b3BIbENiczJtbGNtTHA2WkJNREJfaGlSc3lyLTJNTmRxMjM5cU5JUVhrNDFhVURtNnNBLW00?oc=5"
   },
   {
    "d": "17/12/2026",
    "c": "arvore",
    "v": "G1",
-   "t": "Temporal provoca transtornos na Grande São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVG03LUJYTnNiQXBEbDZuRWh6RklQMG9JRmNrVTRld3RIUWJNV3M4UFNyT21Nc1M0U0JUU0ZQN1d2SnNwZ2hZZkQ0dnhJUEZXckVyd2ZmWHZxZTV6bzM1bmNjbmpNZXNPeHpfa0EyYW9CYmF3WXl3RVhZeGp0ekNZRlQ4NmVINlpUU1V1MVhFbTl5X0ZPOHZxUXZmZmRsNWVoN3lTOHVQY0nSAbcBQVVfeXFMT1hBNlg4VEFkUXNCQzMySlRBMWxkZkNrX1liOUFwOVpSTWdkQmUzWGhuSXc0TUh6bUFYNFVpaENNZEJhb1BYbHVpVDd1bXVzQllVTjJLM2o0VmtKRG1HN3hEb2otVDVmQVpnbS1TV1hrQXg4dVF5VTQ5S2Uydk1PZ2ZTRUVCamVvbjktN1VTR3lfNmY4Mzh1cDBGMHlhbWRTT2pub1dqdDJtU2JGRzRMWmpnV2NUVDJz?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "chuva",
-   "v": "CBN",
-   "t": "Sistema de drenagem de São Paulo está obsoleto para o volume atual de chuvas, diz especialista",
-   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNODZkU2ZWZnRfWW43OFVjZVEwdmxXVG5GTHVJaUtZdmg1Y0hJTnlyZDJCZExqVkhRWExIaUswMy1YMGlIYkVtVFVoU2wtZ3dpRGxUeldleGtFSFc3MGNTT1QtQ19JZ290M3Q5UlpkTzRPQjB0LTQycGhiQ1RScXQ2VGhDb1lGNEFUaGQ1WXRPUE5Qd1NlRkdocU1nMzBXZ0JxOE1GaUVpSW44cUp0YllMT1EwWGExY3NSclJMSTNfYVFENjRMd0Nod0xuNHVaV3o1cmVZS3c3UTZ1eFpXS2FTcWhURDLSAfMBQVVfeXFMTjlUNjM2Y0hfNmNHM2Uzc2xINTlSVlozbTdFRDhtVVhvOU9xRnZYejQzRUs1emFWSTd6WXo2SmhFUVZhbDZPcTl2czltSV9uWnRCQ1M0bWZFckhtNk9qNkEtdEVlbV9OMmpMYXNsa2VhQXhLbF80VmRBc3FrR0lSeFc0RnRtZDd6dWNfQTdQZi12VG91NzJtQTFTb3l6YmpoNHJ1dUV0d0plUXdPMWwwVElvQ19XVlptaVoxNXIyb2pKSWF4Z0lHUXA0bVNCNUJTNHlKVmpESXF1SFMycDR2alF1OU9VakwwR00tazYtb2VfYlc0?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "alerta",
-   "v": "R7",
-   "t": "São Paulo enfrenta novos alertas de chuva após temporal",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNS1JMFdhSGFPYnZVYnBzRTN0RDI0anVhbzBaM3hHVU9YOHg1UFVldlFtV2ZSUnVWeTEtWFB6SV9UeDRrbEluSGdMMVZTd3B2VXpGTkdIZzRiZEdLS3FzMUN4U05DVVcydGZZOHdxRjR3VWZJSGsteWNFdGRXdUZpcnhDT01NbW5NWl92QmRseTF3TmxHSnlsSGF4LVNtWTJPakkzek1WakU?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "chuva",
-   "v": "CNN Brasil",
-   "t": "Chuvas intensas em SP: entenda o que provocou os temporais",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbThQdXpIblNqeFdGS2lyQldOMFZLTjdyX0lVRmdNcFJ0RkYySTZyOE16RVlDNnlDdlFMWVFmb0J4TVdRYjZONkt2TTBtVFV0eFVET3BfRURXLXFmSnhQbDlETHVILW9mVmlzcjY2cTJzWWN1cWRJc3d0M1Z0d1poT1FRV04yYUFsSlh4UEExMjNVY2dPS2o4OWFmcnh1T0FNSzlRdHA4SThCNHc?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "alerta",
-   "v": "R7",
-   "t": "Morte, famílias ilhadas e cenário de caos: temporal provoca alagamentos e deixa São Paulo em alerta",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSlEwZXN5TnZBVmhLQ3diX1Y4Ujhlbk9QSHZxZVFFdW4yaTdqNFZGV0U1VXc2RHIyMmlGOFVqWk1RVGF4Z1JFbDVERHB5RTlaRzh0NTlyVzVGUTkxRWJRUUdfRGw3QlFhN3NYejJpaExJMTBlUVZqaVg4UW9vd3pJdURoSHE0eDBUNkRPMVpWc3Y1TExSRndVVFNYSGFKWmR6ZkRCZTRseloxTW0yVWxGcTk3czdQTXd1VXppMThmZjR4WHJpdWFlSXBObnRjYzZPVkVURTdiLXJ4RWpHSks3eA?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "chuva",
-   "v": "VEJA",
-   "t": "Após caos no trânsito e alagamentos, São Paulo amanhece com 341 km de lentidão",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUmZRejZ1N3pkR2R1U0xRa1NZLVZRaDRFdGVOdkxJTUVtYkdfZUFrcGxaZXBQb0pYb2t3S0NaM3ZEQW5wMWRDcWVJRHRXajZwam82S0lNYmRLOUFVcnctOE9ESEp4d3UtQ1pONDBSSnNHeklKQlhvOFRCWWJhQUM2RzZGd3dxV1ljZVIyTEJGT1NqOHFBX3NqWGdMUWdESDd4Z0Z4LWhEcXFHLXkwenZwMFRnTjU5bnI4am02VE4zdEU?oc=5"
+   "t": "São Paulo ainda vive os efeitos do temporal de quarta-feira",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHhWdk5yUWNSbERMUmJZUWhycnlIWjROekUtZElsejF6NXE1OVhiTXBCNkJERlZuWGZLaEthcEFKaGthZ2l3NHpHLWVZaVhRMXh0TllBaXZuWTFsbTlMd0llNkdGNWdxeVJVNk5xZ01RV3B0Y2NSekk1b1EtQ2dsN056TGxGR2ktdlFKWTRPSTVWS3c3YjhESnZsZ3ByTVNZTnhUa3ZCdU95aFlCOE1Eb1AtWm41cVpa0gHHAUFVX3lxTE9jdGpqWEVGVXRnZ3M2NUQ4T05XcEg2Yk9ZVlBfT3ppaE9WYVNWc083YVRILVJCcnhVWmxFVHdzeXNQWHpkaWVPajQ2U0tzUTZILW9vYTVRR2hTTzFLSHN6X1htZlE4aUhsb21uQVlQTmFnWFJoUWNQSkdBUS1wWG5nNzA2M2l4NGowMVlvLW9FRlQ4RFZ3UmxLcTNkX3Y4Z0Vpd241VDhBaFhTVk5xM1JDczJfdl9ncUpCR1VKTHNrT0Z2M2FhNGs?oc=5"
   },
   {
    "d": "17/12/2026",
    "c": "arvore",
-   "v": "CBN",
-   "t": "Temporal deixa mais de 2 mil desalojados e provoca transtornos em São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZjFXeER5cktBcXdKTDI2djI4X3B4SW5QNGtXR0Q3dmVpcjBhb003cEJ5a0pjanJkNkRySTlKUUtNejFoVkZPQnQycG5vd2NZaW5fTVBjRUo4SE9meWMzRFpJQTFvSUxyaGFncTNSN3k0a0lXcHdULVRsNEVpY2I3UGNibC1XaVczYW9aT0lsOVp1T1poQ3BGLVNodEl0d1pIX0dFN0JHcElIaVMwbmZIcVhiNmNaVTJqWVdFZzZqWFRMbnJiYTlBN1NBMkbSAdsBQVVfeXFMTmFScXQtLTJRRnNONl90V2JNV3FFUzM5WmlYRE9DMmVnR29Nbl8zX2FuOHo2bldrTGc5d3pCcS1ONzlSRTZ6TldvNGxZWXp4ci13bTBRR2tjekZyNVlxV1Nqb0E1NnNHMml2MUpKWkZ6ZEJ1Y3I0WGdVTU5wWjRjZTllZURFSWJpZjgwRjlOS1Y4LTZsNVNjVjJEc3JNR2ltbzRTT1hqeG5XVldpcnVTbzNQMWVBLURuN2p4MnJkNEhZbWFxTmRVNXcwVWE0cS1qMGc4eXpvaFFxRUlr?oc=5"
+   "v": "G1",
+   "t": "Após temporal em São Paulo, moradores relatam medo de mais chuva: 'Estou desesperada'",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQTU0UFdfb2h5X3NuaDZsVXd1ak5TNVRiY0pFRmpnUUJ1RThYaE15TGpBX3pXLUlWNS10MkthYWVYM19jRm1odDlqR0t5UmwzNDhmbW1qMFpOT25zcUtIcDUyQ2loTjdiWGFWeDFYOWJqSGRjOWUxSjVEcTM3UWtZNjdYanZ6Q19WdmF3b2EyRHpfQjJjM2tyYUd3NzV5MmJPNTBDUzhDU3R4NVR3SzlfVVFtOUdFenkwREVPMWdRcTlmTnNzOGctdmZ1OHZvQ2JEMjBCVUpoakk1ZUHSAeoBQVVfeXFMT0Q2VmFtVEJsTlFvY2dFQmRfUG9aMFYzR3R2cDhFc1owNTZNeDJRSnlfdXU4dHk5RW8xYXdSZFhCbXZBYWdvb0Y2Q1RNdmRfYlAtdzB6SXE5WEhEbjdmLXU5ZjY4QmllSXY4b2UwTWx1Vm9HbWZzdDlCa2VzVWNlT0tmTlNhQmxydUhYalMySV9SSjhGX2FqVGtLYlIyQmNrX3VabUhFWWw1Z3QyR0xjMm1fc2lUMjhrVGk5SWNwMlByNThLbGRvVmxobE1iNjc3Zjd0LVNwTTFYdGpOeG9Vb3JGUFFTUlpQZ0h3?oc=5"
+  },
+  {
+   "d": "17/12/2026",
+   "c": "chuva",
+   "v": "G1",
+   "t": "Nível do Tietê segue alto mesmo sem chuva; especialista diz que cidade de SP não pode mais ter pistas ao lado de rios",
+   "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPbXRoM2poaEsyd3JZa292Vl9VWklpTmtaRTRaUWpRXzdjak5ueHAzSlo5TFhqWGpXR2RWd2paMWRjcm1kTnlDMFgxSmJhY1Mzbm9wb0RTY1hyaWFMckNidk9jNUdhZVBvM1NWNmY4ZUd5Z1MwbnotY0IxZklXeGExQ3llc0JGMEhNaU44c2pueXZFWXB0ZzhGbU9LUkVfbW9CZ2sxTGp1TDh2OEd3cnRVck1kQUh1ZC1tZWVOT1A4TTh2Nm1DOElHa2JnN0ZFVldRaDZBOThBZTlMT280MFQ5YVVtSzh6b0VVbzhaVGhzTzlSR3lBZk94OXpUYUdhcXRmejBYQ0hn0gGUAkFVX3lxTE9QY1RTTC1oLWUyZlloX3gyZ1JXMjdvWHRnR2VYcnlxRG5kM1VEZGhBRTk3em5BQTZ2UXFSLUZWcHBTY185WHVSRGxOc2xZMFdLa0prX0JGUGVyU3VXLS1YZlNjRXNRc1dXeXdiZEczaEhDUFpNSlQ3am4waWZpWnhVU3dJeUhtOXhkblBBTk5qaUJGd05vTDJfYTE3NHpnTkdCcTlqZlpzbkpwcUlqakotZjVQbDE2VnZpSFA2SmR4WjdZcXYwTXFLbll6V25jMXRXSVBwSWo3R0h3dHYtNFdaLWlUYVU5Y0lpWjdBSjF6UGgyMGlPeGZVekpEVFZYdnJ0SU5vVlFiclRKaXFGTE1QWUlQNQ?oc=5"
+  },
+  {
+   "d": "17/12/2026",
+   "c": "chuva",
+   "v": "Agência Brasil",
+   "t": "Chuvas deixam mais de 200 pessoas fora de casa em São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYVhrSDB0dDNCLWVPWnpDQ2IwRWFrc2xBTnNiYzJsOVNONThMd19rVG1sVmp3am13TzlPdUx2NTZ2dVF0aWNOVE9KdnVCT3lNZ1B4bHVvRjFmREtzem0wT0h3ek9pTGVPVktOSWRCZDBhaXVwTlZKODd0aE52TEdLTEdKdFNPcEsyRGhfQzZoS0hYLURyYXlnR0R6WjkxNzlJWGg3ZDFLOW5PYkZVeGtEWUJNWkdPU19IUVZHdnBXNlNNbHItSThPalFlVW1pRjRMeE54NWVxbUJxZw?oc=5"
+  },
+  {
+   "d": "17/12/2026",
+   "c": "chuva",
+   "v": "G1",
+   "t": "SP registrou na quarta-feira o 3º maior volume de chuva em um dia de dezembro na história",
+   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTlc0OGZ0clZmaTJ4VXpWVDRVLTN2ZlhYalRxYUlaOGxZbHozbXdfbFNIeTBhMjM0LTVocWdBMXpQM3VLcXd6UHdBZEdnWDIzLThZT0VKbjVfdWhBRGlXUl9vUy1WYVF5eXM5N0VtaEVqckJhUmhSOWkxd0xGc21Nb3AxaEp4UmlnaHZOQkJlS2ZIQWdxMTdxRjY3SXlMVXY4MmRiTzM2WURGdW5Bd3I0UlVweEdHaHFmUHBGdGNtd3lPSjJRTVo5U0RORU9tdW1DVFBzbDR1VVVKRXN4QXpDb3Jn0gHwAUFVX3lxTE1qNTNHVDAyaVZOenFoU0lwVGFJSHZneGpvMDVmTVJ5OXZhRDBramRxazlCNlRZVEpXT21MM3A2THkzX0JHWFJhaXptbjA5VVRKTk0tZDB1MGhzaDhKOVlMV0hvVy1HZzVtSjF0cnhmcWI5eFR1SEJROVdHYWJNU09JMnhYZjdRVWdiY0ctb0xESFBZT0M4SWw1T2ItdFBXTG9vN05mVlY4WTZxWUxFR1hWQ1ZxME50dS12V1BpZjh0dDRmNF9RRmRYQXoydlFqMENXcVI0UEhiLWgtOWV3emR0dUxJV1ZpbU1sVXR5OVp1WA?oc=5"
+  },
+  {
+   "d": "17/12/2026",
+   "c": "chuva",
+   "v": "G1",
+   "t": "Chuva forte transborda córrego e alaga o Centro de São Carlos",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc0JJRklZV2ItTl90M0xIX2ZXSkJHS3RXZGlzdmtpZnNSNk1fU25JMHVmU3JfdVNQWXQzRzlHVDFiSjkybU9XZnN3TXN1MllBcDVqTndsaWQ3eXRjWEY1clllMTlBeE1CZnlub2R0ZGl2WHY1eE9mMkN6ZmFBTzRINllGTW1TNkR5cG9EdG81ZW4teXBWcWN3VVdOVjZiTjUyOTBjbkhMeWRPV2tJU21TTEFZOGVKbWdZZ1FWaXp3cWp2VXZ6MmJF0gHWAUFVX3lxTFA3c2xsV3FwWkFWUDAzX0poTEM2Nko2ekg3aTA5WnRSWkZIN2R4TUlnSThQNUIyeTJWemhyOVBaVlUyY013Ylc2emo2czFMcWF5dk1ITFFEd21rbGExQzV1akhBU3QzY0Yzb3ZTSUhndEk1MTFLRTlQUEZScnMtOTZlVjYzZUFETXR1NWg4VDJYeHBCeWhxc3pubEdNYS1HQUgxcWM0eWNhUmVkcFVaTV9ZZkY1b0NtT2E5dHJmbWtUNkQ1cl9YdExtS2g2R3ZlWEs5S3NjVlE?oc=5"
+  },
+  {
+   "d": "17/12/2026",
+   "c": "alerta",
+   "v": "band.com.br",
+   "t": "Defesa Civil alerta que chuva vai continuar em São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ0ZCZFNqNGhobGFaSllWSko4bGxuUlJfYTB1eE1keWZQMHFaYmk1WkNRMnRPaEVWWVFjMmhxZnJjNVRreXdwcmtiTzhReTh6ckFTczQ4TG1NdWN5Y0NZRmYyeDFCSWVqb0VMRmhSQWVjVmZIT1l1ZEc2VUFGNjZwTmZ1YWdnUDNQRVVlajhBb2RUbWdua1lPbS1maUc?oc=5"
   }
- ],
- "erro_ultima_tentativa": "HTTPError: HTTP Error 429: Too Many Requests"
+ ]
 }

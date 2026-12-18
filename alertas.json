@@ -1,824 +1,489 @@
 {
- "atualizado": "2026-12-18T01:44:58+00:00",
+ "atualizado": "2026-12-18T07:21:10+00:00",
  "fonte": "Defesa Civil (IDAP, Ministério da Integração)",
  "fonte_ok": true,
  "erro": null,
- "total_no_feed": 110,
+ "total_no_feed": 115,
  "alertas": [
   {
-   "id": "204403/2026",
-   "enviado": "2026-12-17T18:16:04-03:00",
-   "expira": "2026-12-17T23:50:00-03:00",
-   "evento": "CHUVAS INTENSAS",
-   "gravidade": "Extreme",
-   "titulo": "Defesa Civil:Chuva forte em Boa Esperanca do Sul. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo em local seguro.",
-   "descricao": "Chuva forte em Boa Esperança do Sul. Tem raios, vento e condição para granizo. Atinge municípios vizinhos. Busque abrigo em local seguro.",
-   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-   "area": "SÃO PAULO/SP",
-   "poligonos": [
-    [
-     [
-      -21.93,
-      -48.677
-     ],
-     [
-      -22.046,
-      -48.567
-     ],
-     [
-      -22.085,
-      -48.378
-     ],
-     [
-      -22.066,
-      -48.292
-     ],
-     [
-      -21.954,
-      -48.225
-     ],
-     [
-      -21.873,
-      -48.258
-     ],
-     [
-      -21.826,
-      -48.376
-     ],
-     [
-      -21.796,
-      -48.634
-     ],
-     [
-      -21.835,
-      -48.678
-     ],
-     [
-      -21.93,
-      -48.677
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "204435/2026",
-   "enviado": "2026-12-17T21:15:56-03:00",
-   "expira": "2026-12-18T01:00:00-03:00",
+   "id": "204482/2026",
+   "enviado": "2026-12-18T00:33:14-03:00",
+   "expira": "2026-12-18T05:00:00-03:00",
    "evento": "CHUVAS INTENSAS",
    "gravidade": "Moderate",
-   "titulo": "Defesa Civil:21h15 Chuva isolada na regiao de Santa fe do Sul. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado nas proximas horas!",
-   "descricao": "21h15 Chuva isolada na região de Santa fé do Sul. Tem raios e vento. Atinge municípios vizinhos. Tenha cuidado nas próximas horas!",
+   "titulo": "Defesa Civil:00h33 Chuva isolada na regiao de Valparaiso. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado nas proximas horas.",
+   "descricao": "00h33 Chuva isolada na região de Valparaíso. Tem raios e vento. Atinge municípios vizinhos. Tenha cuidado nas próximas horas.",
    "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
    "area": "SÃO PAULO/SP",
    "poligonos": [
     [
      [
-      -19.908,
-      -50.661
-     ],
-     [
-      -19.907,
-      -50.658
-     ],
-     [
-      -19.901,
-      -50.652
-     ],
-     [
-      -19.896,
-      -50.648
-     ],
-     [
-      -19.895,
-      -50.647
-     ],
-     [
-      -19.888,
-      -50.643
-     ],
-     [
-      -20.02,
-      -50.611
-     ],
-     [
-      -20.139,
-      -50.685
-     ],
-     [
-      -20.224,
-      -50.792
-     ],
-     [
-      -20.257,
-      -50.894
-     ],
-     [
-      -20.273,
-      -50.96
-     ],
-     [
-      -20.224,
-      -51.055
-     ],
-     [
-      -20.222,
-      -51.054
-     ],
-     [
-      -20.22,
-      -51.053
-     ],
-     [
-      -20.198,
-      -51.048
-     ],
-     [
-      -20.178,
-      -51.039
-     ],
-     [
-      -20.175,
-      -51.038
-     ],
-     [
-      -20.174,
-      -51.037
-     ],
-     [
-      -20.17,
-      -51.036
-     ],
-     [
-      -20.169,
-      -51.035
-     ],
-     [
-      -20.166,
-      -51.034
-     ],
-     [
-      -20.166,
-      -51.034
-     ],
-     [
-      -20.164,
-      -51.034
-     ],
-     [
-      -20.151,
-      -51.029
-     ],
-     [
-      -20.133,
-      -51.021
-     ],
-     [
-      -20.129,
-      -51.019
-     ],
-     [
-      -20.124,
-      -51.017
-     ],
-     [
-      -20.118,
-      -51.013
-     ],
-     [
-      -20.115,
-      -51.012
-     ],
-     [
-      -20.105,
-      -51.007
-     ],
-     [
-      -20.105,
-      -51.007
-     ],
-     [
-      -20.103,
-      -51.005
-     ],
-     [
-      -20.1,
-      -51.003
-     ],
-     [
-      -20.1,
-      -51.003
-     ],
-     [
-      -20.1,
-      -51.003
-     ],
-     [
-      -20.097,
-      -51.002
-     ],
-     [
-      -20.096,
-      -51.001
-     ],
-     [
-      -20.094,
-      -51.001
-     ],
-     [
-      -20.085,
-      -51.0
-     ],
-     [
-      -20.085,
-      -51.0
-     ],
-     [
-      -20.082,
-      -50.999
-     ],
-     [
-      -20.077,
-      -50.996
-     ],
-     [
-      -20.074,
-      -50.994
-     ],
-     [
-      -20.074,
-      -50.994
-     ],
-     [
-      -20.073,
-      -50.993
-     ],
-     [
-      -20.069,
-      -50.989
-     ],
-     [
-      -20.064,
-      -50.986
-     ],
-     [
-      -20.063,
-      -50.985
-     ],
-     [
-      -20.057,
-      -50.98
-     ],
-     [
-      -20.047,
-      -50.976
-     ],
-     [
-      -20.04,
-      -50.971
-     ],
-     [
-      -20.038,
-      -50.97
-     ],
-     [
-      -20.036,
-      -50.969
-     ],
-     [
-      -20.033,
-      -50.965
-     ],
-     [
-      -20.032,
-      -50.962
-     ],
-     [
-      -20.031,
-      -50.961
-     ],
-     [
-      -20.031,
-      -50.96
-     ],
-     [
-      -20.031,
-      -50.96
-     ],
-     [
-      -20.032,
-      -50.959
-     ],
-     [
-      -20.033,
-      -50.955
-     ],
-     [
-      -20.033,
-      -50.953
-     ],
-     [
-      -20.033,
-      -50.953
-     ],
-     [
-      -20.033,
-      -50.953
-     ],
-     [
-      -20.033,
-      -50.953
-     ],
-     [
-      -20.033,
-      -50.952
-     ],
-     [
-      -20.032,
+      -21.185,
       -50.949
      ],
      [
-      -20.031,
-      -50.947
+      -21.356,
+      -51.072
      ],
      [
-      -20.031,
-      -50.947
+      -21.556,
+      -51.017
      ],
      [
-      -20.031,
-      -50.947
+      -21.77,
+      -50.748
      ],
      [
-      -20.029,
-      -50.945
+      -21.709,
+      -50.583
      ],
      [
-      -20.027,
-      -50.943
+      -21.499,
+      -50.679
      ],
      [
-      -20.022,
-      -50.94
+      -21.366,
+      -50.734
      ],
      [
-      -20.021,
-      -50.938
+      -21.208,
+      -50.759
      ],
      [
-      -20.019,
-      -50.937
+      -21.156,
+      -50.866
      ],
      [
-      -20.017,
-      -50.935
-     ],
-     [
-      -20.014,
-      -50.933
-     ],
-     [
-      -20.013,
-      -50.931
-     ],
-     [
-      -20.013,
-      -50.931
-     ],
-     [
-      -20.012,
-      -50.927
-     ],
-     [
-      -20.012,
-      -50.927
-     ],
-     [
-      -20.012,
-      -50.927
-     ],
-     [
-      -20.011,
-      -50.924
-     ],
-     [
-      -20.003,
-      -50.911
-     ],
-     [
-      -20.003,
-      -50.911
-     ],
-     [
-      -20.003,
-      -50.911
-     ],
-     [
-      -20.0,
-      -50.911
-     ],
-     [
-      -19.997,
-      -50.91
-     ],
-     [
-      -19.994,
-      -50.908
-     ],
-     [
-      -19.99,
-      -50.898
-     ],
-     [
-      -19.99,
-      -50.897
-     ],
-     [
-      -19.99,
-      -50.895
-     ],
-     [
-      -19.99,
-      -50.892
-     ],
-     [
-      -19.99,
-      -50.889
-     ],
-     [
-      -19.99,
-      -50.888
-     ],
-     [
-      -19.99,
-      -50.888
-     ],
-     [
-      -19.99,
-      -50.885
-     ],
-     [
-      -19.99,
-      -50.884
-     ],
-     [
-      -19.99,
-      -50.884
-     ],
-     [
-      -19.99,
-      -50.881
-     ],
-     [
-      -19.99,
-      -50.876
-     ],
-     [
-      -19.989,
-      -50.872
-     ],
-     [
-      -19.988,
-      -50.87
-     ],
-     [
-      -19.986,
-      -50.867
-     ],
-     [
-      -19.982,
-      -50.863
-     ],
-     [
-      -19.982,
-      -50.863
-     ],
-     [
-      -19.982,
-      -50.863
-     ],
-     [
-      -19.982,
-      -50.863
-     ],
-     [
-      -19.979,
-      -50.861
-     ],
-     [
-      -19.971,
-      -50.854
-     ],
-     [
-      -19.969,
-      -50.851
-     ],
-     [
-      -19.969,
-      -50.849
-     ],
-     [
-      -19.968,
-      -50.847
-     ],
-     [
-      -19.968,
-      -50.845
-     ],
-     [
-      -19.967,
-      -50.845
-     ],
-     [
-      -19.967,
-      -50.844
-     ],
-     [
-      -19.966,
-      -50.836
-     ],
-     [
-      -19.961,
-      -50.825
-     ],
-     [
-      -19.96,
-      -50.824
-     ],
-     [
-      -19.958,
-      -50.817
-     ],
-     [
-      -19.955,
-      -50.813
-     ],
-     [
-      -19.95,
-      -50.804
-     ],
-     [
-      -19.949,
-      -50.803
-     ],
-     [
-      -19.942,
-      -50.796
-     ],
-     [
-      -19.941,
-      -50.792
-     ],
-     [
-      -19.939,
-      -50.79
-     ],
-     [
-      -19.937,
-      -50.783
-     ],
-     [
-      -19.93,
-      -50.735
-     ],
-     [
-      -19.93,
-      -50.735
-     ],
-     [
-      -19.929,
-      -50.733
-     ],
-     [
-      -19.926,
-      -50.725
-     ],
-     [
-      -19.923,
-      -50.716
-     ],
-     [
-      -19.921,
-      -50.713
-     ],
-     [
-      -19.92,
-      -50.708
-     ],
-     [
-      -19.918,
-      -50.697
-     ],
-     [
-      -19.916,
-      -50.688
-     ],
-     [
-      -19.916,
-      -50.686
-     ],
-     [
-      -19.915,
-      -50.685
-     ],
-     [
-      -19.914,
-      -50.68
-     ],
-     [
-      -19.914,
-      -50.68
-     ],
-     [
-      -19.914,
-      -50.678
-     ],
-     [
-      -19.912,
-      -50.676
-     ],
-     [
-      -19.912,
-      -50.675
-     ],
-     [
-      -19.911,
-      -50.668
-     ],
-     [
-      -19.91,
-      -50.665
-     ],
-     [
-      -19.909,
-      -50.661
-     ],
-     [
-      -19.908,
-      -50.661
+      -21.185,
+      -50.949
      ]
     ]
    ]
   },
   {
-   "id": "204439/2026",
-   "enviado": "2026-12-17T21:33:57-03:00",
-   "expira": "2026-12-17T23:30:00-03:00",
+   "id": "204483/2026",
+   "enviado": "2026-12-18T00:36:40-03:00",
+   "expira": "2026-12-18T05:30:00-03:00",
    "evento": "CHUVAS INTENSAS",
    "gravidade": "Moderate",
-   "titulo": "Defesa Civil:21h33 Chuva isolada na regiao de Sales e Sabino. Tem raios. Atinge municipios vizinhos. Tenha cuidado nas proximas horas.",
-   "descricao": "21h33 Chuva isolada na região de Sales e Sabino. Tem raios. Atinge municípios vizinhos. Tenha cuidado nas próximas horas.",
+   "titulo": "Defesa Civil:00h37 Chuva isolada com raios e ventos em Aracatuba, se deslocando em direcao a Birigui. Atinge municipios vizinhos. Tenha cuidado!",
+   "descricao": "00h37 Chuva isolada com raios e ventos em Araçatuba, se deslocando em direção à Birigui. Atinge municípios vizinhos. Tenha cuidado!",
    "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
    "area": "SÃO PAULO/SP",
    "poligonos": [
     [
      [
-      -21.345,
+      -20.99,
+      -50.545
+     ],
+     [
+      -21.172,
+      -50.773
+     ],
+     [
+      -21.397,
+      -50.748
+     ],
+     [
+      -21.461,
+      -50.487
+     ],
+     [
+      -21.438,
+      -50.32
+     ],
+     [
+      -21.295,
+      -50.223
+     ],
+     [
+      -21.139,
+      -50.218
+     ],
+     [
+      -21.003,
+      -50.347
+     ],
+     [
+      -20.99,
+      -50.545
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "204492/2026",
+   "enviado": "2026-12-18T01:55:13-03:00",
+   "expira": "2026-12-18T07:00:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Moderate",
+   "titulo": "Defesa Civil:01h55 Chuva com raios e ventos em Mirassol, se deslocando em direcao a Sao Jose do Rio Preto. Atinge municipios vizinhos. Tenha cuidado!",
+   "descricao": "01h55 Chuva com raios e ventos em Mirassol, se deslocando em direção à São José do Rio Preto. Atinge municípios vizinhos. Tenha cuidado!",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -20.628,
+      -49.556
+     ],
+     [
+      -20.792,
+      -49.656
+     ],
+     [
+      -20.961,
+      -49.704
+     ],
+     [
+      -20.991,
+      -49.549
+     ],
+     [
+      -20.904,
+      -49.395
+     ],
+     [
+      -20.806,
+      -49.299
+     ],
+     [
+      -20.723,
+      -49.351
+     ],
+     [
+      -20.634,
+      -49.426
+     ],
+     [
+      -20.628,
+      -49.556
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "204493/2026",
+   "enviado": "2026-12-18T02:17:01-03:00",
+   "expira": "2026-12-18T07:30:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Moderate",
+   "titulo": "Defesa Civil:02h17 Chuva avancando pela regiao de Penapolis e Avanhandava. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado nas proximas horas!",
+   "descricao": "02h17 Chuva avançando pela região de Penápolis e Avanhandava. Tem raios e vento. Atinge municípios vizinhos. Tenha cuidado nas próximas horas!",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -21.297,
+      -50.182
+     ],
+     [
+      -21.522,
+      -50.476
+     ],
+     [
+      -21.772,
+      -50.721
+     ],
+     [
+      -22.035,
+      -50.603
+     ],
+     [
+      -21.948,
+      -50.358
+     ],
+     [
+      -21.704,
+      -50.116
+     ],
+     [
+      -21.497,
+      -49.916
+     ],
+     [
+      -21.387,
+      -49.88
+     ],
+     [
+      -21.282,
+      -50.037
+     ],
+     [
+      -21.297,
+      -50.182
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "204495/2026",
+   "enviado": "2026-12-18T03:17:13-03:00",
+   "expira": "2026-12-18T07:30:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Severe",
+   "titulo": "Defesa Civil:03h17 Chuva com raios e ventos em Pompeia, se deslocando em direcao a Marilia. Atinge municipios vizinhos. Tenha cuidado!",
+   "descricao": "03h17 Chuva com raios e ventos em Pompéia, se deslocando em direção à Marília. Atinge municípios vizinhos. Tenha cuidado!",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -21.905,
+      -50.251
+     ],
+     [
+      -22.17,
+      -50.372
+     ],
+     [
+      -22.383,
+      -50.158
+     ],
+     [
+      -22.371,
+      -49.927
+     ],
+     [
+      -22.175,
+      -49.757
+     ],
+     [
+      -22.058,
+      -49.768
+     ],
+     [
+      -21.915,
+      -49.987
+     ],
+     [
+      -21.846,
+      -50.114
+     ],
+     [
+      -21.905,
+      -50.251
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "204496/2026",
+   "enviado": "2026-12-18T03:27:40-03:00",
+   "expira": "2026-12-18T07:30:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Moderate",
+   "titulo": "Defesa Civil:03h27 Chuva avancando pela regiao de Mendonca e Potirendaba. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado nas proximas horas!",
+   "descricao": "03h27 Chuva avançando pela região de Mendonça e Potirendaba. Tem raios e vento. Atinge municípios vizinhos. Tenha cuidado nas próximas horas!",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -20.962,
+      -49.746
+     ],
+     [
+      -21.144,
+      -49.88
+     ],
+     [
+      -21.361,
+      -49.759
+     ],
+     [
+      -21.476,
+      -49.523
+     ],
+     [
+      -21.359,
+      -49.279
+     ],
+     [
+      -21.261,
+      -49.155
+     ],
+     [
+      -21.11,
+      -49.103
+     ],
+     [
+      -20.985,
+      -49.243
+     ],
+     [
+      -20.9,
+      -49.402
+     ],
+     [
+      -20.962,
+      -49.746
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "204498/2026",
+   "enviado": "2026-12-18T03:41:58-03:00",
+   "expira": "2026-12-18T05:35:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Extreme",
+   "titulo": "Defesa Civil:Chuva forte em Pompeia e Getulina, avancando para Marilia. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Abrigue-se!",
+   "descricao": "Chuva forte em Pompéia e Getulina, avançando para Marília. Tem raios, vento e condição para granizo. Atinge municípios vizinhos. Abrigue-se!",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -22.201,
+      -50.385
+     ],
+     [
+      -21.856,
+      -50.263
+     ],
+     [
+      -21.691,
+      -50.232
+     ],
+     [
+      -21.686,
+      -49.924
+     ],
+     [
+      -21.805,
+      -49.802
+     ],
+     [
+      -22.294,
+      -49.857
+     ],
+     [
+      -22.373,
+      -49.979
+     ],
+     [
+      -22.463,
+      -50.012
+     ],
+     [
+      -22.351,
+      -50.122
+     ],
+     [
+      -22.243,
+      -50.223
+     ],
+     [
+      -22.201,
+      -50.385
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "204499/2026",
+   "enviado": "2026-12-18T03:54:44-03:00",
+   "expira": "2026-12-18T05:50:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Moderate",
+   "titulo": "Defesa Civil:03h54 Chuva isolada na regiao de Tanabi e Palestina. Tem raios. Atinge municipios vizinhos. Tenha cuidado nas proximas horas!",
+   "descricao": "03h54 Chuva isolada na região de Tanabi e Palestina. Tem raios. Atinge municípios vizinhos. Tenha cuidado nas próximas horas!",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -20.152,
+      -49.719
+     ],
+     [
+      -20.264,
+      -49.759
+     ],
+     [
+      -20.57,
+      -49.728
+     ],
+     [
+      -20.721,
+      -49.692
+     ],
+     [
+      -20.721,
+      -49.603
+     ],
+     [
+      -20.35,
+      -49.222
+     ],
+     [
+      -20.161,
+      -49.527
+     ],
+     [
+      -20.152,
+      -49.719
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "204502/2026",
+   "enviado": "2026-12-18T04:16:07-03:00",
+   "expira": "2026-12-18T06:10:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Moderate",
+   "titulo": "Defesa Civil:04h14 Chuva forte isolada na regiao de Lins, Julio Mesquita e Alvaro de Carvalho. Tem raios. Atinge municipios vizinhos. Tome cuidado.",
+   "descricao": "04h14 Chuva forte isolada na região de Lins, Júlio Mesquita e Álvaro de Carvalho. Tem raios. Atinge municípios vizinhos. Tome cuidado.",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -22.148,
       -49.655
      ],
      [
-      -21.39,
-      -49.724
+      -22.092,
+      -49.603
      ],
      [
-      -21.637,
-      -49.522
+      -21.786,
+      -49.441
      ],
      [
-      -21.595,
-      -49.445
+      -21.59,
+      -49.545
      ],
      [
-      -21.345,
-      -49.349
+      -21.457,
+      -49.667
      ],
      [
-      -21.196,
-      -49.548
+      -21.704,
+      -49.877
      ],
      [
-      -21.345,
+      -21.755,
+      -49.868
+     ],
+     [
+      -21.814,
+      -49.761
+     ],
+     [
+      -21.967,
+      -49.883
+     ],
+     [
+      -22.131,
+      -49.865
+     ],
+     [
+      -22.148,
       -49.655
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "204440/2026",
-   "enviado": "2026-12-17T21:35:54-03:00",
-   "expira": "2026-12-17T23:30:00-03:00",
-   "evento": "CHUVAS INTENSAS",
-   "gravidade": "Moderate",
-   "titulo": "Defesa Civil:21h35 Chuva isolada na regiao de Nhandeara. Tem raios. Atinge municipios vizinhos. Tenha cuidado nas proximas horas.",
-   "descricao": "21h35 Chuva isolada na região de Nhandeara. Tem raios. Atinge municípios vizinhos. Tenha cuidado nas próximas horas.",
-   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-   "area": "SÃO PAULO/SP",
-   "poligonos": [
-    [
-     [
-      -20.813,
-      -50.134
-     ],
-     [
-      -20.865,
-      -50.055
-     ],
-     [
-      -20.624,
-      -49.82
-     ],
-     [
-      -20.47,
-      -49.922
-     ],
-     [
-      -20.461,
-      -50.154
-     ],
-     [
-      -20.813,
-      -50.134
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "204451/2026",
-   "enviado": "2026-12-17T22:22:49-03:00",
-   "expira": "2026-12-18T00:25:00-03:00",
-   "evento": "CHUVAS INTENSAS",
-   "gravidade": "Moderate",
-   "titulo": "Defesa Civil:22h22 Chuva isolada na regiao de Avanhandava e Promissao. Tem raios. Atinge municipios vizinhos. Tenha cuidado nas proximas horas.",
-   "descricao": "22h22 Chuva isolada na região de Avanhandava e Promissão. Tem raios. Atinge municípios vizinhos. Tenha cuidado nas próximas horas.",
-   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-   "area": "SÃO PAULO/SP",
-   "poligonos": [
-    [
-     [
-      -21.2,
-      -50.022
-     ],
-     [
-      -21.254,
-      -50.096
-     ],
-     [
-      -21.614,
-      -50.132
-     ],
-     [
-      -21.629,
-      -49.815
-     ],
-     [
-      -21.305,
-      -49.659
-     ],
-     [
-      -21.2,
-      -50.022
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "204453/2026",
-   "enviado": "2026-12-17T22:25:44-03:00",
-   "expira": "2026-12-18T00:25:00-03:00",
-   "evento": "CHUVAS INTENSAS",
-   "gravidade": "Moderate",
-   "titulo": "Defesa Civil:22h25 Chuva isolada na regiao de Meridiano, Votuporanga e Cosmorama. Tem raios. Atinge municipios vizinhos. Tenha cuidado nas proximas horas.",
-   "descricao": "22h25 Chuva isolada na região de Meridiano, Votuporanga e Cosmorama. Tem raios. Atinge municípios vizinhos. Tenha cuidado nas próximas horas.",
-   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-   "area": "SÃO PAULO/SP",
-   "poligonos": [
-    [
-     [
-      -20.296,
-      -50.165
-     ],
-     [
-      -20.477,
-      -50.344
-     ],
-     [
-      -20.666,
-      -49.711
-     ],
-     [
-      -20.629,
-      -49.691
-     ],
-     [
-      -20.503,
-      -49.721
-     ],
-     [
-      -20.297,
-      -50.023
-     ],
-     [
-      -20.296,
-      -50.165
      ]
     ]
    ]
