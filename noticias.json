@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T07:21:10+00:00",
+ "atualizado": "2026-12-18T14:15:10+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
@@ -10,13 +10,6 @@
    "v": "G1",
    "t": "Vídeo: Após temporal em São Paulo, moradores temem mais chuvas | Vídeos Curtos",
    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeEMwU2NTWUszY3B6SW5mU01UWVhFN01keXMzX0xzaW1ScVZyRFh5Z1hOeV9mZzJJczJTUFFGZWt0MkNTSE9FbHJ3VEpldThXU0R1Tkl1LUVXM19naHRTMlJJY182MWlKdmdsTmZvSjBKMklwNnpxWGY3b3BIbENiczJtbGNtTHA2WkJNREJfaGlSc3lyLTJNTmRxMjM5cU5JUVhrNDFhVURtNnNBLW00?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "São Paulo ainda vive os efeitos do temporal de quarta-feira",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVHhWdk5yUWNSbERMUmJZUWhycnlIWjROekUtZElsejF6NXE1OVhiTXBCNkJERlZuWGZLaEthcEFKaGthZ2l3NHpHLWVZaVhRMXh0TllBaXZuWTFsbTlMd0llNkdGNWdxeVJVNk5xZ01RV3B0Y2NSekk1b1EtQ2dsN056TGxGR2ktdlFKWTRPSTVWS3c3YjhESnZsZ3ByTVNZTnhUa3ZCdU95aFlCOE1Eb1AtWm41cVpa0gHHAUFVX3lxTE9jdGpqWEVGVXRnZ3M2NUQ4T05XcEg2Yk9ZVlBfT3ppaE9WYVNWc083YVRILVJCcnhVWmxFVHdzeXNQWHpkaWVPajQ2U0tzUTZILW9vYTVRR2hTTzFLSHN6X1htZlE4aUhsb21uQVlQTmFnWFJoUWNQSkdBUS1wWG5nNzA2M2l4NGowMVlvLW9FRlQ4RFZ3UmxLcTNkX3Y4Z0Vpd241VDhBaFhTVk5xM1JDczJfdl9ncUpCR1VKTHNrT0Z2M2FhNGs?oc=5"
   },
   {
    "d": "17/12/2026",
@@ -49,16 +42,23 @@
   {
    "d": "17/12/2026",
    "c": "chuva",
+   "v": "Estadão",
+   "t": "70% das mortes durante chuvas em SP foram de pessoas arrastadas pela enxurrada, diz Defesa Civil",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWFB4akdQNURHc1NTZ29PSkdSV1FtZXpCd3NNQXFzTUNBQkZsNXdabUtyQVI4SlFrUmJyRXZFRUVLNjVDb0xubVM0OFpUUko4QzQ5b3hCTk5YdXZ2bVp0aTVzOUNiczBwUWJuM3o2eXVFYkU5RGI5cThaQVRLNVRBc1BSQUNHSER5ZVphTk4xTFljR0tQOUhWeWpLRnFSVlNSWGxuZXNn0gGrAUFVX3lxTE8wNnVnWXMxUGY1azBrUy12enhFTDQ5eEFsaHJRWUNGODZvRENwZjNGWDNoZEU2RDBncmhnaXl5Zld5elYzMVNCbkxZRDlBQXJ0M1BVS1FJZmdHYWprQmRhc084Wm43dU94UDRreV9aVEdPNzNlazVRdW5yaVV2NE1FdU0zUlZwU0NRNzV2aUFxLURBTWlKRXU1a2RlaHV6ZUcyZFZNSjMzNjdxaw?oc=5"
+  },
+  {
+   "d": "17/12/2026",
+   "c": "chuva",
    "v": "G1",
    "t": "Chuva forte transborda córrego e alaga o Centro de São Carlos",
    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc0JJRklZV2ItTl90M0xIX2ZXSkJHS3RXZGlzdmtpZnNSNk1fU25JMHVmU3JfdVNQWXQzRzlHVDFiSjkybU9XZnN3TXN1MllBcDVqTndsaWQ3eXRjWEY1clllMTlBeE1CZnlub2R0ZGl2WHY1eE9mMkN6ZmFBTzRINllGTW1TNkR5cG9EdG81ZW4teXBWcWN3VVdOVjZiTjUyOTBjbkhMeWRPV2tJU21TTEFZOGVKbWdZZ1FWaXp3cWp2VXZ6MmJF0gHWAUFVX3lxTFA3c2xsV3FwWkFWUDAzX0poTEM2Nko2ekg3aTA5WnRSWkZIN2R4TUlnSThQNUIyeTJWemhyOVBaVlUyY013Ylc2emo2czFMcWF5dk1ITFFEd21rbGExQzV1akhBU3QzY0Yzb3ZTSUhndEk1MTFLRTlQUEZScnMtOTZlVjYzZUFETXR1NWg4VDJYeHBCeWhxc3pubEdNYS1HQUgxcWM0eWNhUmVkcFVaTV9ZZkY1b0NtT2E5dHJmbWtUNkQ1cl9YdExtS2g2R3ZlWEs5S3NjVlE?oc=5"
   },
   {
    "d": "17/12/2026",
-   "c": "alerta",
-   "v": "band.com.br",
-   "t": "Defesa Civil alerta que chuva vai continuar em São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ0ZCZFNqNGhobGFaSllWSko4bGxuUlJfYTB1eE1keWZQMHFaYmk1WkNRMnRPaEVWWVFjMmhxZnJjNVRreXdwcmtiTzhReTh6ckFTczQ4TG1NdWN5Y0NZRmYyeDFCSWVqb0VMRmhSQWVjVmZIT1l1ZEc2VUFGNjZwTmZ1YWdnUDNQRVVlajhBb2RUbWdua1lPbS1maUc?oc=5"
+   "c": "chuva",
+   "v": "Folha de S.Paulo",
+   "t": "Jardim Pantanal, na zona leste de SP, segue alagado; moradora se refugia em igreja após ter casa atingida",
+   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT0dRY21JUUNRb1BlNENfY1N0cjRaOXhpYzNET2R5RXVKeHhMZnpkZlVFS2RqSHlvaENTQnNHYVFVVkh0cHNPVnQ4cVBueGJoaGJpU05TcW1MNzA0TFBUM1FZRU5URzA5MG9Kd1ZraWtXM3hneXF0STlDd2YxNGJaSi1aSVdKb3Q0SUktazlfdml6MFhuemM2VzVqSFhhNHN0ZFdFSjRHTVdxc3NGRVFEeWtJX1hYLVFxQzg1Y3FTNWVUc2JZQVAzLQ?oc=5"
   }
  ]
 }

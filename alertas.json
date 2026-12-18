@@ -1,489 +1,976 @@
 {
- "atualizado": "2026-12-18T07:21:10+00:00",
+ "atualizado": "2026-12-18T14:15:10+00:00",
  "fonte": "Defesa Civil (IDAP, Ministério da Integração)",
  "fonte_ok": true,
  "erro": null,
- "total_no_feed": 115,
+ "total_no_feed": 69,
  "alertas": [
   {
-   "id": "204482/2026",
-   "enviado": "2026-12-18T00:33:14-03:00",
-   "expira": "2026-12-18T05:00:00-03:00",
+   "id": "204521/2026",
+   "enviado": "2026-12-18T08:30:54-03:00",
+   "expira": "2026-12-18T12:00:00-03:00",
    "evento": "CHUVAS INTENSAS",
    "gravidade": "Moderate",
-   "titulo": "Defesa Civil:00h33 Chuva isolada na regiao de Valparaiso. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado nas proximas horas.",
-   "descricao": "00h33 Chuva isolada na região de Valparaíso. Tem raios e vento. Atinge municípios vizinhos. Tenha cuidado nas próximas horas.",
+   "titulo": "Defesa Civil:08h30 Chuva isolada na regiao de Brotas, Barra Bonita, Jau e Itirapina. Tem raios. Atinge municipios vizinhos. Tome cuidado.",
+   "descricao": "08h30 Chuva isolada na região de Brotas, Barra Bonita, Jaú e Itirapina. Tem raios. Atinge municípios vizinhos. Tome cuidado.",
    "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
    "area": "SÃO PAULO/SP",
    "poligonos": [
     [
      [
-      -21.185,
-      -50.949
+      -22.171,
+      -48.659
      ],
      [
-      -21.356,
-      -51.072
+      -22.269,
+      -48.901
      ],
      [
-      -21.556,
-      -51.017
+      -22.507,
+      -48.907
      ],
      [
-      -21.77,
-      -50.748
+      -22.639,
+      -48.574
      ],
      [
-      -21.709,
-      -50.583
+      -22.622,
+      -48.122
      ],
      [
-      -21.499,
-      -50.679
+      -22.464,
+      -47.661
      ],
      [
-      -21.366,
-      -50.734
+      -22.23,
+      -47.597
      ],
      [
-      -21.208,
-      -50.759
+      -22.111,
+      -47.765
      ],
      [
-      -21.156,
-      -50.866
+      -22.083,
+      -48.08
      ],
      [
-      -21.185,
-      -50.949
+      -22.196,
+      -48.669
+     ],
+     [
+      -22.171,
+      -48.659
      ]
     ]
    ]
   },
   {
-   "id": "204483/2026",
-   "enviado": "2026-12-18T00:36:40-03:00",
-   "expira": "2026-12-18T05:30:00-03:00",
+   "id": "204534/2026",
+   "enviado": "2026-12-18T11:06:36-03:00",
+   "expira": "2026-12-18T14:10:00-03:00",
    "evento": "CHUVAS INTENSAS",
    "gravidade": "Moderate",
-   "titulo": "Defesa Civil:00h37 Chuva isolada com raios e ventos em Aracatuba, se deslocando em direcao a Birigui. Atinge municipios vizinhos. Tenha cuidado!",
-   "descricao": "00h37 Chuva isolada com raios e ventos em Araçatuba, se deslocando em direção à Birigui. Atinge municípios vizinhos. Tenha cuidado!",
+   "titulo": "Defesa Civil:11h05 Chuva forte em Rancharia, Quata, Paraguacu Paulista. Tem raios e vento. Atinge municipios vizinhos. Tome cuidado.",
+   "descricao": "11h05 Chuva forte em Rancharia, Quatá, Paraguaçu Paulista. Tem raios e vento. Atinge municípios vizinhos. Tome cuidado.",
    "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
    "area": "SÃO PAULO/SP",
    "poligonos": [
     [
      [
-      -20.99,
-      -50.545
+      -22.658,
+      -51.372
      ],
      [
-      -21.172,
+      -22.658,
+      -51.367
+     ],
+     [
+      -22.659,
+      -51.362
+     ],
+     [
+      -22.659,
+      -51.362
+     ],
+     [
+      -22.661,
+      -51.359
+     ],
+     [
+      -22.661,
+      -51.359
+     ],
+     [
+      -22.661,
+      -51.359
+     ],
+     [
+      -22.661,
+      -51.359
+     ],
+     [
+      -22.662,
+      -51.356
+     ],
+     [
+      -22.663,
+      -51.353
+     ],
+     [
+      -22.664,
+      -51.344
+     ],
+     [
+      -22.665,
+      -51.339
+     ],
+     [
+      -22.665,
+      -51.339
+     ],
+     [
+      -22.665,
+      -51.339
+     ],
+     [
+      -22.665,
+      -51.338
+     ],
+     [
+      -22.667,
+      -51.333
+     ],
+     [
+      -22.667,
+      -51.333
+     ],
+     [
+      -22.668,
+      -51.328
+     ],
+     [
+      -22.67,
+      -51.32
+     ],
+     [
+      -22.673,
+      -51.311
+     ],
+     [
+      -22.673,
+      -51.31
+     ],
+     [
+      -22.674,
+      -51.309
+     ],
+     [
+      -22.674,
+      -51.306
+     ],
+     [
+      -22.673,
+      -51.299
+     ],
+     [
+      -22.673,
+      -51.299
+     ],
+     [
+      -22.673,
+      -51.298
+     ],
+     [
+      -22.673,
+      -51.297
+     ],
+     [
+      -22.668,
+      -51.286
+     ],
+     [
+      -22.666,
+      -51.281
+     ],
+     [
+      -22.666,
+      -51.277
+     ],
+     [
+      -22.666,
+      -51.275
+     ],
+     [
+      -22.666,
+      -51.272
+     ],
+     [
+      -22.666,
+      -51.27
+     ],
+     [
+      -22.667,
+      -51.269
+     ],
+     [
+      -22.667,
+      -51.265
+     ],
+     [
+      -22.671,
+      -51.258
+     ],
+     [
+      -22.673,
+      -51.256
+     ],
+     [
+      -22.675,
+      -51.255
+     ],
+     [
+      -22.679,
+      -51.252
+     ],
+     [
+      -22.689,
+      -51.243
+     ],
+     [
+      -22.689,
+      -51.242
+     ],
+     [
+      -22.689,
+      -51.242
+     ],
+     [
+      -22.689,
+      -51.242
+     ],
+     [
+      -22.696,
+      -51.24
+     ],
+     [
+      -22.7,
+      -51.239
+     ],
+     [
+      -22.705,
+      -51.237
+     ],
+     [
+      -22.708,
+      -51.235
+     ],
+     [
+      -22.708,
+      -51.235
+     ],
+     [
+      -22.708,
+      -51.235
+     ],
+     [
+      -22.708,
+      -51.235
+     ],
+     [
+      -22.709,
+      -51.235
+     ],
+     [
+      -22.709,
+      -51.234
+     ],
+     [
+      -22.716,
+      -51.228
+     ],
+     [
+      -22.717,
+      -51.225
+     ],
+     [
+      -22.72,
+      -51.22
+     ],
+     [
+      -22.722,
+      -51.215
+     ],
+     [
+      -22.722,
+      -51.215
+     ],
+     [
+      -22.723,
+      -51.213
+     ],
+     [
+      -22.723,
+      -51.213
+     ],
+     [
+      -22.723,
+      -51.213
+     ],
+     [
+      -22.723,
+      -51.213
+     ],
+     [
+      -22.723,
+      -51.213
+     ],
+     [
+      -22.724,
+      -51.211
+     ],
+     [
+      -22.725,
+      -51.21
+     ],
+     [
+      -22.727,
+      -51.205
+     ],
+     [
+      -22.728,
+      -51.202
+     ],
+     [
+      -22.728,
+      -51.198
+     ],
+     [
+      -22.729,
+      -51.194
+     ],
+     [
+      -22.729,
+      -51.193
+     ],
+     [
+      -22.728,
+      -51.191
+     ],
+     [
+      -22.729,
+      -51.188
+     ],
+     [
+      -22.729,
+      -51.187
+     ],
+     [
+      -22.73,
+      -51.185
+     ],
+     [
+      -22.732,
+      -51.182
+     ],
+     [
+      -22.735,
+      -51.179
+     ],
+     [
+      -22.738,
+      -51.175
+     ],
+     [
+      -22.744,
+      -51.17
+     ],
+     [
+      -22.748,
+      -51.164
+     ],
+     [
+      -22.749,
+      -51.162
+     ],
+     [
+      -22.75,
+      -51.159
+     ],
+     [
+      -22.751,
+      -51.158
+     ],
+     [
+      -22.753,
+      -51.152
+     ],
+     [
+      -22.754,
+      -51.15
+     ],
+     [
+      -22.755,
+      -51.149
+     ],
+     [
+      -22.755,
+      -51.149
+     ],
+     [
+      -22.755,
+      -51.144
+     ],
+     [
+      -22.759,
+      -51.127
+     ],
+     [
+      -22.76,
+      -51.126
+     ],
+     [
+      -22.76,
+      -51.122
+     ],
+     [
+      -22.76,
+      -51.119
+     ],
+     [
+      -22.76,
+      -51.117
+     ],
+     [
+      -22.762,
+      -51.104
+     ],
+     [
+      -22.762,
+      -51.103
+     ],
+     [
+      -22.762,
+      -51.102
+     ],
+     [
+      -22.763,
+      -51.099
+     ],
+     [
+      -22.762,
+      -51.094
+     ],
+     [
+      -22.762,
+      -51.089
+     ],
+     [
+      -22.765,
+      -51.076
+     ],
+     [
+      -22.765,
+      -51.075
+     ],
+     [
+      -22.764,
+      -51.068
+     ],
+     [
+      -22.764,
+      -51.066
+     ],
+     [
+      -22.764,
+      -51.065
+     ],
+     [
+      -22.765,
+      -51.061
+     ],
+     [
+      -22.765,
+      -51.058
+     ],
+     [
+      -22.766,
+      -51.057
+     ],
+     [
+      -22.767,
+      -51.053
+     ],
+     [
+      -22.772,
+      -51.047
+     ],
+     [
+      -22.773,
+      -51.045
+     ],
+     [
+      -22.777,
+      -51.037
+     ],
+     [
+      -22.779,
+      -51.035
+     ],
+     [
+      -22.787,
+      -51.018
+     ],
+     [
+      -22.792,
+      -51.011
+     ],
+     [
+      -22.792,
+      -51.008
+     ],
+     [
+      -22.793,
+      -51.008
+     ],
+     [
+      -22.793,
+      -51.005
+     ],
+     [
+      -22.793,
+      -51.004
+     ],
+     [
+      -22.792,
+      -50.997
+     ],
+     [
+      -22.792,
+      -50.994
+     ],
+     [
+      -22.791,
+      -50.993
+     ],
+     [
+      -22.79,
+      -50.991
+     ],
+     [
+      -22.788,
+      -50.988
+     ],
+     [
+      -22.785,
+      -50.986
+     ],
+     [
+      -22.784,
+      -50.983
+     ],
+     [
+      -22.784,
+      -50.983
+     ],
+     [
+      -22.782,
+      -50.978
+     ],
+     [
+      -22.782,
+      -50.977
+     ],
+     [
+      -22.782,
+      -50.975
+     ],
+     [
+      -22.782,
+      -50.973
+     ],
+     [
+      -22.782,
+      -50.971
+     ],
+     [
+      -22.783,
+      -50.968
+     ],
+     [
+      -22.783,
+      -50.968
+     ],
+     [
+      -22.783,
+      -50.968
+     ],
+     [
+      -22.783,
+      -50.968
+     ],
+     [
+      -22.783,
+      -50.967
+     ],
+     [
+      -22.786,
+      -50.961
+     ],
+     [
+      -22.787,
+      -50.959
+     ],
+     [
+      -22.79,
+      -50.956
+     ],
+     [
+      -22.79,
+      -50.956
+     ],
+     [
+      -22.791,
+      -50.956
+     ],
+     [
+      -22.795,
+      -50.953
+     ],
+     [
+      -22.797,
+      -50.951
+     ],
+     [
+      -22.798,
+      -50.951
+     ],
+     [
+      -22.803,
+      -50.945
+     ],
+     [
+      -22.804,
+      -50.944
+     ],
+     [
+      -22.805,
+      -50.94
+     ],
+     [
+      -22.805,
+      -50.938
+     ],
+     [
+      -22.804,
+      -50.937
+     ],
+     [
+      -22.8,
+      -50.931
+     ],
+     [
+      -22.799,
+      -50.929
+     ],
+     [
+      -22.797,
+      -50.927
+     ],
+     [
+      -22.795,
+      -50.919
+     ],
+     [
+      -22.795,
+      -50.912
+     ],
+     [
+      -22.795,
+      -50.906
+     ],
+     [
+      -22.795,
+      -50.904
+     ],
+     [
+      -22.794,
+      -50.895
+     ],
+     [
+      -22.794,
+      -50.893
+     ],
+     [
+      -22.794,
+      -50.892
+     ],
+     [
+      -22.795,
+      -50.889
+     ],
+     [
+      -22.796,
+      -50.888
+     ],
+     [
+      -22.798,
+      -50.886
+     ],
+     [
+      -22.806,
+      -50.876
+     ],
+     [
+      -22.813,
+      -50.863
+     ],
+     [
+      -22.818,
+      -50.856
+     ],
+     [
+      -22.819,
+      -50.854
+     ],
+     [
+      -22.819,
+      -50.854
+     ],
+     [
+      -22.819,
+      -50.854
+     ],
+     [
+      -22.821,
+      -50.853
+     ],
+     [
+      -22.823,
+      -50.851
+     ],
+     [
+      -22.824,
+      -50.85
+     ],
+     [
+      -22.824,
+      -50.85
+     ],
+     [
+      -22.826,
+      -50.848
+     ],
+     [
+      -22.827,
+      -50.846
+     ],
+     [
+      -22.828,
+      -50.845
+     ],
+     [
+      -22.831,
+      -50.842
+     ],
+     [
+      -22.833,
+      -50.841
+     ],
+     [
+      -22.837,
+      -50.839
+     ],
+     [
+      -22.839,
+      -50.837
+     ],
+     [
+      -22.84,
+      -50.837
+     ],
+     [
+      -22.84,
+      -50.837
+     ],
+     [
+      -22.84,
+      -50.837
+     ],
+     [
+      -22.847,
+      -50.835
+     ],
+     [
+      -22.851,
+      -50.835
+     ],
+     [
+      -22.853,
+      -50.834
+     ],
+     [
+      -22.859,
+      -50.832
+     ],
+     [
+      -22.862,
+      -50.83
+     ],
+     [
+      -22.865,
+      -50.827
+     ],
+     [
+      -22.865,
+      -50.826
+     ],
+     [
+      -22.866,
+      -50.825
+     ],
+     [
+      -22.865,
+      -50.823
+     ],
+     [
+      -22.865,
+      -50.823
+     ],
+     [
+      -22.865,
+      -50.823
+     ],
+     [
+      -22.866,
+      -50.823
+     ],
+     [
+      -22.866,
+      -50.823
+     ],
+     [
+      -22.866,
+      -50.823
+     ],
+     [
+      -22.874,
+      -50.82
+     ],
+     [
+      -22.879,
+      -50.817
+     ],
+     [
+      -22.88,
+      -50.815
+     ],
+     [
+      -22.883,
+      -50.808
+     ],
+     [
+      -22.884,
+      -50.807
+     ],
+     [
+      -22.884,
+      -50.807
+     ],
+     [
+      -22.885,
+      -50.805
+     ],
+     [
+      -22.887,
+      -50.801
+     ],
+     [
+      -22.888,
+      -50.797
+     ],
+     [
+      -22.889,
+      -50.796
+     ],
+     [
+      -22.889,
+      -50.796
+     ],
+     [
+      -22.889,
+      -50.796
+     ],
+     [
+      -22.89,
+      -50.795
+     ],
+     [
+      -22.894,
+      -50.792
+     ],
+     [
+      -22.897,
+      -50.792
+     ],
+     [
+      -22.898,
+      -50.792
+     ],
+     [
+      -22.905,
+      -50.793
+     ],
+     [
+      -22.905,
+      -50.793
+     ],
+     [
+      -22.905,
+      -50.793
+     ],
+     [
+      -22.906,
+      -50.793
+     ],
+     [
+      -22.907,
+      -50.794
+     ],
+     [
+      -22.909,
+      -50.795
+     ],
+     [
+      -22.918,
       -50.773
      ],
      [
-      -21.397,
-      -50.748
+      -22.431,
+      -50.419
      ],
      [
-      -21.461,
-      -50.487
+      -22.061,
+      -50.391
      ],
      [
-      -21.438,
-      -50.32
+      -21.936,
+      -50.928
      ],
      [
-      -21.295,
-      -50.223
+      -21.871,
+      -51.163
      ],
      [
-      -21.139,
-      -50.218
+      -22.625,
+      -51.447
      ],
      [
-      -21.003,
-      -50.347
+      -22.658,
+      -51.373
      ],
      [
-      -20.99,
-      -50.545
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "204492/2026",
-   "enviado": "2026-12-18T01:55:13-03:00",
-   "expira": "2026-12-18T07:00:00-03:00",
-   "evento": "CHUVAS INTENSAS",
-   "gravidade": "Moderate",
-   "titulo": "Defesa Civil:01h55 Chuva com raios e ventos em Mirassol, se deslocando em direcao a Sao Jose do Rio Preto. Atinge municipios vizinhos. Tenha cuidado!",
-   "descricao": "01h55 Chuva com raios e ventos em Mirassol, se deslocando em direção à São José do Rio Preto. Atinge municípios vizinhos. Tenha cuidado!",
-   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-   "area": "SÃO PAULO/SP",
-   "poligonos": [
-    [
-     [
-      -20.628,
-      -49.556
-     ],
-     [
-      -20.792,
-      -49.656
-     ],
-     [
-      -20.961,
-      -49.704
-     ],
-     [
-      -20.991,
-      -49.549
-     ],
-     [
-      -20.904,
-      -49.395
-     ],
-     [
-      -20.806,
-      -49.299
-     ],
-     [
-      -20.723,
-      -49.351
-     ],
-     [
-      -20.634,
-      -49.426
-     ],
-     [
-      -20.628,
-      -49.556
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "204493/2026",
-   "enviado": "2026-12-18T02:17:01-03:00",
-   "expira": "2026-12-18T07:30:00-03:00",
-   "evento": "CHUVAS INTENSAS",
-   "gravidade": "Moderate",
-   "titulo": "Defesa Civil:02h17 Chuva avancando pela regiao de Penapolis e Avanhandava. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado nas proximas horas!",
-   "descricao": "02h17 Chuva avançando pela região de Penápolis e Avanhandava. Tem raios e vento. Atinge municípios vizinhos. Tenha cuidado nas próximas horas!",
-   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-   "area": "SÃO PAULO/SP",
-   "poligonos": [
-    [
-     [
-      -21.297,
-      -50.182
-     ],
-     [
-      -21.522,
-      -50.476
-     ],
-     [
-      -21.772,
-      -50.721
-     ],
-     [
-      -22.035,
-      -50.603
-     ],
-     [
-      -21.948,
-      -50.358
-     ],
-     [
-      -21.704,
-      -50.116
-     ],
-     [
-      -21.497,
-      -49.916
-     ],
-     [
-      -21.387,
-      -49.88
-     ],
-     [
-      -21.282,
-      -50.037
-     ],
-     [
-      -21.297,
-      -50.182
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "204495/2026",
-   "enviado": "2026-12-18T03:17:13-03:00",
-   "expira": "2026-12-18T07:30:00-03:00",
-   "evento": "CHUVAS INTENSAS",
-   "gravidade": "Severe",
-   "titulo": "Defesa Civil:03h17 Chuva com raios e ventos em Pompeia, se deslocando em direcao a Marilia. Atinge municipios vizinhos. Tenha cuidado!",
-   "descricao": "03h17 Chuva com raios e ventos em Pompéia, se deslocando em direção à Marília. Atinge municípios vizinhos. Tenha cuidado!",
-   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-   "area": "SÃO PAULO/SP",
-   "poligonos": [
-    [
-     [
-      -21.905,
-      -50.251
-     ],
-     [
-      -22.17,
-      -50.372
-     ],
-     [
-      -22.383,
-      -50.158
-     ],
-     [
-      -22.371,
-      -49.927
-     ],
-     [
-      -22.175,
-      -49.757
-     ],
-     [
-      -22.058,
-      -49.768
-     ],
-     [
-      -21.915,
-      -49.987
-     ],
-     [
-      -21.846,
-      -50.114
-     ],
-     [
-      -21.905,
-      -50.251
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "204496/2026",
-   "enviado": "2026-12-18T03:27:40-03:00",
-   "expira": "2026-12-18T07:30:00-03:00",
-   "evento": "CHUVAS INTENSAS",
-   "gravidade": "Moderate",
-   "titulo": "Defesa Civil:03h27 Chuva avancando pela regiao de Mendonca e Potirendaba. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado nas proximas horas!",
-   "descricao": "03h27 Chuva avançando pela região de Mendonça e Potirendaba. Tem raios e vento. Atinge municípios vizinhos. Tenha cuidado nas próximas horas!",
-   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-   "area": "SÃO PAULO/SP",
-   "poligonos": [
-    [
-     [
-      -20.962,
-      -49.746
-     ],
-     [
-      -21.144,
-      -49.88
-     ],
-     [
-      -21.361,
-      -49.759
-     ],
-     [
-      -21.476,
-      -49.523
-     ],
-     [
-      -21.359,
-      -49.279
-     ],
-     [
-      -21.261,
-      -49.155
-     ],
-     [
-      -21.11,
-      -49.103
-     ],
-     [
-      -20.985,
-      -49.243
-     ],
-     [
-      -20.9,
-      -49.402
-     ],
-     [
-      -20.962,
-      -49.746
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "204498/2026",
-   "enviado": "2026-12-18T03:41:58-03:00",
-   "expira": "2026-12-18T05:35:00-03:00",
-   "evento": "CHUVAS INTENSAS",
-   "gravidade": "Extreme",
-   "titulo": "Defesa Civil:Chuva forte em Pompeia e Getulina, avancando para Marilia. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Abrigue-se!",
-   "descricao": "Chuva forte em Pompéia e Getulina, avançando para Marília. Tem raios, vento e condição para granizo. Atinge municípios vizinhos. Abrigue-se!",
-   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-   "area": "SÃO PAULO/SP",
-   "poligonos": [
-    [
-     [
-      -22.201,
-      -50.385
-     ],
-     [
-      -21.856,
-      -50.263
-     ],
-     [
-      -21.691,
-      -50.232
-     ],
-     [
-      -21.686,
-      -49.924
-     ],
-     [
-      -21.805,
-      -49.802
-     ],
-     [
-      -22.294,
-      -49.857
-     ],
-     [
-      -22.373,
-      -49.979
-     ],
-     [
-      -22.463,
-      -50.012
-     ],
-     [
-      -22.351,
-      -50.122
-     ],
-     [
-      -22.243,
-      -50.223
-     ],
-     [
-      -22.201,
-      -50.385
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "204499/2026",
-   "enviado": "2026-12-18T03:54:44-03:00",
-   "expira": "2026-12-18T05:50:00-03:00",
-   "evento": "CHUVAS INTENSAS",
-   "gravidade": "Moderate",
-   "titulo": "Defesa Civil:03h54 Chuva isolada na regiao de Tanabi e Palestina. Tem raios. Atinge municipios vizinhos. Tenha cuidado nas proximas horas!",
-   "descricao": "03h54 Chuva isolada na região de Tanabi e Palestina. Tem raios. Atinge municípios vizinhos. Tenha cuidado nas próximas horas!",
-   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-   "area": "SÃO PAULO/SP",
-   "poligonos": [
-    [
-     [
-      -20.152,
-      -49.719
-     ],
-     [
-      -20.264,
-      -49.759
-     ],
-     [
-      -20.57,
-      -49.728
-     ],
-     [
-      -20.721,
-      -49.692
-     ],
-     [
-      -20.721,
-      -49.603
-     ],
-     [
-      -20.35,
-      -49.222
-     ],
-     [
-      -20.161,
-      -49.527
-     ],
-     [
-      -20.152,
-      -49.719
-     ]
-    ]
-   ]
-  },
-  {
-   "id": "204502/2026",
-   "enviado": "2026-12-18T04:16:07-03:00",
-   "expira": "2026-12-18T06:10:00-03:00",
-   "evento": "CHUVAS INTENSAS",
-   "gravidade": "Moderate",
-   "titulo": "Defesa Civil:04h14 Chuva forte isolada na regiao de Lins, Julio Mesquita e Alvaro de Carvalho. Tem raios. Atinge municipios vizinhos. Tome cuidado.",
-   "descricao": "04h14 Chuva forte isolada na região de Lins, Júlio Mesquita e Álvaro de Carvalho. Tem raios. Atinge municípios vizinhos. Tome cuidado.",
-   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-   "area": "SÃO PAULO/SP",
-   "poligonos": [
-    [
-     [
-      -22.148,
-      -49.655
-     ],
-     [
-      -22.092,
-      -49.603
-     ],
-     [
-      -21.786,
-      -49.441
-     ],
-     [
-      -21.59,
-      -49.545
-     ],
-     [
-      -21.457,
-      -49.667
-     ],
-     [
-      -21.704,
-      -49.877
-     ],
-     [
-      -21.755,
-      -49.868
-     ],
-     [
-      -21.814,
-      -49.761
-     ],
-     [
-      -21.967,
-      -49.883
-     ],
-     [
-      -22.131,
-      -49.865
-     ],
-     [
-      -22.148,
-      -49.655
+      -22.658,
+      -51.372
      ]
     ]
    ]
