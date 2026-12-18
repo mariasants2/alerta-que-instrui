@@ -60,5 +60,6 @@
    "t": "Temporal deixa mais de 2 mil desalojados e provoca transtornos em São Paulo",
    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZjFXeER5cktBcXdKTDI2djI4X3B4SW5QNGtXR0Q3dmVpcjBhb003cEJ5a0pjanJkNkRySTlKUUtNejFoVkZPQnQycG5vd2NZaW5fTVBjRUo4SE9meWMzRFpJQTFvSUxyaGFncTNSN3k0a0lXcHdULVRsNEVpY2I3UGNibC1XaVczYW9aT0lsOVp1T1poQ3BGLVNodEl0d1pIX0dFN0JHcElIaVMwbmZIcVhiNmNaVTJqWVdFZzZqWFRMbnJiYTlBN1NBMkbSAdsBQVVfeXFMTmFScXQtLTJRRnNONl90V2JNV3FFUzM5WmlYRE9DMmVnR29Nbl8zX2FuOHo2bldrTGc5d3pCcS1ONzlSRTZ6TldvNGxZWXp4ci13bTBRR2tjekZyNVlxV1Nqb0E1NnNHMml2MUpKWkZ6ZEJ1Y3I0WGdVTU5wWjRjZTllZURFSWJpZjgwRjlOS1Y4LTZsNVNjVjJEc3JNR2ltbzRTT1hqeG5XVldpcnVTbzNQMWVBLURuN2p4MnJkNEhZbWFxTmRVNXcwVWE0cS1qMGc4eXpvaFFxRUlr?oc=5"
   }
- ]
+ ],
+ "erro_ultima_tentativa": "HTTPError: HTTP Error 429: Too Many Requests"
 }
