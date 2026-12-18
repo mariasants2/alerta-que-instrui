@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-18T14:11:29Z</updated>
-  <dc:date>2026-12-18T14:11:29Z</dc:date>
+  <updated>2026-12-18T19:00:15Z</updated>
+  <dc:date>2026-12-18T19:00:15Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>204466/2026</id>
-    <updated>2026-12-18T02:14:06Z</updated>
+    <id>204501/2026</id>
+    <updated>2026-12-18T07:07:15Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>204466/2026</identifier>
+        <identifier>204501/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-17T23:14:06-03:00</sent>
+        <sent>2026-12-18T04:07:15-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -25,15 +25,15 @@
           <category>Met</category>
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Immediate</urgency>
-          <severity>Moderate</severity>
-          <certainty>Observed</certainty>
-          <onset>2026-12-17T23:14:06-03:00</onset>
-          <expires>2026-12-18T03:10:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Espírito Santo</senderName>
-          <headline>Defesa Civil:(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em NOVA VENECIA, SAO GABRIEL DA PALHA E VILA VALERIO nas proximas 04 horas. Emergencia ligue 193.</headline>
-          <description>(ES)  ALERTA de RAIOS, CHUVA INTENSA e VENTO  em NOVA VENECIA, SAO GABRIEL DA PALHA E VILA VALERIO nas proximas 04 horas. Evite area de risco. Fique atento. Emergencia ligue 193.</description>
-          <instruction>Fique atento. Em casos de emergência ligue 193.</instruction>
+          <urgency>Expected</urgency>
+          <severity>Severe</severity>
+          <certainty>Likely</certainty>
+          <onset>2026-12-18T04:07:15-03:00</onset>
+          <expires>3026-12-18T06:04:00-03:00</expires>
+          <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
+          <headline>Defesa Civil:Alerta de tempestade com chuva forte e vendaval.  Proteja-se em local seguro</headline>
+          <description>Alerta de tempestade com chuva forte e vendaval.  Proteja-se em local seguro</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>ESPÍRITO SANTO/ES</areaDesc>
-            <polygon>-18.359,-40.546 -18.359,-40.547 -18.359,-40.547 -18.359,-40.547 -18.359,-40.547 -18.359,-40.548 -18.359,-40.548 -18.359,-40.548 -18.359,-40.549 -18.359,-40.549 -18.36,-40.549 -18.36,-40.549 -18.36,-40.549 -18.36,-40.549 -18.36,-40.548 -18.361,-40.548 -18.361,-40.548 -18.361,-40.548 -18.361,-40.548 -18.362,-40.548 -18.362,-40.548 -18.362,-40.548 -18.362,-40.548 -18.363,-40.548 -18.363,-40.548 -18.363,-40.548 -18.363,-40.549 -18.363,-40.549 -18.363,-40.549 -18.363,-40.55 -18.362,-40.55 -18.362,-40.55 -18.362,-40.551 -18.361,-40.551 -18.361,-40.551 -18.361,-40.551 -18.361,-40.551 -18.36,-40.551 -18.36,-40.551 -18.36,-40.551 -18.359,-40.552 -18.359,-40.552 -18.359,-40.552 -18.359,-40.553 -18.359,-40.553 -18.359,-40.553 -18.36,-40.554 -18.36,-40.555 -18.36,-40.555 -18.36,-40.556 -18.361,-40.556 -18.361,-40.556 -18.361,-40.556 -18.3
+            <areaDesc>MINAS GERAIS/MG</areaDesc>
+            <polygon>-20.523,-44.213 -20.523,-44.214 -20.522,-44.214 -20.522,-44.214 -20.522,-44.214 -20.522,-44.215 -20.522,-44.215 -20.522,-44.215 -20.521,-44.215 -20.521,-44.215 -20.52,-44.215 -20.52,-44.215 -20.52,-44.215 -20.52,-44.215 -20.519,-44.215 -20.519,-44.215 -20.519,-44.215 -20.519,-44.215 -20.518,-44.215 -20.518,-44.215 -20.518,-44.215 -20.518,-44.215 -20.517,-44.215 -20.517,-44.215 -20.517,-44.215 -20.517,-44.215 -20.516,-44.215 -20.516,-44.215 -20.516,-44.215 -20.516,-44.215 -20.516,-44.215 -20.516,-44.215 -20.516,-44.216 -20.516,-44.216 -20.516,-44.216 -20.516,-44.217 -20.516,-44.217 -20.515,-44.217 -20.515,-44.217 -20.515,-44.218 -20.515,-44.218 -20.515,-44.218 -20.515,-44.218 -20.515,-44.219 -20.515,-44.219 -20.515,-44.219 -20.515,-44.219 -20.515,-44.22 -20.515,-44.22 -20.514,-44.22 -20.514,-44.22 -20.514,-44.22 -20.514,-44.221 -20.514,-44.221 -20.514,-44.221 -20.515,-44.221 -20.515,-44.222 -20.515,-44.222 -20.515,-44.222 -20.515,
