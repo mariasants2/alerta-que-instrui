@@ -1,9 +1,23 @@
 {
- "atualizado": "2026-12-18T19:01:35+00:00",
+ "atualizado": "2026-12-19T01:44:35+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "18/12/2026",
+   "c": "alerta",
+   "v": "Estadão",
+   "t": "Após caos de quarta, SP volta a ficar em estado de atenção e Defesa Civil emite alerta severo",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdzZ4bFB6YnpjSFA0OFJ4SzBwRTViTnBMSkRVc0FVek1jdkZZTmVOMGY2N1hlbE54Skk5eWpzVWp3MFZOaWZJTU5ncm5IQ2tWbG1zTElSQ2lRY3NRM2lFRDZpLXgtcTlDanlPNmRJR2ZXSWZZdWFtWlg1Q3pVMGswcnhlOVFLUi1rLTVONFBfWng0Z9IBlwFBVV95cUxPUmRIcVJlQ1RXenlBUFJ1WWw5R0R5aGpGUnNOX0FoV2c5WVAxZzJnd0pDeExjNDFONGJkdC1NWG85NldPMDFWeUJvRGQ2dWhDTVR2NWlTV0dqeXVza05RSmJyVGFjdThGZEMzZ2pPRFZfLWg4bTRQTWtQdkdUeGMxQmVVVVZqSjc4dTJEYXN6Tzd1VXlJaWpr?oc=5"
+  },
+  {
+   "d": "18/12/2026",
+   "c": "alerta",
+   "v": "Metrópoles",
+   "t": "São Paulo recebe alerta para chuvas com ventos, raios e risco de inundação",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGxZMHlJQU9iMkplNHVKVUdqMWpzRjVwU3FQOTN0Zm8wQlc3U1dCQkRNaTN6SWxUcUtZRW1BZ0p3MVpqZDFZNkNpeXZQbDJGemVQV0JnUlQ0T19Od0ZNanZyekVzOEpwR0ZQeWozX3NZV1BtSkYxSVlpLUdpNmQ0ODdFQmJvMkxCODFpVnR4aEFqYlNLZmJIMkZ0cEhYZ2hpYUhkTW9oZlBTLTk3ang0?oc=5"
+  },
   {
    "d": "17/12/2026",
    "c": "arvore",
@@ -45,20 +59,6 @@
    "v": "Estadão",
    "t": "70% das mortes durante chuvas em SP foram de pessoas arrastadas pela enxurrada, diz Defesa Civil",
    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWFB4akdQNURHc1NTZ29PSkdSV1FtZXpCd3NNQXFzTUNBQkZsNXdabUtyQVI4SlFrUmJyRXZFRUVLNjVDb0xubVM0OFpUUko4QzQ5b3hCTk5YdXZ2bVp0aTVzOUNiczBwUWJuM3o2eXVFYkU5RGI5cThaQVRLNVRBc1BSQUNHSER5ZVphTk4xTFljR0tQOUhWeWpLRnFSVlNSWGxuZXNn0gGrAUFVX3lxTE8wNnVnWXMxUGY1azBrUy12enhFTDQ5eEFsaHJRWUNGODZvRENwZjNGWDNoZEU2RDBncmhnaXl5Zld5elYzMVNCbkxZRDlBQXJ0M1BVS1FJZmdHYWprQmRhc084Wm43dU94UDRreV9aVEdPNzNlazVRdW5yaVV2NE1FdU0zUlZwU0NRNzV2aUFxLURBTWlKRXU1a2RlaHV6ZUcyZFZNSjMzNjdxaw?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "Chuva forte transborda córrego e alaga o Centro de São Carlos",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPc0JJRklZV2ItTl90M0xIX2ZXSkJHS3RXZGlzdmtpZnNSNk1fU25JMHVmU3JfdVNQWXQzRzlHVDFiSjkybU9XZnN3TXN1MllBcDVqTndsaWQ3eXRjWEY1clllMTlBeE1CZnlub2R0ZGl2WHY1eE9mMkN6ZmFBTzRINllGTW1TNkR5cG9EdG81ZW4teXBWcWN3VVdOVjZiTjUyOTBjbkhMeWRPV2tJU21TTEFZOGVKbWdZZ1FWaXp3cWp2VXZ6MmJF0gHWAUFVX3lxTFA3c2xsV3FwWkFWUDAzX0poTEM2Nko2ekg3aTA5WnRSWkZIN2R4TUlnSThQNUIyeTJWemhyOVBaVlUyY013Ylc2emo2czFMcWF5dk1ITFFEd21rbGExQzV1akhBU3QzY0Yzb3ZTSUhndEk1MTFLRTlQUEZScnMtOTZlVjYzZUFETXR1NWg4VDJYeHBCeWhxc3pubEdNYS1HQUgxcWM0eWNhUmVkcFVaTV9ZZkY1b0NtT2E5dHJmbWtUNkQ1cl9YdExtS2g2R3ZlWEs5S3NjVlE?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "chuva",
-   "v": "Folha de S.Paulo",
-   "t": "Jardim Pantanal, na zona leste de SP, segue alagado; moradora se refugia em igreja após ter casa atingida",
-   "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPT0dRY21JUUNRb1BlNENfY1N0cjRaOXhpYzNET2R5RXVKeHhMZnpkZlVFS2RqSHlvaENTQnNHYVFVVkh0cHNPVnQ4cVBueGJoaGJpU05TcW1MNzA0TFBUM1FZRU5URzA5MG9Kd1ZraWtXM3hneXF0STlDd2YxNGJaSi1aSVdKb3Q0SUktazlfdml6MFhuemM2VzVqSFhhNHN0ZFdFSjRHTVdxc3NGRVFEeWtJX1hYLVFxQzg1Y3FTNWVUc2JZQVAzLQ?oc=5"
   }
  ]
 }

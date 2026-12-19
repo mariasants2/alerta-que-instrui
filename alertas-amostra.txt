@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-18T19:00:15Z</updated>
-  <dc:date>2026-12-18T19:00:15Z</dc:date>
+  <updated>2026-12-19T01:42:23Z</updated>
+  <dc:date>2026-12-19T01:42:23Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>204501/2026</id>
-    <updated>2026-12-18T07:07:15Z</updated>
+    <id>204533/2026</id>
+    <updated>2026-12-18T13:46:16Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>204501/2026</identifier>
+        <identifier>204533/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-18T04:07:15-03:00</sent>
+        <sent>2026-12-18T10:46:16-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -25,15 +25,15 @@
           <category>Met</category>
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Expected</urgency>
-          <severity>Severe</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-12-18T04:07:15-03:00</onset>
-          <expires>3026-12-18T06:04:00-03:00</expires>
-          <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
-          <headline>Defesa Civil:Alerta de tempestade com chuva forte e vendaval.  Proteja-se em local seguro</headline>
-          <description>Alerta de tempestade com chuva forte e vendaval.  Proteja-se em local seguro</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <urgency>Past</urgency>
+          <severity>Minor</severity>
+          <certainty>Observed</certainty>
+          <onset>2026-12-18T10:46:16-03:00</onset>
+          <expires>2026-12-18T18:00:00-03:00</expires>
+          <senderName>Defesa Civil de Maricá (RJ)</senderName>
+          <headline>Defesa Civil:Retorno para estagio meteorologico de OBSERVACAO em Marica/RJ as 10h45 do dia 18/12/26. Emergencia: 199 ou 966282699 (fone/whatsapp)</headline>
+          <description>Retorno para estágio meteorológico de OBSERVAÇÃO em Maricá/RJ as 10h45 do dia 18/12/26. Emergência: 199 ou 966282699 (fone/whatsapp)</description>
+          <instruction>Tenha cuidado: veja se sua casa não corre risco de desabar. Raspe toda a lama e o lixo do chão, das paredes, dos móveis e utensílios. Lave e desinfete os objetos que tiveram contato com as águas do alagamento. Não use água de fontes naturais e poços depois do alagamento, pois estão contaminados.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>MINAS GERAIS/MG</areaDesc>
-            <polygon>-20.523,-44.213 -20.523,-44.214 -20.522,-44.214 -20.522,-44.214 -20.522,-44.214 -20.522,-44.215 -20.522,-44.215 -20.522,-44.215 -20.521,-44.215 -20.521,-44.215 -20.52,-44.215 -20.52,-44.215 -20.52,-44.215 -20.52,-44.215 -20.519,-44.215 -20.519,-44.215 -20.519,-44.215 -20.519,-44.215 -20.518,-44.215 -20.518,-44.215 -20.518,-44.215 -20.518,-44.215 -20.517,-44.215 -20.517,-44.215 -20.517,-44.215 -20.517,-44.215 -20.516,-44.215 -20.516,-44.215 -20.516,-44.215 -20.516,-44.215 -20.516,-44.215 -20.516,-44.215 -20.516,-44.216 -20.516,-44.216 -20.516,-44.216 -20.516,-44.217 -20.516,-44.217 -20.515,-44.217 -20.515,-44.217 -20.515,-44.218 -20.515,-44.218 -20.515,-44.218 -20.515,-44.218 -20.515,-44.219 -20.515,-44.219 -20.515,-44.219 -20.515,-44.219 -20.515,-44.22 -20.515,-44.22 -20.514,-44.22 -20.514,-44.22 -20.514,-44.22 -20.514,-44.221 -20.514,-44.221 -20.514,-44.221 -20.515,-44.221 -20.515,-44.222 -20.515,-44.222 -20.515,-44.222 -20.515,
+            <areaDesc>Maricá/RJ</areaDesc>
+            <polygon>-22.849,-42.722 -22.849,-42.723 -22.848,-42.724 -22.848,-42.725 -22.848,-42.725 -22.846,-42.726 -22.845,-42.726 -22.842,-42.731 -22.841,-42.731 -22.841,-42.732 -22.841,-42.733 -22.841,-42.734 -22.842,-42.735 -22.842,-42.735 -22.843,-42.736 -22.844,-42.737 -22.845,-42.738 -22.846,-42.74 -22.846,-42.742 -22.846,-42.743 -22.847,-42.745 -22.847,-42.746 -22.849,-42.748 -22.85,-42.749 -22.85,-42.75 -22.85,-42.751 -22.851,-42.752 -22.851,-42.753 -22.851,-42.753 -22.851,-42.754 -22.851,-42.755 -22.85,-42.756 -22.85,-42.757 -22.848,-42.757 -22.848,-42.757 -22.847,-42.758 -22.846,-42.759 -22.846,-42.761 -22.845,-42.761 -22.845,-42.761 -22.844,-42.762 -22.844,-42.762 -22.843,-
