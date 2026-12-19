@@ -1,16 +1,11 @@
 {
- "atualizado": "2026-12-19T20:36:20+00:00",
+ "atualizado": "2026-12-19T23:31:11+00:00",
  "fonte": "CGE, Prefeitura de São Paulo",
  "fonte_ok": true,
  "erro": null,
  "ativos": {
   "transitaveis": 0,
-  "intransitaveis": 1
+  "intransitaveis": 0
  },
- "pontos": [
-  {
-   "local": "AV PDE LEBRET",
-   "detalhe": "Sentido: UNICO Referência: AV JULES RIMET"
-  }
- ]
+ "pontos": []
 }

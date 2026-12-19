@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-19T20:32:28Z</updated>
-  <dc:date>2026-12-19T20:32:28Z</dc:date>
+  <updated>2026-12-19T23:30:58Z</updated>
+  <dc:date>2026-12-19T23:30:58Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>204698/2026</id>
-    <updated>2026-12-19T08:44:37Z</updated>
+    <id>204711/2026</id>
+    <updated>2026-12-19T11:48:18Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>204698/2026</identifier>
+        <identifier>204711/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-19T05:44:37-03:00</sent>
+        <sent>2026-12-19T08:48:18-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -28,16 +28,12 @@
           <urgency>Expected</urgency>
           <severity>Severe</severity>
           <certainty>Likely</certainty>
-          <onset>2026-12-19T05:44:37-03:00</onset>
-          <expires>2026-12-19T08:50:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Paraná</senderName>
-          <headline>Defesa Civil:PR LARANJA: Chuva c trovoadas e risco para fortes temporais nas prox. 3h na sua regiao. Fique atento. Ocorrencias, ligue 199 ou 193.</headline>
-          <description>PR LARANJA: Chuva c trovoadas e risco para fortes temporais nas prox. 3h na sua regiao. Fique atento. Ocorrencias, ligue 199 ou 193.</description>
-          <instruction>- https://bit.ly/2W1BZxy -
-- Entenda o significado das cores do alerta:
-- http://www.defesacivil.pr.gov.br/Pagina/Significado-das-cores-dos-alertas -
-- Veja a área do alerta: -
-- https://www.defesacivil.pr.gov.br/alertas-vigentes -</instruction>
+          <onset>2026-12-19T08:48:18-03:00</onset>
+          <expires>2026-12-19T12:20:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Amazonas</senderName>
+          <headline>Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Evite transitar por areas de risco. Siga as orientacoes da defesa civil local.</headline>
+          <description>As imagens do radar meteorológico (CENSIPAM) sobre a Região Metropolitana de Manaus e demais municípios adjacentes indicam a presença de nuvens associadas a pancadas de chuva de intensidade Forte a moderada, por vezes seguidas de trovoadas e rajadas de vento.</description>
+          <instruction>Se houver vendaval ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -45,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>PARANÁ/PR</areaDesc>
-            <polygon>-26.045,-50.077 -26.045,-50.077 -25.059,-50.013 -25.245,-50.992 -25.568,-50.91 -26.081,-50.325 -26.081,-50.325 -26.081,-50.324 -26.081,-50.324 -26.081,-50.323 -26.081,-50.323 -26.081,-50.322 -26.081,-50.322 -26.081,-50.322 -26.081,-50.322 -26.081,-50.322 -26.081,-50.322 -26.08,-50.321 -26.08,-50.321 -26.079,-50.321 -26.079,-50.321 -26.078,-50.321 -26.077,-50.321 -26.077,-50.321 -26.077,-50.321 -26.076,-50.321 -26.076,-50.321 -26.076,-50.321 -26.075,-50.321 -26.075,-50.321 -26.074,-50.321 -26.074,-50.321 -26.073,-50.321 -26.073,-50.321 -26.073,-50.321 -26.072,-50.321 -26.072,-50.321 -26.071,-50.321 -26.071,-50.32 -26.071,-50.32 -26.07,-50.32 -26.07,-50.32 -26.07,-50.32 -26.07,-50.32 -26.07,-50.32 -26.069,-50.319 -26.069
+            <areaDesc>Silves/AM, Urucurituba/AM</areaDesc>
+            <polygon>-2.558,-58.959 -2.562,-58.965 -2.563,-58.973 -2.559,-58.98 -2.56,-58.988 -2.568,-58.991 -2.574,-58.997 -2.574,-59.009 -2.574,-59.011 -2.582,-59.015 -2.59,-59.017 -2.599,-59.018 -2.606,-59.021 -2.605,-59.029 -2.603,-59.038 -2.595,-59.039 -2.586,-59.051 -2.604,-59.048 -2.615,-59.048 -2.623,-59.048 -2.627,-59.04 -2.631,-59.031 -2.638,-59.026 -2.648,-59.029 -2.657,-59.029 -2.665,-59.033 -2.673,-59.032 -2.682,-59.027 -2.69,-59.023 -2.697,-59.026 -2.699,-59.018 -2.702,-59.011 -2.698,-59.004 -2.692,-58.996 -2.693,-58.987 -2.7,-58.983 -2.71,-58.984 -2.718,-58.989 -2.
