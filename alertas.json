@@ -1,9 +1,9 @@
 {
- "atualizado": "2026-12-19T17:42:17+00:00",
+ "atualizado": "2026-12-19T20:36:20+00:00",
  "fonte": "Defesa Civil (IDAP, Ministério da Integração)",
  "fonte_ok": true,
  "erro": null,
- "total_no_feed": 85,
+ "total_no_feed": 171,
  "alertas": [
   {
    "id": "204724/2026",
@@ -18806,57 +18806,6 @@
    ]
   },
   {
-   "id": "204757/2026",
-   "enviado": "2026-12-19T13:19:07-03:00",
-   "expira": "2026-12-19T15:19:00-03:00",
-   "evento": "CHUVAS INTENSAS",
-   "gravidade": "Moderate",
-   "titulo": "Defesa Civil:13h19 - Chuva se espalhando pelas regioes de Taubate e Pindamonhangaba. Tem raios e vento. Atinge municipios vizinhos. Cuidado nas proximas horas!",
-   "descricao": "13h19 - Chuva se espalhando pelas regiões de Taubaté e Pindamonhangaba. Tem raios e vento. Atinge municípios vizinhos. Cuidado nas próximas horas!",
-   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-   "area": "SÃO PAULO/SP",
-   "poligonos": [
-    [
-     [
-      -22.938,
-      -45.628
-     ],
-     [
-      -23.057,
-      -45.672
-     ],
-     [
-      -23.173,
-      -45.53
-     ],
-     [
-      -23.237,
-      -45.258
-     ],
-     [
-      -23.156,
-      -45.151
-     ],
-     [
-      -22.969,
-      -45.178
-     ],
-     [
-      -22.85,
-      -45.249
-     ],
-     [
-      -22.825,
-      -45.516
-     ],
-     [
-      -22.938,
-      -45.628
-     ]
-    ]
-   ]
-  },
-  {
    "id": "204758/2026",
    "enviado": "2026-12-19T13:20:41-03:00",
    "expira": "2026-12-19T23:30:00-03:00",
@@ -22627,6 +22576,89 @@
      [
       -22.439,
       -48.509
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "204769/2026",
+   "enviado": "2026-12-19T14:06:00-03:00",
+   "expira": "2026-12-19T23:30:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Extreme",
+   "titulo": "Defesa Civil:Chuva na regiao de Aracariguama e Cotia, se deslocando para Embu e Itapecerica. Tem raios e vento. Atinge municipios vizinhos. Busque abrigo.",
+   "descricao": "Chuva forte na região de Araçariguama e Cotia, se deslocando para Embu e Itapecerica. Tem raios e vento. Atinge municípios vizinhos. Busque abrigo.",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -23.804,
+      -46.871
+     ],
+     [
+      -23.773,
+      -46.775
+     ],
+     [
+      -23.719,
+      -46.791
+     ],
+     [
+      -23.652,
+      -46.791
+     ],
+     [
+      -23.608,
+      -46.819
+     ],
+     [
+      -23.58,
+      -46.83
+     ],
+     [
+      -23.565,
+      -46.901
+     ],
+     [
+      -23.525,
+      -46.922
+     ],
+     [
+      -23.501,
+      -46.962
+     ],
+     [
+      -23.352,
+      -47.045
+     ],
+     [
+      -23.384,
+      -47.126
+     ],
+     [
+      -23.417,
+      -47.178
+     ],
+     [
+      -23.623,
+      -47.192
+     ],
+     [
+      -23.659,
+      -47.099
+     ],
+     [
+      -23.789,
+      -47.033
+     ],
+     [
+      -23.811,
+      -46.983
+     ],
+     [
+      -23.804,
+      -46.871
      ]
     ]
    ]
