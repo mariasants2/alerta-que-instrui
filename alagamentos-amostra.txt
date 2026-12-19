@@ -19,26 +19,13 @@ Dicas
 Sala de Imprensa
 Contato
 Alagamentos
-Centro
-Sé
-1 pts.
-De 19:00 a 19:27
-R GLICERIO
-Sentido: UNICO
-Referência: R S PAULO (LIBERDADE)
-Zona Oeste
-Lapa
-1 pts.
-De 19:13 a 20:35
-AV POMPEIA
-Sentido: POMPEIA/MARGINAL
-Referência: R PALESTRA ITALIA
+Não há registros de alagamentos para essa data.
 Transitáveis = 0 pts
 Intransitáveis = 0 pts
 }
 Ativos
 Transitáveis = 0 pts
-Intransitáveis = 2 pts
+Intransitáveis = 0 pts
 }
 Inativos
 Entenda a classificação dos pontos de alagamento.
