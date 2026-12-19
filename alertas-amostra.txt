@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-19T13:06:22Z</updated>
-  <dc:date>2026-12-19T13:06:22Z</dc:date>
+  <updated>2026-12-19T17:40:06Z</updated>
+  <dc:date>2026-12-19T17:40:06Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>204670/2026</id>
-    <updated>2026-12-19T01:07:34Z</updated>
+    <id>204692/2026</id>
+    <updated>2026-12-19T05:53:59Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>204670/2026</identifier>
+        <identifier>204692/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-18T22:07:34-03:00</sent>
+        <sent>2026-12-19T02:53:59-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -27,13 +27,18 @@
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
           <severity>Severe</severity>
-          <certainty>Observed</certainty>
-          <onset>2026-12-18T22:07:34-03:00</onset>
-          <expires>2026-12-19T01:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual De São Paulo</senderName>
-          <headline>Defesa Civil:22:07 Chuva forte na regiao de Lins, Cafelandia e Promissao. Atinge municipios vizinhos. Tenha cuidado nas proximas horas.</headline>
-          <description>22:07 Chuva forte na região de Lins, Cafelândia e Promissão. Atinge municípios vizinhos. Tenha cuidado nas próximas horas.</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <certainty>Likely</certainty>
+          <onset>2026-12-19T02:53:59-03:00</onset>
+          <expires>2026-12-19T05:55:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Paraná</senderName>
+          <headline>Defesa Civil:PR LARANJA: Chuva c trovoadas e risco para fortes temporais nas prox. 3h na sua regiao. Fique atento. Ocorrencias, ligue 199 ou 193.</headline>
+          <description>PR LARANJA: Chuva c trovoadas e risco para fortes temporais nas prox. 3h na sua regiao. Fique atento. Ocorrencias, ligue 199 ou 193.</description>
+          <instruction>Veja como proceder em casos de desastres. -
+- https://bit.ly/2W1BZxy -
+- Entenda o significado das cores do alerta:
+- http://www.defesacivil.pr.gov.br/Pagina/Significado-das-cores-dos-alertas -
+- Veja a área do alerta: -
+- https://www.defesacivil.pr.gov.br/alertas-vigentes -</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,29 +46,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>SÃO PAULO/SP</areaDesc>
-            <polygon>-21.433,-49.91 -21.578,-50.083 -21.696,-49.938 -21.997,-49.6 -22.032,-49.13 -21.918,-49.062 -21.632,-48.96 -21.543,-49.042 -21.215,-49.457 -21.228,-49.729 -21.433,-49.91</polygon>
-          </area>
-        </info>
-      </alert>
-    </content>
-  </entry>
-  <entry>
-    <title>CHUVAS INTENSAS</title>
-    <author>
-      <name />
-    </author>
-    <id>204671/2026</id>
-    <updated>2026-12-19T01:22:53Z</updated>
-    <content type="text/xml">
-      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>204671/2026</identifier>
-        <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-18T22:22:53-03:00</sent>
-        <status>Actual</status>
-        <msgType>Alert</msgType>
-        <source>Defesa Civil</source>
-        <scope>Public</scope>
-        <info>
-          <language>pt-BR</language>
-          <catego
+            <areaDesc>PARANÁ/PR</areaDesc>
+            <polygon>-26.225,-50.78 -26.225,-50.78 -26.226,-50.782 -26.227,-50.785 -26.227,-50.787 -26.227,-50.788 -26.228,-50.788 -26.228,-50.79 -26.228,-50.791 -26.228,-50.793 -26.229,-50.795 -26.23,-50.797 -26.23,-50.798 -26.231,-50.799 -26.231,-50.8 -26.232,-50.801 -26.232,-50.801 -26.232,-50.802 -26.233,-50.802 -26.233,-50.803 -26.233,-50.803 -26.235,-50.805 -26.236,-50.807 -26.236,-50.808 -26.237,-50.808 -26.237,-50.808 -26.238,-50.81 -26.238,-50.81 -26.238,-50.811 -26.239,-50.812 -26.239,-50.812 -26.239,-50.813 -26.24,-50.815 -26.24,-50.815 -26.241,-50.816 -26.242,-50.818 -26.242,-50.819 -26.242,-50.819 -26.243,-50.82 -26.244,-50.822 -26.244,-50.824 -26.245,-50.824 -26.245,-50.825 -26.246

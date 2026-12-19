@@ -1,9 +1,23 @@
 {
- "atualizado": "2026-12-19T13:11:01+00:00",
+ "atualizado": "2026-12-19T17:42:17+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "19/12/2026",
+   "c": "alerta",
+   "v": "Metrópoles",
+   "t": "Defesa Civil envia alerta severo para chuva forte em São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMWw0WEtELXFXVjQ4UXRRcWRLTW9nUkNPMmx5UEg3ZHk3RU9zQ0F2TXVaemxvTXFwWGtrSEtVNUExRTV1VERNSXRTQTBqU0U5d2kzZkF0VE1qa1BNVmxBLXdTTFgwenc5UTVCVjYzeWp6cG9KaUo5SlpRdTRUc3VxcjZ4bEtuTXEzS1NFRC1pTFJQX2Y3LWdXRWZKblBZc094?oc=5"
+  },
+  {
+   "d": "19/12/2026",
+   "c": "alerta",
+   "v": "Agência Brasil",
+   "t": "Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdUl4NEFhME5XVnQyN2c5R0JyaDN5MGNObHVhUTlrMEliRDQyOFo0aEVrb3lqOS1zZy02Uy1kSVcwVVh6eDVwTU9MYVl5VEh5LTUtOXdUNFo2V0pobTdneTQ0V21SUzZnV1lpbzlfekJRMEd2eGRtTGk5YUc0OUxxRVNjVGsyNEJFS1d1YTIzNnVwSHJrbGpYby01clNnTUstT3Fqa2lDWXNDWENhdkhHRE1qVWR4RFNIcnBOVkNjeG92a1p2bEE?oc=5"
+  },
   {
    "d": "19/12/2026",
    "c": "alerta",
@@ -45,20 +59,6 @@
    "v": "Metrópoles",
    "t": "São Paulo recebe alerta para chuvas com ventos, raios e risco de inundação",
    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUGxZMHlJQU9iMkplNHVKVUdqMWpzRjVwU3FQOTN0Zm8wQlc3U1dCQkRNaTN6SWxUcUtZRW1BZ0p3MVpqZDFZNkNpeXZQbDJGemVQV0JnUlQ0T19Od0ZNanZyekVzOEpwR0ZQeWozX3NZV1BtSkYxSVlpLUdpNmQ0ODdFQmJvMkxCODFpVnR4aEFqYlNLZmJIMkZ0cEhYZ2hpYUhkTW9oZlBTLTk3ang0?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "Vídeo: Após temporal em São Paulo, moradores temem mais chuvas | Vídeos Curtos",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeEMwU2NTWUszY3B6SW5mU01UWVhFN01keXMzX0xzaW1ScVZyRFh5Z1hOeV9mZzJJczJTUFFGZWt0MkNTSE9FbHJ3VEpldThXU0R1Tkl1LUVXM19naHRTMlJJY182MWlKdmdsTmZvSjBKMklwNnpxWGY3b3BIbENiczJtbGNtTHA2WkJNREJfaGlSc3lyLTJNTmRxMjM5cU5JUVhrNDFhVURtNnNBLW00?oc=5"
-  },
-  {
-   "d": "17/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "Após temporal em São Paulo, moradores relatam medo de mais chuva: 'Estou desesperada'",
-   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQTU0UFdfb2h5X3NuaDZsVXd1ak5TNVRiY0pFRmpnUUJ1RThYaE15TGpBX3pXLUlWNS10MkthYWVYM19jRm1odDlqR0t5UmwzNDhmbW1qMFpOT25zcUtIcDUyQ2loTjdiWGFWeDFYOWJqSGRjOWUxSjVEcTM3UWtZNjdYanZ6Q19WdmF3b2EyRHpfQjJjM2tyYUd3NzV5MmJPNTBDUzhDU3R4NVR3SzlfVVFtOUdFenkwREVPMWdRcTlmTnNzOGctdmZ1OHZvQ2JEMjBCVUpoakk1ZUHSAeoBQVVfeXFMT0Q2VmFtVEJsTlFvY2dFQmRfUG9aMFYzR3R2cDhFc1owNTZNeDJRSnlfdXU4dHk5RW8xYXdSZFhCbXZBYWdvb0Y2Q1RNdmRfYlAtdzB6SXE5WEhEbjdmLXU5ZjY4QmllSXY4b2UwTWx1Vm9HbWZzdDlCa2VzVWNlT0tmTlNhQmxydUhYalMySV9SSjhGX2FqVGtLYlIyQmNrX3VabUhFWWw1Z3QyR0xjMm1fc2lUMjhrVGk5SWNwMlByNThLbGRvVmxobE1iNjc3Zjd0LVNwTTFYdGpOeG9Vb3JGUFFTUlpQZ0h3?oc=5"
   }
  ]
 }
