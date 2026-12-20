@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-19T23:30:58Z</updated>
-  <dc:date>2026-12-19T23:30:58Z</dc:date>
+  <updated>2026-12-20T02:15:31Z</updated>
+  <dc:date>2026-12-20T02:15:31Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>204711/2026</id>
-    <updated>2026-12-19T11:48:18Z</updated>
+    <id>204724/2026</id>
+    <updated>2026-12-19T14:22:32Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>204711/2026</identifier>
+        <identifier>204724/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-19T08:48:18-03:00</sent>
+        <sent>2026-12-19T11:22:32-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -25,15 +25,15 @@
           <category>Met</category>
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Expected</urgency>
-          <severity>Severe</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-12-19T08:48:18-03:00</onset>
-          <expires>2026-12-19T12:20:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Amazonas</senderName>
-          <headline>Defesa Civil:ALERTA RISCO ALTO: chuva intensa. Evite transitar por areas de risco. Siga as orientacoes da defesa civil local.</headline>
-          <description>As imagens do radar meteorológico (CENSIPAM) sobre a Região Metropolitana de Manaus e demais municípios adjacentes indicam a presença de nuvens associadas a pancadas de chuva de intensidade Forte a moderada, por vezes seguidas de trovoadas e rajadas de vento.</description>
-          <instruction>Se houver vendaval ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
+          <urgency>Immediate</urgency>
+          <severity>Moderate</severity>
+          <certainty>Observed</certainty>
+          <onset>2026-12-19T11:22:32-03:00</onset>
+          <expires>2026-12-19T18:30:00-03:00</expires>
+          <senderName>Defesa Civil Estadual De São Paulo</senderName>
+          <headline>Defesa Civil:11:20 - Condicoes para rajadas de vento na Serra da Mantiqueira. Atinge municipios vizinhos. Evite ficar embaixo de arvores e poste. Atencao!</headline>
+          <description>11:20 - Condições para rajadas de vento na Serra da Mantiqueira. Atinge municípios vizinhos. Evite ficar embaixo de árvores e poste. Redobre a atenção.</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Silves/AM, Urucurituba/AM</areaDesc>
-            <polygon>-2.558,-58.959 -2.562,-58.965 -2.563,-58.973 -2.559,-58.98 -2.56,-58.988 -2.568,-58.991 -2.574,-58.997 -2.574,-59.009 -2.574,-59.011 -2.582,-59.015 -2.59,-59.017 -2.599,-59.018 -2.606,-59.021 -2.605,-59.029 -2.603,-59.038 -2.595,-59.039 -2.586,-59.051 -2.604,-59.048 -2.615,-59.048 -2.623,-59.048 -2.627,-59.04 -2.631,-59.031 -2.638,-59.026 -2.648,-59.029 -2.657,-59.029 -2.665,-59.033 -2.673,-59.032 -2.682,-59.027 -2.69,-59.023 -2.697,-59.026 -2.699,-59.018 -2.702,-59.011 -2.698,-59.004 -2.692,-58.996 -2.693,-58.987 -2.7,-58.983 -2.71,-58.984 -2.718,-58.989 -2.
+            <areaDesc>SÃO PAULO/SP</areaDesc>
+            <polygon>-22.638,-45.367 -22.637,-45.369 -22.637,-45.37 -22.639,-45.372 -22.64,-45.375 -22.641,-45.377 -22.642,-45.381 -22.643,-45.382 -22.646,-45.383 -22.647,-45.384 -22.647,-45.384 -22.647,-45.384 -22.647,-45.384 -22.648,-45.386 -22.649,-45.389 -22.649,-45.389 -22.649,-45.389 -22.649,-45.393 -22.653,-45.397 -22.653,-45.398 -22.653,-45.399 -22.653,-45.406 -22.652,-45.409 -22.651,-45.41 -22.65,-45.41 -22.648,-45.41 -22.645,-45.408 -22.644,-45.408 -22.644,-45.408 -22.641,-45.411 -22.641,-45.411 -22.641,-45.411 -22.633,-45.408 -22.632,-45.408 -22.632,-45.409 -22.631,-45.41 -22.63,-45.411 -22.63,-45.411 -22.628,-45.413 -22.625,-45.412 -22.623,-45.412 -22.622,-45.412 -22.622,-45.415 -22.622,-45.416 -22.621,-45.416 -22.62,-45.418 -22.621,-45.419 -22.621,-45.42 -22.621,-45.42 -22.621,-45.421 -22.621,-45.423 
