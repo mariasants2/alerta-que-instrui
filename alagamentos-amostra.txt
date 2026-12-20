@@ -19,19 +19,13 @@ Dicas
 Sala de Imprensa
 Contato
 Alagamentos
-Zona Oeste
-Butantã
-1 pts.
-De 16:51 a 17:23
-AV PDE LEBRET
-Sentido: UNICO
-Referência: AV JULES RIMET
+Não há registros de alagamentos para essa data.
 Transitáveis = 0 pts
 Intransitáveis = 0 pts
 }
 Ativos
 Transitáveis = 0 pts
-Intransitáveis = 1 pts
+Intransitáveis = 0 pts
 }
 Inativos
 Entenda a classificação dos pontos de alagamento.
