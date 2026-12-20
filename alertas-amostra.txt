@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-20T19:03:48Z</updated>
-  <dc:date>2026-12-20T19:03:48Z</dc:date>
+  <updated>2026-12-20T22:17:36Z</updated>
+  <dc:date>2026-12-20T22:17:36Z</dc:date>
   <entry>
-    <title>CHUVAS INTENSAS</title>
+    <title>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>204998/2026</id>
-    <updated>2026-12-20T08:04:39Z</updated>
+    <id>205004/2026</id>
+    <updated>2026-12-20T10:55:48Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>204998/2026</identifier>
+        <identifier>205004/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-20T05:04:39-03:00</sent>
+        <sent>2026-12-20T07:55:48-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,20 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
+          <event>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Future</urgency>
           <severity>Moderate</severity>
           <certainty>Possible</certainty>
-          <onset>2026-12-20T05:04:39-03:00</onset>
-          <expires>2026-12-21T00:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Paraná</senderName>
-          <headline>Defesa Civil:PR AVISO DE TEMPO - Tempestades irregulares neste dom 20/12. Fique atento a novos alertas e evite areas de risco. Ocorrencias, ligue 199/193.</headline>
-          <description>PR AVISO DE TEMPO - Tempestades irregulares neste dom 20/12. Fique atento a novos alertas e evite areas de risco. Ocorrencias, ligue 199/193.</description>
-          <instruction>Confira o aviso meteorológico vigente no site da Defesa Civil. -
-- https://www.defesacivil.pr.gov.br/ -
-- Entenda o significado das cores do alerta:
-- http://www.defesacivil.pr.gov.br/Pagina/Significado-das-cores-dos-alertas -</instruction>
+          <onset>2026-12-20T07:55:48-03:00</onset>
+          <expires>2026-12-20T21:00:00-03:00</expires>
+          <senderName>Defesa Civil de Blumenau (SC)</senderName>
+          <headline>Defesa Civil:ALERTABLU-ATENCAO:Pancadas isoladas de chuva c/ trovoadas e RISCO DE CHUVA INTENSA a partir da tarde (20) em Blumenau. Fique atento! Emerg 199/193</headline>
+          <description>ALERTABLU INFORMA - A partir da tarde deste domingo (20/12), a atuação de áreas alongadas de baixa pressão juntamente com o calor e a alta umidade favorecem a condição para pancadas isoladas de chuva com trovoadas. Não se descarta o risco para chuva intensa em curto espaço de tempo. Fique atento! Em caso de ocorrências, liguei 199 ou 193.</description>
+          <instruction>Evite permanecer em áreas sujeitas a alagamentos, margens de rios e ribeirões. Não se abrigue sob árvores ou estruturas metálicas, devido ao risco de descargas elétricas. Ao dirigir, reduza a velocidade e redobre a atenção, pois a visibilidade pode ficar prejudicada e as ruas podem alagar rapidamente. Se possível, permaneça em local seguro até a melhora das condições. Acompanhe as atualizações pelo site ou aplicativo AlertaBlu. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -44,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>PARANÁ/PR</areaDesc>
-            <polygon>-22.539,-52.048 -22.539,-52.046 -22.539,-52.042 -22.539,-52.035 -22.538,-52.034 -22.539,-52.033 -22.539,-52.032 -22.539,-52.032 -22.539,-52.029 -22.539,-52.028 -22.539,-52.027 -22.539,-52.025 -22.541,-52.012 -22.545,-52.002 -22.545,-52.002 -22.545,-52.0 -22.545,-51.998 -22.545,-51.998 -22.545,-51.997 -22.546,-51.996 -22.546,-51.996 -22.548,-51.993 -22.549,-51.992 -22.55,-51.991 -22.554,-51.981 -22.556,-51.977 -22.556,-51.975 -22.559,-51.97 -22.56,-51.969 -22.56,-51.968 -22.563,-51.96 -22.564,-51.955 -22.565,-51.952 -22.566,-51.947 -22.566,-51.943 -22.567,-51.94 -22.569,-51.937 -22.571,-51.934 -22.575,-51.93 -22.577,-51.928 -22.577,-51.927 -22.578,-51.926 -22.579,-51.925 -22.579,-51.924 -22.582,-51.92 -22.
+            <areaDesc>Blumenau/SC</areaDesc>
+            <polygon>-26.621,-49.113 -26.621,-49.113 -26.62,-49.112 -26.62,-49.112 -26.619,-49.112 -26.618,-49.112 -26.618,-49.112 -26.617,-49.113 -26.615,-49.113 -26.614,-49.114 -26.613,-49.114 -26.613,-49.114 -26.613,-49.115 -
