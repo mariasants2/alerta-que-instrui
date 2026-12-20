@@ -1,9 +1,16 @@
 {
- "atualizado": "2026-12-20T14:51:25+00:00",
+ "atualizado": "2026-12-20T19:07:42+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "19/12/2026",
+   "c": "chuva",
+   "v": "G1",
+   "t": "Alagamentos transformam ruas em rios em Piracicaba durante chuvas; veja pontos atingidos",
+   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQlhmZlpxNzlyR3J6S3VMUkxDd1c4WEE1Nzk4VFNTTVFmRmtqdEwxNF9qbXhJcWhIcVo2MVdXTE5IZ1lhd251WXpEbFpuLXVxWnNxUFdRTS1mQ3VjWEUyakEwU1otQ2FpMkpfY25qcFFVUGQ0dS1Vbld6dDBqQVYzUS03aGplZWpJVG4yM0FwSTZsblVkNVdfNTl0MzgxQkNrYWpOV1BuN0ROOFFZNWhtYUFoQ1RiZW9MWTlXY2toTjdHZUNqSld3N29ZemcwOEJxaEQyVDdnbXZKRUY0SnhIeEJyQ1lFN3ZZdVHSAfgBQVVfeXFMTUMtc3hFTEhJdktzQjN6M2VDMlQ3WVVPaDgzZ3g5ZG4wRHN4LTQ0NXpnUG4zcWJKTGJRVlFTYlJxMlFheTBUby1aZVk4YkpkdFk4a1gxbEVic2d1Tzg0cENDSlk3SU5McUVhUEdJbl83bk1sV2lETVB2bGZiRGJxWWNnZmVQNUthTjduclJETnlQUk91Vk5wVHF0bF9uS0E0LUNKUkgzRWFxalZJbDlSWFZHTVluVVhkMEJKYWlaVnMyMzlRMW41OV9BT05LaThRbWJTZW1CRllWaTdBUDh2UEM3VjRTWHZhbGdfX0JlclJlWGN6U1ZUdlI?oc=5"
+  },
   {
    "d": "19/12/2026",
    "c": "alerta",
@@ -52,13 +59,6 @@
    "v": "Agência Brasil",
    "t": "Defesa Civil alerta para temporais em Mogi, Piracicaba e Campinas",
    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdUl4NEFhME5XVnQyN2c5R0JyaDN5MGNObHVhUTlrMEliRDQyOFo0aEVrb3lqOS1zZy02Uy1kSVcwVVh6eDVwTU9MYVl5VEh5LTUtOXdUNFo2V0pobTdneTQ0V21SUzZnV1lpbzlfekJRMEd2eGRtTGk5YUc0OUxxRVNjVGsyNEJFS1d1YTIzNnVwSHJrbGpYby01clNnTUstT3Fqa2lDWXNDWENhdkhHRE1qVWR4RFNIcnBOVkNjeG92a1p2bEE?oc=5"
-  },
-  {
-   "d": "19/12/2026",
-   "c": "alerta",
-   "v": "UOL Notícias",
-   "t": "Após alagamentos, Defesa Civil de SP alerta para chuvas fortes",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaVFuMzVGRHVHUnNSc0hneVBYdlpSb1JUV1hOYUVIejVsYXRxOVY0aGxKTnl0MU45S0NsWGlqWS1CR0pYcXhfdVZtaDhyZVJtZjdSTzFLWklEbnA5aDR4dzQ3SmpOclRxMVEtWEtISFNFQmVHYXRHTHphMkhUYXdIcGMxOWM2WHREM0xWNzAxalEtdVkzbzZvZ1RNekFDSFlMZjViT1FpbWpOOWZra1dkWEF4UDh5TUROWVdHdWdra1JPVUNDRVJhdGNRczhCZFZzaEE?oc=5"
   }
  ]
 }

@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-20T14:50:30Z</updated>
-  <dc:date>2026-12-20T14:50:30Z</dc:date>
+  <updated>2026-12-20T19:03:48Z</updated>
+  <dc:date>2026-12-20T19:03:48Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>204984/2026</id>
-    <updated>2026-12-20T02:52:35Z</updated>
+    <id>204998/2026</id>
+    <updated>2026-12-20T08:04:39Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>204984/2026</identifier>
+        <identifier>204998/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-19T23:52:35-03:00</sent>
+        <sent>2026-12-20T05:04:39-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -25,15 +25,18 @@
           <category>Met</category>
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Immediate</urgency>
+          <urgency>Future</urgency>
           <severity>Moderate</severity>
-          <certainty>Observed</certainty>
-          <onset>2026-12-19T23:52:35-03:00</onset>
-          <expires>2026-12-20T01:55:00-03:00</expires>
-          <senderName>Defesa Civil Estadual De São Paulo</senderName>
-          <headline>Defesa Civil:23h52 Chuva isolada na regiao de Sao Joaquim da Barra e Guara. Tem raios. Atinge municipios vizinhos. Tenha cuidado.</headline>
-          <description>23h52 Chuva isolada na região de São Joaquim da Barra e Guará. Tem raios. Atinge municípios vizinhos. Tenha cuidado.</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <certainty>Possible</certainty>
+          <onset>2026-12-20T05:04:39-03:00</onset>
+          <expires>2026-12-21T00:00:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Paraná</senderName>
+          <headline>Defesa Civil:PR AVISO DE TEMPO - Tempestades irregulares neste dom 20/12. Fique atento a novos alertas e evite areas de risco. Ocorrencias, ligue 199/193.</headline>
+          <description>PR AVISO DE TEMPO - Tempestades irregulares neste dom 20/12. Fique atento a novos alertas e evite areas de risco. Ocorrencias, ligue 199/193.</description>
+          <instruction>Confira o aviso meteorológico vigente no site da Defesa Civil. -
+- https://www.defesacivil.pr.gov.br/ -
+- Entenda o significado das cores do alerta:
+- http://www.defesacivil.pr.gov.br/Pagina/Significado-das-cores-dos-alertas -</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,31 +44,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>SÃO PAULO/SP</areaDesc>
-            <polygon>-20.484,-48.186 -20.701,-47.945 -20.935,-48.055 -20.852,-47.628 -20.487,-47.588 -20.372,-47.805 -20.484,-48.186</polygon>
-          </area>
-        </info>
-      </alert>
-    </content>
-  </entry>
-  <entry>
-    <title>CHUVAS INTENSAS</title>
-    <author>
-      <name />
-    </author>
-    <id>204985/2026</id>
-    <updated>2026-12-20T02:54:39Z</updated>
-    <content type="text/xml">
-      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>204985/2026</identifier>
-        <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-19T23:54:39-03:00</sent>
-        <status>Actual</status>
-        <msgType>Alert</msgType>
-        <source>Defesa Civil</source>
-        <scope>Public</scope>
-        <info>
-          <language>pt-BR</language>
-          <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
-      
+            <areaDesc>PARANÁ/PR</areaDesc>
+            <polygon>-22.539,-52.048 -22.539,-52.046 -22.539,-52.042 -22.539,-52.035 -22.538,-52.034 -22.539,-52.033 -22.539,-52.032 -22.539,-52.032 -22.539,-52.029 -22.539,-52.028 -22.539,-52.027 -22.539,-52.025 -22.541,-52.012 -22.545,-52.002 -22.545,-52.002 -22.545,-52.0 -22.545,-51.998 -22.545,-51.998 -22.545,-51.997 -22.546,-51.996 -22.546,-51.996 -22.548,-51.993 -22.549,-51.992 -22.55,-51.991 -22.554,-51.981 -22.556,-51.977 -22.556,-51.975 -22.559,-51.97 -22.56,-51.969 -22.56,-51.968 -22.563,-51.96 -22.564,-51.955 -22.565,-51.952 -22.566,-51.947 -22.566,-51.943 -22.567,-51.94 -22.569,-51.937 -22.571,-51.934 -22.575,-51.93 -22.577,-51.928 -22.577,-51.927 -22.578,-51.926 -22.579,-51.925 -22.579,-51.924 -22.582,-51.92 -22.
