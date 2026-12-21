@@ -1,15 +1,36 @@
 {
- "atualizado": "2026-12-21T17:18:01+00:00",
+ "atualizado": "2026-12-21T23:41:42+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
   {
    "d": "21/12/2026",
+   "c": "alerta",
+   "v": "Band",
+   "t": "Verão em SP terá temporais, raios e rajadas de vento, alerta Defesa Civil",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmtaSmQ2UmJJS29JU0tVdl84ckNfWFpzNHN6a1NIUVduaFVvN29CamdWeWhhN0Q0NHFxVXRmbDUyQkNYVE9OdUVoeUtVYUt2SDRtN2tCcHQyc3dIQmVEd2U1RUZJNTNiYWdJMTRRNUZPYUd1YVY5TEhxVjBHNHk3TjMtSUJWQURWeDQyY0hPSjlKTEFmd0tpY1Q3YmpXT0tDcHRUTlVHMnRYNGM?oc=5"
+  },
+  {
+   "d": "21/12/2026",
+   "c": "chuva",
+   "v": "G1",
+   "t": "'Queria eu saber de tudo', afirma Tarcísio após dizer que não sabe como resolver enchentes em SP",
+   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM2hkOERwN1dqejJzb0pyRl9sc1k0RDZ0eGRacjN6ZXpvbjdrQlB5c0RLNGZwcVZEWUhFS2xjbnRjb2JpRFdEc1JEbjJjWDIzNk9CSHRXeDZ5LXNPVFdJN2hmSnZuQUUxcXlTSDEtUjNjUjcybVZ4aGxSSzlOZzZiQlpKcUJSbWFOUUhYSHFfdkM3cjJyck9GOVcwaFZOREQ4ZzdzNWdFSXZxQ3pINmhtSUJ1b1k2OFFEOTN6aS04cjhqb0hvSlgwa2N1eUplc2dJdFI2QVFEWVhMczJfeU02Q2RhdTl3Z1XSAfYBQVVfeXFMUDRINnhUV2IwbzRHTUx1OWVSTElYeG5wWkg0R0tQSVJabTdORDNLZmE4SGY3Z3ZZd0xHcTcxdzlscXpUVlIzd1J6TkVKZ2VfZ2VEM1hlVHR3N3NIRkNnVC1tc253THBNS0ZENGdMWmVsUU5MT1lwYUt3NG1ZZWxERUl4TUZpalhYYjZsX1ZPUDBTZ3ZXcHNyU0hlTkIzVExranJNeHFZd2JaOWF6REk5MVBQU1B4OHRfYU40OHdQR1BoUER5dXZPdHY2TGtCLXhVZVNVUnRGM0VUMVMxeXFxVzdhclp6aUt5QjBqWHJjcGk5LXkwY0pB?oc=5"
+  },
+  {
+   "d": "21/12/2026",
    "c": "calor",
    "v": "Band",
    "t": "Defesa Civil prevê verão mais quente e chuvoso que a média em São Paulo",
    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWXd2QWIyUVJtUkQ3VmxvZVlXa0NuM19iMlR6UjVfVmRVTWh1T3pRWVJ0eGd1eXRlbFBkUm9Wc3pWYnlsVHBrZEpuVWFZX29UNG1KN1FkcF9HUDJYRU1xc2hPMy1xdlgtcll0WjJmMDVCVDdlOWtEUjVNRkNsNndld3l3RDRmb3ZHNmVIT3VZeUZkQkdHX0V3cjJsRk50aVhlbHRvbEtNc3p3aWs?oc=5"
+  },
+  {
+   "d": "21/12/2026",
+   "c": "arvore",
+   "v": "band.com.br",
+   "t": "Temporal provoca destruição no Paraná e alagamentos em São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3dWX3dQcXdVVVBIU2E3VElTcjNKT2otWXdJMWgtQ1phaThpTDFWbEppQ1B1bUNpQW9LdWpSYm5TNWlwdUVYVGVCU0dtNHo0MHB0eGNtcTZsN3RXeEpqYlBQdC1oQkQ1ZjNGX2E4SGZBNDFKQm5tckpFNFdRS0JhbmxFUk94R2ZiVWhzakRaNUc1R2x0aXJNeWRsU0NycWhPMmJ0bGRnQQ?oc=5"
   },
   {
    "d": "19/12/2026",
@@ -38,27 +59,6 @@
    "v": "Estadão",
    "t": "SP volta a ficar em estado de atenção e Defesa Civil emite alerta severo",
    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY1RWelBtcmpseFNQVDlJejRNTjFQcGxUdXpfY2ZobjV3Z2E3VF9SWXFIVk9iOVdrNnBkTVdtYUNaVW1DV1FFUXM5UnQ1ZFIzaG52QTd4MUJDTzcybWE4U01VaVJXMjFhLVk2T25SazE3cm9IaFVPNVgxc3ltUXRRYXRsekFEb0JiVk1jRk5STDg2dk9HNnVNYkFzMGt1dDAya0ZfNVd3WHBwU2dIYTJIQnF0ckfSAboBQVVfeXFMT1JiWHgxOTk3Q19ZZ1VqazlZNGhIdllBdWRfMFdTTTRad1o1ZWVVNjdneXo2ZGZZdGZCTlkzNkRNM1ZGZlc3VndqaEhlUzYtS1p0cUZ4X0duZ1NRMVY2WDhNNDI4S2JOR0E0aUN3T0c1RWgzYlMzMkE0aDduN1NqcWItRVFhaFNiUGsxREFWLUowS1Bvbjg5SGJ6VGRkamg3NVZvWTRDZm1IN2x3UjltT3JrOWk4cmNyY0dn?oc=5"
-  },
-  {
-   "d": "19/12/2026",
-   "c": "alerta",
-   "v": "Band",
-   "t": "SP entra em estado de atenção para alagamentos; Defesa Civil emite alerta",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR0txRGdpYlBPMzByV0NlRW5PTWtKbVROWVJOZ2xBZUZHSTZLSnFPWU40ZWpHYkRiQ0QxMDN5QjhiTjRHbUhLTFhIUjZNa01QR1BQdGhrLUhzWGI5dFM3a253a1loS0JuNWdmTVhRM003Zk9LN1lrQlkwSThacWUybG5laGdISlhSMTMwbDlSMTVGaHE5MzIzNUlESU84Qk1IcUVQeW5GSlY?oc=5"
-  },
-  {
-   "d": "19/12/2026",
-   "c": "chuva",
-   "v": "Metrópoles",
-   "t": "SP: Capital entra em estado de atenção para alagamentos por causa da chuva",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNblhwanBYNm9GWWhzN1BhOHVOdDdUUWtlX2YyUDBuYVcxUTZLM0hMMGE4Q0NlSDIzamZkQ3pkYXZseF9Hb3Y0eDdHa2kwMWRkVHE1Qkl6TWZRaVhVbE9sMEdld3FuQ3dfWXU2QkVEcFluNE00eU1WT1J6Q1BPSG1ZRXVlNkJHLXk3SlJUcE5PY1ZjMVhGcXYxcElFdTRVRkYyTDFnbWxmVm0xRTBKOUE?oc=5"
-  },
-  {
-   "d": "19/12/2026",
-   "c": "alerta",
-   "v": "CNN Brasil",
-   "t": "Defesa Civil emite alerta para fortes chuvas em São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMnBaSjY3VHlQZXRleHhqcjNCczExNUFaMW5TbUJQR0VBUndZSEJmUG96YWQ3MlJzNUJSemdNcGJWNGViN29OUlRDTkZESFNUc2ZMZU84TjRwbVczalVKOENJU2VhbGNFekVKUUhYQ3JiM0Q3dk1vZDRIWnotVkFqdlZ2eEM3Qkdob1dFY1IzcFpoWXB4RWFiaTItdnIyZC04RHdUMUFGazREdFE?oc=5"
   }
  ]
 }

@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-21T17:15:33Z</updated>
-  <dc:date>2026-12-21T17:15:33Z</dc:date>
+  <updated>2026-12-21T23:36:53Z</updated>
+  <dc:date>2026-12-21T23:36:53Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>205182/2026</id>
-    <updated>2026-12-21T06:07:47Z</updated>
+    <id>205185/2026</id>
+    <updated>2026-12-21T12:22:59Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205182/2026</identifier>
+        <identifier>205185/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-21T03:07:47-03:00</sent>
+        <sent>2026-12-21T09:22:59-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -25,15 +25,21 @@
           <category>Met</category>
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Expected</urgency>
-          <severity>Moderate</severity>
-          <certainty>Possible</certainty>
-          <onset>2026-12-21T03:07:47-03:00</onset>
-          <expires>2026-12-21T07:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Amazonas</senderName>
-          <headline>Defesa Civil:ALERTA RISCO MODERADO: chuva intensa. Atencao para chuva intensa nas proximas horas. Siga as orientacoes da defesa civil local.</headline>
-          <description>Imagens de satélite mostram nebulosidade intensa próxima à região, com possibilidade de pancadas de chuva isolada,podendo ser mais fortes em alguns pontos. Há chance de raios e rajadas de vento associadas às áreas de maior instabilidade.As condições podem se alterar rapidamente, por isso é importante acompanhar as atualizações</description>
-          <instruction>Siga as orientações da defesa civil local. Se houver vendaval ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
+          <urgency>Immediate</urgency>
+          <severity>Minor</severity>
+          <certainty>Unlikely</certainty>
+          <onset>2026-12-21T09:22:59-03:00</onset>
+          <expires>2026-12-21T12:00:00-03:00</expires>
+          <senderName>Defesa Civil de Mesquita (RJ)</senderName>
+          <headline>Defesa Civil:Mesquita(21/12 9:25):retorno para estagio de VIGILANCIA. Sem previsao de chuva nas proximas horas. Fiquem atento aos alertas. Emerg.:199</headline>
+          <description>Atenção moradores de Mesquita.
+Retorno para Estágio de VIGILÂNCIA na cidade de Mesquita as 09h25min desta segunda-feira (21/12/2026). Previsão pancadas isoladas de chuva nesta tarde. Fiquem atentos aos alertas da Defesa Civil. 
+Em casos de emergência, ligue (21)40421772 ou 199.</description>
+          <instruction>Os moradores de áreas de risco devem ficar atentos aos alertas da defesa civil;
+As pessoas que estiverem em locais seguros devem permanecer nestes locais;
+Evite transitar em áreas alagadas e próximas a córregos, canais e rios sujeitos a transbordamento;
+Em casos de ventos fortes e/ou chuvas com descargas atmosféricas, evite ficar próximo a árvores, redes de distribuição de energia elétrica, toldos, ou em áreas descampadas;
+Em casos de emergência, ligue 193 (Bombeiros) ou 199 (Defesa civil)</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +47,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>AMAZONAS/AM</areaDesc>
-            <polygon>-4.126,-70.631 -4.127,-70.64 -4.127,-70.653 -4.137,-70.655 -4.148,-70.654 -4.166,-70.655 -4.158,-70.663 -4.146,-70.665 -4.145,-70.675 -4.167,-70.672 -4.178,-70.674 -4.19,-70.676 -4.199,-70.681 -4.199,-70.686 -4.199,-70.692 -4.199,-70.692 -4.188,-70.7 -4.188,-70.71 -4.187,-70.719 -4.184,-70.729 -4.178,-70.737 -4.165,-70.748 -4.159,-70.759 -4.161,-70.767 -4.166,-70.775 -4.186,-70.791 -4.183,-70.808 -4.196,-70.812 -4.202,-70.825 -4.218,-70.83 -4.2
+            <areaDesc>Mesquita/RJ</areaDesc>
+            <polygon>-22.767,-43.42 -22.766,-43.42 -22.766,-43.421 -22.766,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.764,-43.422 -22.764,-43.422 -22.764,-43.422 -22.764,-43.422 -22.764,-43.422 -22.764,-43.422 -22.764,-43.423 -22.764,-
