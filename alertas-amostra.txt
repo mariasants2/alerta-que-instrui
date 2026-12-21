@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-21T01:27:13Z</updated>
-  <dc:date>2026-12-21T01:27:13Z</dc:date>
+  <updated>2026-12-21T07:47:26Z</updated>
+  <dc:date>2026-12-21T07:47:26Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>205009/2026</id>
-    <updated>2026-12-20T13:51:11Z</updated>
+    <id>205093/2026</id>
+    <updated>2026-12-20T19:47:05Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205009/2026</identifier>
+        <identifier>205093/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-20T10:51:11-03:00</sent>
+        <sent>2026-12-20T16:47:05-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -26,14 +26,14 @@
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Moderate</severity>
+          <severity>Extreme</severity>
           <certainty>Likely</certainty>
-          <onset>2026-12-20T10:51:11-03:00</onset>
-          <expires>2026-12-20T23:55:00-03:00</expires>
-          <senderName>Defesa Civil Nacional</senderName>
-          <headline>Defesa Civil:PROBABILIDADE de chuvas e rajadas de ventos intensosem sua regiao. Evite areas alagadas, acompanhe os alertas. PROTEJA-SE</headline>
-          <description>INMET publica aviso iniciando em: 20/12/2026 09:40. Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.</description>
-          <instruction>Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). Evite usar aparelhos eletrônicos ligados à tomada. Obtenha mais informações junto à Defesa Civil (telefone 3454-4037 / 98466-2342) e ao Corpo de Bombeiros (telefone 193).</instruction>
+          <onset>2026-12-20T16:47:05-03:00</onset>
+          <expires>2026-12-20T18:45:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Rio de Janeiro</senderName>
+          <headline>Defesa Civil:DCRJ ALERTA chuvas intensas com raios e rajadas de vento em Casimiro de Abreu. ABRIGUE-SE.</headline>
+          <description>Chuvas Intensas com raios e rajadas de vento em Casimiro de Abreu. A Defesa Civil Estadual, em conjunto com a Municipal, orienta a população a tomar medidas preventivas.</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Maracaju/MS</areaDesc>
-            <polygon>-21.041,-55.282 -21.039,-55.281 -21.036,-55.279 -21.029,-55.277 -21.022,-55.276 -21.021,-55.276 -21.016,-55.275 -21.014,-55.275 -21.008,-55.272 -21.006,-55.272 -21.006,-55.277 -21.011,-55.282 -21.014,-55.285 -21.018,-55.29 -21.019,-55.291 -21.02,-55.292 -21.021,-55.293 -21.025,-55.296 -21.029,-55.298 -21.03,-55.299 -21.033,-55.3 -21.034,-55.301 -21.039,-55.303 -21.041,-55.305 -21.042,-55.307 -21.043,-55.309 -21.042,-55.31 -21.045,-55.314 -21.046,-55.317 -21.047,-55.32 -21.049,-55.324 
+            <areaDesc>Casimiro de Abreu/RJ</areaDesc>
+            <polygon>-22.358,-42.218 -22.355,-42.218 -22.355,-42.218 -22.353,-42.221 -22.353,-42.221 -22.353,-42.223 -22.352,-42.225 -22.352,-42.225 -22.352,-42.226 -22.352,-42.226 -22.353,-42.225 -22.354,-42.225 -22.355,-42.224 -22.356,-42.223 -22.356,-42.223 -22.357,-42.223 -22.357,-42.223 -22.357,-42.222 -22.358,-42.222 -22.358,-42.223 -22.359,-42.224 -22.359,-42.224 -22.359,-42.225 -22.358,-42.227 -22.359,-42.227 -22.359,-42.228 -22.36,-42.229 -22.36,-42.229 -22.36,-42.231 -22.359,-42.232 -22.36,-42.235 -22.36,-42.236 -22.361,-42.237 -22.361,-42.238 -22.361,-42.238 -22.361,-42.24 -22.361,-42.24 -22.361,-42.241 -22.363,-42.242 -22.363,-42.243 -22.364,-42.245 -22.364,-42.246 -22.365,-42.247 -22.364,-42.248 -22.364,-42.249 -22.364,-42.249 -22.364,-42.25 -22.364,-42.25 -22.366,-42.251 -22.367,-42.251 -22.367,-42.251 -22.367,-42.252 -22.3
