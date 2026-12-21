@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-20T22:17:36Z</updated>
-  <dc:date>2026-12-20T22:17:36Z</dc:date>
+  <updated>2026-12-21T01:27:13Z</updated>
+  <dc:date>2026-12-21T01:27:13Z</dc:date>
   <entry>
-    <title>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</title>
+    <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>205004/2026</id>
-    <updated>2026-12-20T10:55:48Z</updated>
+    <id>205009/2026</id>
+    <updated>2026-12-20T13:51:11Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205004/2026</identifier>
+        <identifier>205009/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-20T07:55:48-03:00</sent>
+        <sent>2026-12-20T10:51:11-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</event>
+          <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Future</urgency>
+          <urgency>Expected</urgency>
           <severity>Moderate</severity>
-          <certainty>Possible</certainty>
-          <onset>2026-12-20T07:55:48-03:00</onset>
-          <expires>2026-12-20T21:00:00-03:00</expires>
-          <senderName>Defesa Civil de Blumenau (SC)</senderName>
-          <headline>Defesa Civil:ALERTABLU-ATENCAO:Pancadas isoladas de chuva c/ trovoadas e RISCO DE CHUVA INTENSA a partir da tarde (20) em Blumenau. Fique atento! Emerg 199/193</headline>
-          <description>ALERTABLU INFORMA - A partir da tarde deste domingo (20/12), a atuação de áreas alongadas de baixa pressão juntamente com o calor e a alta umidade favorecem a condição para pancadas isoladas de chuva com trovoadas. Não se descarta o risco para chuva intensa em curto espaço de tempo. Fique atento! Em caso de ocorrências, liguei 199 ou 193.</description>
-          <instruction>Evite permanecer em áreas sujeitas a alagamentos, margens de rios e ribeirões. Não se abrigue sob árvores ou estruturas metálicas, devido ao risco de descargas elétricas. Ao dirigir, reduza a velocidade e redobre a atenção, pois a visibilidade pode ficar prejudicada e as ruas podem alagar rapidamente. Se possível, permaneça em local seguro até a melhora das condições. Acompanhe as atualizações pelo site ou aplicativo AlertaBlu. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <certainty>Likely</certainty>
+          <onset>2026-12-20T10:51:11-03:00</onset>
+          <expires>2026-12-20T23:55:00-03:00</expires>
+          <senderName>Defesa Civil Nacional</senderName>
+          <headline>Defesa Civil:PROBABILIDADE de chuvas e rajadas de ventos intensosem sua regiao. Evite areas alagadas, acompanhe os alertas. PROTEJA-SE</headline>
+          <description>INMET publica aviso iniciando em: 20/12/2026 09:40. Chuva entre 20 e 30 mm/h ou até 50 mm/dia, ventos intensos (40-60 km/h), e queda de granizo. Baixo risco de corte de energia elétrica, estragos em plantações, queda de galhos de árvores e de alagamentos.</description>
+          <instruction>Em caso de rajadas de vento: (não se abrigue debaixo de árvores, pois há leve risco de queda e descargas elétricas e não estacione veículos próximos a torres de transmissão e placas de propaganda). Evite usar aparelhos eletrônicos ligados à tomada. Obtenha mais informações junto à Defesa Civil (telefone 3454-4037 / 98466-2342) e ao Corpo de Bombeiros (telefone 193).</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Blumenau/SC</areaDesc>
-            <polygon>-26.621,-49.113 -26.621,-49.113 -26.62,-49.112 -26.62,-49.112 -26.619,-49.112 -26.618,-49.112 -26.618,-49.112 -26.617,-49.113 -26.615,-49.113 -26.614,-49.114 -26.613,-49.114 -26.613,-49.114 -26.613,-49.115 -
+            <areaDesc>Maracaju/MS</areaDesc>
+            <polygon>-21.041,-55.282 -21.039,-55.281 -21.036,-55.279 -21.029,-55.277 -21.022,-55.276 -21.021,-55.276 -21.016,-55.275 -21.014,-55.275 -21.008,-55.272 -21.006,-55.272 -21.006,-55.277 -21.011,-55.282 -21.014,-55.285 -21.018,-55.29 -21.019,-55.291 -21.02,-55.292 -21.021,-55.293 -21.025,-55.296 -21.029,-55.298 -21.03,-55.299 -21.033,-55.3 -21.034,-55.301 -21.039,-55.303 -21.041,-55.305 -21.042,-55.307 -21.043,-55.309 -21.042,-55.31 -21.045,-55.314 -21.046,-55.317 -21.047,-55.32 -21.049,-55.324 
