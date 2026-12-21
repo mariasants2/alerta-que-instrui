@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-21T07:47:26Z</updated>
-  <dc:date>2026-12-21T07:47:26Z</dc:date>
+  <updated>2026-12-21T17:15:33Z</updated>
+  <dc:date>2026-12-21T17:15:33Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>205093/2026</id>
-    <updated>2026-12-20T19:47:05Z</updated>
+    <id>205182/2026</id>
+    <updated>2026-12-21T06:07:47Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205093/2026</identifier>
+        <identifier>205182/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-20T16:47:05-03:00</sent>
+        <sent>2026-12-21T03:07:47-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -26,14 +26,14 @@
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Extreme</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-12-20T16:47:05-03:00</onset>
-          <expires>2026-12-20T18:45:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Rio de Janeiro</senderName>
-          <headline>Defesa Civil:DCRJ ALERTA chuvas intensas com raios e rajadas de vento em Casimiro de Abreu. ABRIGUE-SE.</headline>
-          <description>Chuvas Intensas com raios e rajadas de vento em Casimiro de Abreu. A Defesa Civil Estadual, em conjunto com a Municipal, orienta a população a tomar medidas preventivas.</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <severity>Moderate</severity>
+          <certainty>Possible</certainty>
+          <onset>2026-12-21T03:07:47-03:00</onset>
+          <expires>2026-12-21T07:00:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Amazonas</senderName>
+          <headline>Defesa Civil:ALERTA RISCO MODERADO: chuva intensa. Atencao para chuva intensa nas proximas horas. Siga as orientacoes da defesa civil local.</headline>
+          <description>Imagens de satélite mostram nebulosidade intensa próxima à região, com possibilidade de pancadas de chuva isolada,podendo ser mais fortes em alguns pontos. Há chance de raios e rajadas de vento associadas às áreas de maior instabilidade.As condições podem se alterar rapidamente, por isso é importante acompanhar as atualizações</description>
+          <instruction>Siga as orientações da defesa civil local. Se houver vendaval ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Casimiro de Abreu/RJ</areaDesc>
-            <polygon>-22.358,-42.218 -22.355,-42.218 -22.355,-42.218 -22.353,-42.221 -22.353,-42.221 -22.353,-42.223 -22.352,-42.225 -22.352,-42.225 -22.352,-42.226 -22.352,-42.226 -22.353,-42.225 -22.354,-42.225 -22.355,-42.224 -22.356,-42.223 -22.356,-42.223 -22.357,-42.223 -22.357,-42.223 -22.357,-42.222 -22.358,-42.222 -22.358,-42.223 -22.359,-42.224 -22.359,-42.224 -22.359,-42.225 -22.358,-42.227 -22.359,-42.227 -22.359,-42.228 -22.36,-42.229 -22.36,-42.229 -22.36,-42.231 -22.359,-42.232 -22.36,-42.235 -22.36,-42.236 -22.361,-42.237 -22.361,-42.238 -22.361,-42.238 -22.361,-42.24 -22.361,-42.24 -22.361,-42.241 -22.363,-42.242 -22.363,-42.243 -22.364,-42.245 -22.364,-42.246 -22.365,-42.247 -22.364,-42.248 -22.364,-42.249 -22.364,-42.249 -22.364,-42.25 -22.364,-42.25 -22.366,-42.251 -22.367,-42.251 -22.367,-42.251 -22.367,-42.252 -22.3
+            <areaDesc>AMAZONAS/AM</areaDesc>
+            <polygon>-4.126,-70.631 -4.127,-70.64 -4.127,-70.653 -4.137,-70.655 -4.148,-70.654 -4.166,-70.655 -4.158,-70.663 -4.146,-70.665 -4.145,-70.675 -4.167,-70.672 -4.178,-70.674 -4.19,-70.676 -4.199,-70.681 -4.199,-70.686 -4.199,-70.692 -4.199,-70.692 -4.188,-70.7 -4.188,-70.71 -4.187,-70.719 -4.184,-70.729 -4.178,-70.737 -4.165,-70.748 -4.159,-70.759 -4.161,-70.767 -4.166,-70.775 -4.186,-70.791 -4.183,-70.808 -4.196,-70.812 -4.202,-70.825 -4.218,-70.83 -4.2
