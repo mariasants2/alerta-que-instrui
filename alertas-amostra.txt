@@ -2,44 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-21T23:36:53Z</updated>
-  <dc:date>2026-12-21T23:36:53Z</dc:date>
+  <updated>2026-12-22T04:18:07Z</updated>
+  <dc:date>2026-12-22T04:18:07Z</dc:date>
   <entry>
-    <title>CHUVAS INTENSAS</title>
+    <title>INCÊNDIO FLORESTAL - INCÊNDIOS EM ÁREAS NÃO PROTEGIDAS, COM REFLEXOS NA QUALIDADE DO AR</title>
     <author>
       <name />
     </author>
-    <id>205185/2026</id>
-    <updated>2026-12-21T12:22:59Z</updated>
+    <id>205204/2026</id>
+    <updated>2026-12-21T16:34:35Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205185/2026</identifier>
+        <identifier>205204/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-21T09:22:59-03:00</sent>
+        <sent>2026-12-21T13:34:35-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
         <scope>Public</scope>
         <info>
           <language>pt-BR</language>
-          <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
+          <category>Fire</category>
+          <event>INCÊNDIO FLORESTAL - INCÊNDIOS EM ÁREAS NÃO PROTEGIDAS, COM REFLEXOS NA QUALIDADE DO AR</event>
           <responseType>Execute</responseType>
-          <urgency>Immediate</urgency>
-          <severity>Minor</severity>
-          <certainty>Unlikely</certainty>
-          <onset>2026-12-21T09:22:59-03:00</onset>
-          <expires>2026-12-21T12:00:00-03:00</expires>
-          <senderName>Defesa Civil de Mesquita (RJ)</senderName>
-          <headline>Defesa Civil:Mesquita(21/12 9:25):retorno para estagio de VIGILANCIA. Sem previsao de chuva nas proximas horas. Fiquem atento aos alertas. Emerg.:199</headline>
-          <description>Atenção moradores de Mesquita.
-Retorno para Estágio de VIGILÂNCIA na cidade de Mesquita as 09h25min desta segunda-feira (21/12/2026). Previsão pancadas isoladas de chuva nesta tarde. Fiquem atentos aos alertas da Defesa Civil. 
-Em casos de emergência, ligue (21)40421772 ou 199.</description>
-          <instruction>Os moradores de áreas de risco devem ficar atentos aos alertas da defesa civil;
-As pessoas que estiverem em locais seguros devem permanecer nestes locais;
-Evite transitar em áreas alagadas e próximas a córregos, canais e rios sujeitos a transbordamento;
-Em casos de ventos fortes e/ou chuvas com descargas atmosféricas, evite ficar próximo a árvores, redes de distribuição de energia elétrica, toldos, ou em áreas descampadas;
-Em casos de emergência, ligue 193 (Bombeiros) ou 199 (Defesa civil)</instruction>
+          <urgency>Expected</urgency>
+          <severity>Severe</severity>
+          <certainty>Likely</certainty>
+          <onset>2026-12-21T13:34:35-03:00</onset>
+          <expires>2026-12-22T10:00:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Amazonas</senderName>
+          <headline>Defesa Civil:ALERTA RISCO ALTO: Qualidade do Ar.  Evitar atividades e exercicios ao ar livre. Siga as orientacoes da defesa civil local.</headline>
+          <description>Na manhã do dia 21/12/26, os sensores de qualidade do ar localizados nos referido(s) município(s), registraram concentrações de material particulado fino (MP2,5) acima de 50 ¿g/m³ em 24h, qualificando o nível de qualidade do ar como RUIM. Nesse limiar, alguns membros do público em geral podem sofrer efeitos na saúde após 24 horas de exposição e grupos sensíveis podem sofrer efeitos mais sérios.</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Beba líquidos para proteger as vias aéreas. Evite trabalho pesado, atividades e exercícios ao ar livre. Umidifique o ambiente com umidificadores, bacias de água ou toalhas úmidas próximos à cama. O uso de máscaras do tipo ¿cirúrgica¿, pano, lenços ou bandanas podem reduzir a exposição às partículas grossas. Pessoas vulneráveis e doentes crônicos devem evitar exposição.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -47,5 +41,5 @@ Em casos de emergência, ligue 193 (Bombeiros) ou 199 (Defesa civil)</instructio
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Mesquita/RJ</areaDesc>
-            <polygon>-22.767,-43.42 -22.766,-43.42 -22.766,-43.421 -22.766,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.764,-43.422 -22.764,-43.422 -22.764,-43.422 -22.764,-43.422 -22.764,-43.422 -22.764,-43.422 -22.764,-43.423 -22.764,-
+            <areaDesc>AMAZONAS/AM</areaDesc>
+            <polygon>-2.589,-57.429 -2.604,-57.449 -2.604,-57.449 -2.604,-57.449 -2.605,-57.449 -2.605,-57.449 -2.606,-57.449 -2
