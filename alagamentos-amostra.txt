@@ -19,9 +19,21 @@ Dicas
 Sala de Imprensa
 Contato
 Alagamentos
-Não há registros de alagamentos para essa data.
+Zona Leste
+Aricanduva/ Vila Formosa
+1 pts.
+De 15:39 a
+AV REG FEIJO
+Sentido: AMBOS
+Referência: AV DR EDUARDO COTCHING
+Itaquera
+1 pts.
+De 15:24 a
+AV ITAQUERA
+Sentido: BAIRRO/CENTRO
+Referência: R CAMPINAS DO PIAUI
 Transitáveis = 0 pts
-Intransitáveis = 0 pts
+Intransitáveis = 2 pts
 }
 Ativos
 Transitáveis = 0 pts

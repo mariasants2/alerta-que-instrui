@@ -1,9 +1,51 @@
 {
- "atualizado": "2026-12-22T04:23:07+00:00",
+ "atualizado": "2026-12-22T19:08:02+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "22/12/2026",
+   "c": "calor",
+   "v": "CNN Brasil",
+   "t": "Tempestades após calor colocam São Paulo em atenção para alagamentos",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0Z0TjJYRW5PT0NlMUN0Q2c0RTJrejFiTUt6dnNfZ1FjbTRuN2F5SEhDdjc3WXFoeGxfU0xjSVI4Y2RaelVXMHc4Y25YLXJjODM1aV9XV0N0dWZManVjVm5hdmpEaG1fSkJEYl9kbmpqQVFDeVB4MlpUemZESXpqTmNXX2dvQTFWREZxUFdHcjlRaENTOE5taTgwT2tVQ1RCV1VCVlBWdnhrRkxOTnQzeW11TWc0SlJUZkE?oc=5"
+  },
+  {
+   "d": "22/12/2026",
+   "c": "alerta",
+   "v": "G1",
+   "t": "Defesa Civil emite alerta severo de chuva para São José, Caçapava e Taubaté após calor acima de 30°C",
+   "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPakVXc2R5Q1hBRVVacEZCTDZCU0hKMTdkWnVsdHlUX0VxVjNkWWRNY1lZSDd2R2xGa1U0Zlc4T0d2TW5FVHFYZ1dBaXpabDdZMGZ5WWtrbFdRQmF0TnFmeWdqdkd3MWFDZHd3Mi1nbDZFSGNkSFB6eG1xQm5Pc0VBYU1fNG1ibHRSZ1RKY2lmREk3S0NadENXd0JfeVRHOGVPYnZYX1NCVE5HU0hwNTFLZkF1Z09UR0RaU2pCR0JNa0kzRXBSaWpXSE13MVFoUzlLY1pGbHpXTWxCVDBRYVkzTDl0UnBiQmxfOHhfX3huY3hqMkRTdS12eHN1T2t0LUnSAY4CQVVfeXFMUGk3M0RiNW41bGRxSnRPQ2w2bVN5R2w0UFktTjktQkQzMUl5bXQ0MGVCMEtSamY0S1FDX3Y3dTVycTduOTl1Sm1MSkhhUmQyTWVCQnNCXzJLUndvYlpjM05vYkhfTVB6azhrc1ZFcllWT0lManpfdUg1VU01TDBEUE42TkxhbXRfNlpZNi05c3BDMjFuTlhIdnQ3MUFWX0oxcTBaeGRrNk5vQVZHejVKQ0VyQ3BHejk0ZFBrenI0aTB5UlNKVWVUODFjS2ZNbHE5UVRuWVhpWTBtMGNIS1JPRUtqTXBLbmtjTE5hNm9fMWtEeDgtbXNWdVVsOU8wQUYtS2M0SUFIam5vUWY4dU1B?oc=5"
+  },
+  {
+   "d": "22/12/2026",
+   "c": "calor",
+   "v": "G1",
+   "t": "Primeira onda de calor do verão na região de Ribeirão Preto começa na quarta-feira (23)",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNU1lpTkdITHhoa2xmVVZhT3BYemNMQk9ISU1YVkx5ZlIxVnhGcVR1ak1mYXFmVVlnUUV5RDJVNFJpaEREck5tRGhFdmJUSGRXbndFeVNycGZmZFBfRF9SaE1rWHVUdDBQMjZSQllGVG4zcXBSRk1zZHQ5MlE1R0tjQTVZdXQ1d2Y2c0wyNzF2eG9WYlVWbGxuWWtMQ0ZIR1ZiZ1hNUjRJa3loOFhReFk5azVCRVNoNFY3SGlCckw3MVRUZVV4ZlVMN1F3emNGR3FLeXBnb2dSWGl4QWZ0dER2ZzhDYlU3ZE1SQkRpS9IB-wFBVV95cUxQUmgzMnZmU2NyZUQ4RG9pZXpnbVhhZWQ5N1ZTWjEzdnh5dTYyYnNNTEZDMXBDbjZ6aUQ0Y2MtUXlXQTFsNENhVFNXMUUySjlCTl9MRGNQQTRlZHFBWFBHNmxQMDByZXhEZk9pQWd5M0pnLXk2Sm92RzFQb3p4elAydHJuQkJjSEVnRlFGbVNWVkFGZGlrX2N1MmZkVUM1TVNYT21PNC0yeE9RV0YzS3FlMnp2TzZMVmswWDZNbEZOYnJYUUxYMS0yMzdZQmJUR0FMTlhraDNuUG5Bd2JqQ0V0Q0lpcVlPWW1MNlFManZNRkg1ZFZhcG1ObHhBNA?oc=5"
+  },
+  {
+   "d": "22/12/2026",
+   "c": "alerta",
+   "v": "Agência Brasil",
+   "t": "Defesa Civil de São Paulo alerta para temporais em partes do estado",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUTRBazYxWmpwYmR1eExLc3pOVmJJQnAwWWJjcURhdWJEbmo5NXlRTUROdzBnQTk1UXRWblRaTHd4ZUFCOE1BR0s0anlFaFQ4OURkcF9CaDRISXFVZGdDenhSeTdfWG1qUHU4WlcyVkdSbGNnN1RKa0hEY2tTdm1EcG83aV9xN25hUzFkZTAtM3hDdy1xOUVNYVltRUlkQmtfZ0hlTnIxRTltUGZEQ3ZhaDFaZzdNNFpqYi05S3oza0VNU3N4TmI5Y1R3?oc=5"
+  },
+  {
+   "d": "22/12/2026",
+   "c": "alerta",
+   "v": "Estadão",
+   "t": "Defesa Civil de SP alerta para temporais e altas temperaturas no começo de verão",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOelE1eWdMMkFmem10YXB3WlQ1UE54a1pYTmJPS3ZtNmhFdXlQRU1oOUNIMWpCUWFGRHE2VWs2SHNIc01EX2Q2RVhObXFGQkg2ejUtWFFsMEFBTDhMbWw2M2JPZDFaajZrUkhWNTJIbmI3X19qVURhdWlnbm5WbWppeUxpOGF6QlFYa29lNjhBLUJNelNTSF9iS0daM003aER5Q1E5Y1JpQVZYX19ITmNnZVBnVWV5YUJUZnRSalllMNIBxAFBVV95cUxPWkRRcGtmMUpmYVNrY1ZWcThLNU55UHI3NXZfS1J1bVdHaEMtZTh5clc2aVlLVUJEMUx1UGxhMl94eGJHWlZpU2gzeVIzbUtqM19rOHMtakFOQXk0X050ZUVRMGE5N3RlNU0wTU1JcWVOSWNjVlF1R1lBeDNoR1lUN0d3S2V6Sk55SHpUT2lRWm8wVmdRUDhtTEhHNzNMYTFXNmcwQkMyMl95Vm40RnJXMFZLNHluWGFSSEJJMjB5aGQ1Wkwy?oc=5"
+  },
+  {
+   "d": "22/12/2026",
+   "c": "calor",
+   "v": "G1",
+   "t": "Onda de calor deve atingir todo o estado de São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWno5dDNhT2NnN3NNTTllZTROd0lpSmlFMmoxTng2bE5IdlQzTzdKY1IxTXlNYUh4UW5sUTNEY3pKbVRfT2RabWFpSVpQUnRjV1I3SmhLX2JEVjhMYnRDMmp5cFdTaDVjRGUyN091S0NNQzFsYi1JUHRkcDdJNHhQWEFfSVpMLUFrNHVSdzA5VERfaFlJX09SYlU5RnQ3WDltVUJ4ZEVlOTQtT2lnM2U1R0Q1b1hvMlR4YTNPaTdsV3Z5dEJMSnZQb1NBWERCN1FQN0NfaTVmZ0x0eGdEQVhfZWg1WW83UWPSAfYBQVVfeXFMUEhnR2hLU0tFck90a2xRa3NFMkF3N0Q0akJsa2hTVTBSWjNtSGJIRUVzRDMwS1RQeDZ3LVlzX1I0MXRTS3ozRjFQUE5RQk9QamZyRHp3TExSYV9kWnI3RXZlZUs3WGxxTzcwUVFwaklaN0xLLXJST1IxcUxfRkZCaExzQXprRzJSbEttTjZ0akozT1hyR0VfZldpc2p6b1FXYU9HQndZQU9JdThzbDlhNHdSbjB1WmNGaHgyRmgtMS1CT211TFpyOEozMzR1SjJXWG0zN0RCZU5pMlp1RHhzVTViU0FQSWZ0SUc1TFJ2SnY3dzhUazFn?oc=5"
+  },
   {
    "d": "22/12/2026",
    "c": "alerta",
@@ -17,49 +59,6 @@
    "v": "Climatempo",
    "t": "São Paulo poderá ter recorde de calor esta semana",
    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWTU2UG1YUlFkVTRqUDhfUkNjSXVkeGRfeHMzTDVzSkJRZWxaU3NlUHdHSnFfQ0stZ3VsX2lCOFNkNXhLUkhqdGQzcURDQk1IOEdIM3A3UTFWSE1XeERwOHJiZTd0UDRfSHdIbUxZemZ0Yk9jNGJoTU9Eejk3d2dFZHBaajdkX3VkaFY4UUFfYmRLblczeGVxMg?oc=5"
-  },
-  {
-   "d": "21/12/2026",
-   "c": "alerta",
-   "v": "Band",
-   "t": "Verão em SP terá temporais, raios e rajadas de vento, alerta Defesa Civil",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObmtaSmQ2UmJJS29JU0tVdl84ckNfWFpzNHN6a1NIUVduaFVvN29CamdWeWhhN0Q0NHFxVXRmbDUyQkNYVE9OdUVoeUtVYUt2SDRtN2tCcHQyc3dIQmVEd2U1RUZJNTNiYWdJMTRRNUZPYUd1YVY5TEhxVjBHNHk3TjMtSUJWQURWeDQyY0hPSjlKTEFmd0tpY1Q3YmpXT0tDcHRUTlVHMnRYNGM?oc=5"
-  },
-  {
-   "d": "21/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "'Queria eu saber de tudo', afirma Tarcísio após dizer que não sabe como resolver enchentes em SP",
-   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM2hkOERwN1dqejJzb0pyRl9sc1k0RDZ0eGRacjN6ZXpvbjdrQlB5c0RLNGZwcVZEWUhFS2xjbnRjb2JpRFdEc1JEbjJjWDIzNk9CSHRXeDZ5LXNPVFdJN2hmSnZuQUUxcXlTSDEtUjNjUjcybVZ4aGxSSzlOZzZiQlpKcUJSbWFOUUhYSHFfdkM3cjJyck9GOVcwaFZOREQ4ZzdzNWdFSXZxQ3pINmhtSUJ1b1k2OFFEOTN6aS04cjhqb0hvSlgwa2N1eUplc2dJdFI2QVFEWVhMczJfeU02Q2RhdTl3Z1XSAfYBQVVfeXFMUDRINnhUV2IwbzRHTUx1OWVSTElYeG5wWkg0R0tQSVJabTdORDNLZmE4SGY3Z3ZZd0xHcTcxdzlscXpUVlIzd1J6TkVKZ2VfZ2VEM1hlVHR3N3NIRkNnVC1tc253THBNS0ZENGdMWmVsUU5MT1lwYUt3NG1ZZWxERUl4TUZpalhYYjZsX1ZPUDBTZ3ZXcHNyU0hlTkIzVExranJNeHFZd2JaOWF6REk5MVBQU1B4OHRfYU40OHdQR1BoUER5dXZPdHY2TGtCLXhVZVNVUnRGM0VUMVMxeXFxVzdhclp6aUt5QjBqWHJjcGk5LXkwY0pB?oc=5"
-  },
-  {
-   "d": "21/12/2026",
-   "c": "calor",
-   "v": "Band",
-   "t": "Defesa Civil prevê verão mais quente e chuvoso que a média em São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWXd2QWIyUVJtUkQ3VmxvZVlXa0NuM19iMlR6UjVfVmRVTWh1T3pRWVJ0eGd1eXRlbFBkUm9Wc3pWYnlsVHBrZEpuVWFZX29UNG1KN1FkcF9HUDJYRU1xc2hPMy1xdlgtcll0WjJmMDVCVDdlOWtEUjVNRkNsNndld3l3RDRmb3ZHNmVIT3VZeUZkQkdHX0V3cjJsRk50aVhlbHRvbEtNc3p3aWs?oc=5"
-  },
-  {
-   "d": "21/12/2026",
-   "c": "arvore",
-   "v": "band.com.br",
-   "t": "Temporal provoca destruição no Paraná e alagamentos em São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT3dWX3dQcXdVVVBIU2E3VElTcjNKT2otWXdJMWgtQ1phaThpTDFWbEppQ1B1bUNpQW9LdWpSYm5TNWlwdUVYVGVCU0dtNHo0MHB0eGNtcTZsN3RXeEpqYlBQdC1oQkQ1ZjNGX2E4SGZBNDFKQm5tckpFNFdRS0JhbmxFUk94R2ZiVWhzakRaNUc1R2x0aXJNeWRsU0NycWhPMmJ0bGRnQQ?oc=5"
-  },
-  {
-   "d": "20/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "Após dias de alagamento, trecho de avenida é liberado em Mogi das Cruzes",
-   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmlDQXFudW84WkhkWXpWUGRXeHFLN1dlT29MTm93TUJtOFhQYjVvYTdqUll3aUhkc3lpNFlVangwaXhhSmdrWEpBSTZVQ0h3NThSeF9LME9xRFFmaUk5WnBac1FEbWphTm9qdHlIV3lBLTdUYjUweDZVZjViWkNqMG1JN1lnRWxGMWRCN1JvNklxNktQbmpYeDlpLTM5REJTYzlXX0lQVU9FRE84Wnp4YUhqSm8tbTBJaHJ4bXBDODFVNDdhdEJtUzFMdEtfaXRvOHcxNEhKeFB3eEHSAeoBQVVfeXFMTzJLd1JVWlFiZUhUS24tNkxUTVVLVFZQa0VaUWJleXNtaGZNZEp0WWd5bTF5SGx4MERxY2dseHZ1Yi1uN1lnU3VVRTdJNHc0b2pqZ0VKLTVPdnZGNENjSjNVYW9nMllQLWhSNzMzWFZNVVl0UFgtX1ZoTHdaLWU3a2lFUzFuNGNjQzFBb3FWU1NNaTIzS2xoSWpOLWg5ZWkxQzlsOWQ0M25HQW9sYm9MTHhjMFE2bEhtNGtWcF9Mbm52QV91NFJEUmY5R0JxVFNWQTFqSEhwZ0duY0RWNlAtYk1lV0xyLXJmdVFB?oc=5"
-  },
-  {
-   "d": "19/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "Alagamentos transformam ruas em rios em Piracicaba durante chuvas; veja pontos atingidos",
-   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQlhmZlpxNzlyR3J6S3VMUkxDd1c4WEE1Nzk4VFNTTVFmRmtqdEwxNF9qbXhJcWhIcVo2MVdXTE5IZ1lhd251WXpEbFpuLXVxWnNxUFdRTS1mQ3VjWEUyakEwU1otQ2FpMkpfY25qcFFVUGQ0dS1Vbld6dDBqQVYzUS03aGplZWpJVG4yM0FwSTZsblVkNVdfNTl0MzgxQkNrYWpOV1BuN0ROOFFZNWhtYUFoQ1RiZW9MWTlXY2toTjdHZUNqSld3N29ZemcwOEJxaEQyVDdnbXZKRUY0SnhIeEJyQ1lFN3ZZdVHSAfgBQVVfeXFMTUMtc3hFTEhJdktzQjN6M2VDMlQ3WVVPaDgzZ3g5ZG4wRHN4LTQ0NXpnUG4zcWJKTGJRVlFTYlJxMlFheTBUby1aZVk4YkpkdFk4a1gxbEVic2d1Tzg0cENDSlk3SU5McUVhUEdJbl83bk1sV2lETVB2bGZiRGJxWWNnZmVQNUthTjduclJETnlQUk91Vk5wVHF0bF9uS0E0LUNKUkgzRWFxalZJbDlSWFZHTVluVVhkMEJKYWlaVnMyMzlRMW41OV9BT05LaThRbWJTZW1CRllWaTdBUDh2UEM3VjRTWHZhbGdfX0JlclJlWGN6U1ZUdlI?oc=5"
   }
- ],
- "erro_ultima_tentativa": "HTTPError: HTTP Error 429: Too Many Requests"
+ ]
 }
