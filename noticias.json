@@ -1,64 +1,64 @@
 {
- "atualizado": "2026-12-22T19:08:02+00:00",
+ "atualizado": "2026-12-22T23:48:51+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
   {
    "d": "22/12/2026",
-   "c": "calor",
-   "v": "CNN Brasil",
-   "t": "Tempestades após calor colocam São Paulo em atenção para alagamentos",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ0Z0TjJYRW5PT0NlMUN0Q2c0RTJrejFiTUt6dnNfZ1FjbTRuN2F5SEhDdjc3WXFoeGxfU0xjSVI4Y2RaelVXMHc4Y25YLXJjODM1aV9XV0N0dWZManVjVm5hdmpEaG1fSkJEYl9kbmpqQVFDeVB4MlpUemZESXpqTmNXX2dvQTFWREZxUFdHcjlRaENTOE5taTgwT2tVQ1RCV1VCVlBWdnhrRkxOTnQzeW11TWc0SlJUZkE?oc=5"
-  },
-  {
-   "d": "22/12/2026",
-   "c": "alerta",
-   "v": "G1",
-   "t": "Defesa Civil emite alerta severo de chuva para São José, Caçapava e Taubaté após calor acima de 30°C",
-   "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPakVXc2R5Q1hBRVVacEZCTDZCU0hKMTdkWnVsdHlUX0VxVjNkWWRNY1lZSDd2R2xGa1U0Zlc4T0d2TW5FVHFYZ1dBaXpabDdZMGZ5WWtrbFdRQmF0TnFmeWdqdkd3MWFDZHd3Mi1nbDZFSGNkSFB6eG1xQm5Pc0VBYU1fNG1ibHRSZ1RKY2lmREk3S0NadENXd0JfeVRHOGVPYnZYX1NCVE5HU0hwNTFLZkF1Z09UR0RaU2pCR0JNa0kzRXBSaWpXSE13MVFoUzlLY1pGbHpXTWxCVDBRYVkzTDl0UnBiQmxfOHhfX3huY3hqMkRTdS12eHN1T2t0LUnSAY4CQVVfeXFMUGk3M0RiNW41bGRxSnRPQ2w2bVN5R2w0UFktTjktQkQzMUl5bXQ0MGVCMEtSamY0S1FDX3Y3dTVycTduOTl1Sm1MSkhhUmQyTWVCQnNCXzJLUndvYlpjM05vYkhfTVB6azhrc1ZFcllWT0lManpfdUg1VU01TDBEUE42TkxhbXRfNlpZNi05c3BDMjFuTlhIdnQ3MUFWX0oxcTBaeGRrNk5vQVZHejVKQ0VyQ3BHejk0ZFBrenI0aTB5UlNKVWVUODFjS2ZNbHE5UVRuWVhpWTBtMGNIS1JPRUtqTXBLbmtjTE5hNm9fMWtEeDgtbXNWdVVsOU8wQUYtS2M0SUFIam5vUWY4dU1B?oc=5"
+   "c": "arvore",
+   "v": "R7",
+   "t": "Temporal provoca alagamentos em São Paulo e moto precisa ser resgatada",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUUdsSWJhSlhjdUFmOVRKR3ZUS3hjLXgxSTE5TWxXaElPaklhRHZVUnYwMWFTXzc5Z3dBb2I5WWxKQ0xFeDhxcmhDR1dITEV1OFNFdDBEcDVyVnc4alBKNV9iblNaX1A3MzJSdFpVYXB4UzRVSFhnRDhZcldTZXBkSEw3YkFzbW5INGszUmtMcy1EUjlYbnZ4NEg5QVU1bEQzdTdZMXJIVklXVXBsOW0zWnFvWmN3TVBJM2VVQTFCd3RQSzlpOGFUWUdhTVA4Rko0Tnc?oc=5"
   },
   {
    "d": "22/12/2026",
    "c": "calor",
-   "v": "G1",
-   "t": "Primeira onda de calor do verão na região de Ribeirão Preto começa na quarta-feira (23)",
-   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNU1lpTkdITHhoa2xmVVZhT3BYemNMQk9ISU1YVkx5ZlIxVnhGcVR1ak1mYXFmVVlnUUV5RDJVNFJpaEREck5tRGhFdmJUSGRXbndFeVNycGZmZFBfRF9SaE1rWHVUdDBQMjZSQllGVG4zcXBSRk1zZHQ5MlE1R0tjQTVZdXQ1d2Y2c0wyNzF2eG9WYlVWbGxuWWtMQ0ZIR1ZiZ1hNUjRJa3loOFhReFk5azVCRVNoNFY3SGlCckw3MVRUZVV4ZlVMN1F3emNGR3FLeXBnb2dSWGl4QWZ0dER2ZzhDYlU3ZE1SQkRpS9IB-wFBVV95cUxQUmgzMnZmU2NyZUQ4RG9pZXpnbVhhZWQ5N1ZTWjEzdnh5dTYyYnNNTEZDMXBDbjZ6aUQ0Y2MtUXlXQTFsNENhVFNXMUUySjlCTl9MRGNQQTRlZHFBWFBHNmxQMDByZXhEZk9pQWd5M0pnLXk2Sm92RzFQb3p4elAydHJuQkJjSEVnRlFGbVNWVkFGZGlrX2N1MmZkVUM1TVNYT21PNC0yeE9RV0YzS3FlMnp2TzZMVmswWDZNbEZOYnJYUUxYMS0yMzdZQmJUR0FMTlhraDNuUG5Bd2JqQ0V0Q0lpcVlPWW1MNlFManZNRkg1ZFZhcG1ObHhBNA?oc=5"
+   "v": "Band",
+   "t": "Onda de calor leva termômetros a 40°C e SP tem dia mais quente do ano",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQVlIdGNGM3N4TWd3SmluVks4TGZub0ZLNUUxdUxZNkI5SlZIN182QU5OZ3hwRDlXZWtuOW5MM1RPcGZmSzRtYndfV3RiZlZmbzNGUzgwWUZqcVJrdTFHQldtSGNzd3N0d09rRVVGT2RoU0RoMUlPcDNMLWpoZGFaSXllUlRXb1h4Vy03TnhSWHpDckNyeVZWUEROZE1jRnVKbGNoNmw5alQ3OWV0?oc=5"
   },
   {
    "d": "22/12/2026",
-   "c": "alerta",
-   "v": "Agência Brasil",
-   "t": "Defesa Civil de São Paulo alerta para temporais em partes do estado",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUTRBazYxWmpwYmR1eExLc3pOVmJJQnAwWWJjcURhdWJEbmo5NXlRTUROdzBnQTk1UXRWblRaTHd4ZUFCOE1BR0s0anlFaFQ4OURkcF9CaDRISXFVZGdDenhSeTdfWG1qUHU4WlcyVkdSbGNnN1RKa0hEY2tTdm1EcG83aV9xN25hUzFkZTAtM3hDdy1xOUVNYVltRUlkQmtfZ0hlTnIxRTltUGZEQ3ZhaDFaZzdNNFpqYi05S3oza0VNU3N4TmI5Y1R3?oc=5"
+   "c": "arvore",
+   "v": "UOL",
+   "t": "Após atingir 34,9°C, São Paulo tem temporal com alagamentos e quedas de árvores",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSXNKNHBtZDRUczlWUFpIMllKWXdKMnJkTU5URXBaVF8zcGptd2dsdE5WNVhNUFlxV0tqeVJyVW5uSXRsU1BYb2s2ZGJfb1BLcWVqOERNRWNRZFN0d29DSTduczJVY2ZVRHd4VHVUckhhWW8yUGl1S01kaGRWa3MxeU5xWFlHQlplNnE4QnJfNm9RUk9Wek5tcW1LbVNxR2taT2tURl82REM4Z2s?oc=5"
   },
   {
    "d": "22/12/2026",
-   "c": "alerta",
-   "v": "Estadão",
-   "t": "Defesa Civil de SP alerta para temporais e altas temperaturas no começo de verão",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOelE1eWdMMkFmem10YXB3WlQ1UE54a1pYTmJPS3ZtNmhFdXlQRU1oOUNIMWpCUWFGRHE2VWs2SHNIc01EX2Q2RVhObXFGQkg2ejUtWFFsMEFBTDhMbWw2M2JPZDFaajZrUkhWNTJIbmI3X19qVURhdWlnbm5WbWppeUxpOGF6QlFYa29lNjhBLUJNelNTSF9iS0daM003aER5Q1E5Y1JpQVZYX19ITmNnZVBnVWV5YUJUZnRSalllMNIBxAFBVV95cUxPWkRRcGtmMUpmYVNrY1ZWcThLNU55UHI3NXZfS1J1bVdHaEMtZTh5clc2aVlLVUJEMUx1UGxhMl94eGJHWlZpU2gzeVIzbUtqM19rOHMtakFOQXk0X050ZUVRMGE5N3RlNU0wTU1JcWVOSWNjVlF1R1lBeDNoR1lUN0d3S2V6Sk55SHpUT2lRWm8wVmdRUDhtTEhHNzNMYTFXNmcwQkMyMl95Vm40RnJXMFZLNHluWGFSSEJJMjB5aGQ1Wkwy?oc=5"
+   "c": "arvore",
+   "v": "band.com.br",
+   "t": "Temporal derruba árvores e provoca alagamentos em São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeVpMd2hmVm5WdTM3TzdLSnZldzZpTDJnSjRSR2RGRGlaRWNqTXlrZEw5MEpoQVBLeExsOVU4R3IyTXJpUmZWQlZaWTRwb2Z1VGlncGtFbG1OVWhzamt5ZGEwTFpZajY5NG5XdHU0eHIyYkVmRENCa09oUjhDZThDcm5zMjhfRDVnVVladnFnd3p2cElRSGtraW5lSHRod1Fj?oc=5"
   },
   {
    "d": "22/12/2026",
    "c": "calor",
-   "v": "G1",
-   "t": "Onda de calor deve atingir todo o estado de São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQWno5dDNhT2NnN3NNTTllZTROd0lpSmlFMmoxTng2bE5IdlQzTzdKY1IxTXlNYUh4UW5sUTNEY3pKbVRfT2RabWFpSVpQUnRjV1I3SmhLX2JEVjhMYnRDMmp5cFdTaDVjRGUyN091S0NNQzFsYi1JUHRkcDdJNHhQWEFfSVpMLUFrNHVSdzA5VERfaFlJX09SYlU5RnQ3WDltVUJ4ZEVlOTQtT2lnM2U1R0Q1b1hvMlR4YTNPaTdsV3Z5dEJMSnZQb1NBWERCN1FQN0NfaTVmZ0x0eGdEQVhfZWg1WW83UWPSAfYBQVVfeXFMUEhnR2hLU0tFck90a2xRa3NFMkF3N0Q0akJsa2hTVTBSWjNtSGJIRUVzRDMwS1RQeDZ3LVlzX1I0MXRTS3ozRjFQUE5RQk9QamZyRHp3TExSYV9kWnI3RXZlZUs3WGxxTzcwUVFwaklaN0xLLXJST1IxcUxfRkZCaExzQXprRzJSbEttTjZ0akozT1hyR0VfZldpc2p6b1FXYU9HQndZQU9JdThzbDlhNHdSbjB1WmNGaHgyRmgtMS1CT211TFpyOEozMzR1SjJXWG0zN0RCZU5pMlp1RHhzVTViU0FQSWZ0SUc1TFJ2SnY3dzhUazFn?oc=5"
+   "v": "CBN",
+   "t": "São Paulo tem alagamentos e queda de energia após recorde de calor",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU0QwQUc1WGZuN0ZETl9XcVh4NGZkS0Nwc3ZldFJEenhNc0VUNkE2QzVESWlodUIwMWhpdnFPekg3ZzYyTUtaTVlUSE9RMFFDVHozdV9CdGRLRDVxSlp2UHhWOF80REhZYlByNjd3N0U4QWtKY0hUQ00zNDFBOUE3c01SOXhTTG50aHdtRlFKMzFzaVV3aDluZW9aTW0xX3czZWc3RTFJM0xMaVBrSU5YbHM5SFptMUgxMGVWX1JaTGwtSEtfYXdJ?oc=5"
   },
   {
    "d": "22/12/2026",
-   "c": "alerta",
+   "c": "calor",
+   "v": "SBT News",
+   "t": "SP registra dia mais quente do ano com 34,9°C e é atingida por temporal",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTGxOX0ZLb21hZWpNN0gtTEZSU0hBdk1oRVNzYVY4WVRxYUVCbWt6UFFPd2tfMXZCZVdmcGJaY2lRUm9yN0JvLWVhNWdqNVdqWjBtcjQzaVVqSjJUUVJYT3pCaTVpMENiRmZEYVVaQ2dxN21kcFF3WExIVGJOUXo0ekJaZTNDekF4aF9NbUhyRDdwMmZEdndaQS1BNjBrckZDZFlyRUJZNWhhbzZ1VFNZVlJERQ?oc=5"
+  },
+  {
+   "d": "22/12/2026",
+   "c": "calor",
    "v": "UOL Notícias",
-   "t": "Defesa Civil emite alerta para temporais nos primeiros dias de verão em SP",
-   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNWmxSOHNRcDZVdzZVN05LZGZkVTVFbXQ1dHpYVnI1TWV6bE00YzRLejJYbUd0RS1wU2xtTmk1b3ZLd19VWnJYQjJ1T3BmS3F6SFRMTlJWcENDQjdRT2YwVVc4a3B6Y1N2VVNTRnQ1c19VRFB0cTV2eVlyRlp1aHBCcHhZU2tEbC11azBZWGZweUMxa0N3Y0U3MHRuUlkzdi16dF9KN1J2TUlBV3RhU2VJcEhxRldEeHV0amUzb1dHdGMtUkY3Q096cktSYVJISFo4YXdiWDlGV2JSNHAyanc?oc=5"
+   "t": "Com onda de calor, regiões de SP podem bater quase 40ºC nesta semana",
+   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcGJadjlSWGs2TUp5Vno3Qmlfd3hRT3AtaGIzLW16LTgydnBGdkxSOW1oOEZXNjNsODRlNWJsOXYycm10RUswTE9taFRKcXNUUm5rZjVXT0FsNkxGRzF4a3pRSHc0TW1VdGJzRHFLdVY1UWpuM0hGUjB6X1FXM0ljT19qbE14REV2NU1RazJUQVZ6elpsRElpWnF3NnQxQ0FRVDRDZlR0YTJvNlRSRjlDd2hwVENvMVRpMW52MGZXRFJDYWZCVm1IWjQzbmRWcjBXNl9J?oc=5"
   },
   {
-   "d": "21/12/2026",
+   "d": "22/12/2026",
    "c": "calor",
-   "v": "Climatempo",
-   "t": "São Paulo poderá ter recorde de calor esta semana",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWTU2UG1YUlFkVTRqUDhfUkNjSXVkeGRfeHMzTDVzSkJRZWxaU3NlUHdHSnFfQ0stZ3VsX2lCOFNkNXhLUkhqdGQzcURDQk1IOEdIM3A3UTFWSE1XeERwOHJiZTd0UDRfSHdIbUxZemZ0Yk9jNGJoTU9Eejk3d2dFZHBaajdkX3VkaFY4UUFfYmRLblczeGVxMg?oc=5"
+   "v": "Terra",
+   "t": "Cidade de São Paulo registra 35,5°C e bate recorde de calor do ano",
+   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOem1XQ3JhYlpXMTFvNF9zekdLWHhaTnBwRWZjclNKbzBqd0dTXzR6enJqU0MyM1pmMEdsbkhNY3dQZWt2OEZPeGNMZU1UQXQ3a0kyNXVSLTd1QzZqYS1pNDM5VUg5ZWJVTUo1Smp1X0psR2ZvSFAtalRlcmJOYjJwTlhfMXZFd3MtaXhjVWVTdW9OVmtVRWdZT2M1NHpYeWhJbnlMMUMwbUFVd2ZIQ0swV2thQ0dYcXNiVU5yMmptMGo5ZXc4aFI0b0EtYm82VGsxb0RxdU16T2lEUk51NzRhUUh4NzhNbml4aEZfaHdhazE?oc=5"
   }
  ]
 }

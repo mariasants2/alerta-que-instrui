@@ -19,25 +19,110 @@ Dicas
 Sala de Imprensa
 Contato
 Alagamentos
+Centro
+Sé
+3 pts.
+De 16:54 a 17:54
+R TEIXEIRA LEITE
+Sentido: AMBOS
+Referência: R S PAULO (LIBERDADE)
+De 16:54 a 17:31
+R DA CONSOLACAO
+Sentido: BAIRRO/CENTRO
+Referência: PC FRANKLIN ROOSEVELT
+De 17:51 a 18:50
+PC NINA RODRIGUES
+Sentido: AMBOS
+Referência: R S PAULO (LIBERDADE)
+Zona Oeste
+Butantã
+1 pts.
+De 18:11 a 19:25
+AV JULES RIMET
+Sentido: UNICO
+Referência: 455
+Lapa
+1 pts.
+De 17:16 a 18:51
+AV POMPEIA
+Sentido: POMPEIA/MARGINAL
+Referência: R PALESTRA ITALIA
+Pinheiros
+2 pts.
+De 16:48 a 18:44
+AV DRA RUTH CARDOSO
+Sentido: INTERLAGOS/CASTELO
+Referência: R SUMIDOURO
+De 17:31 a 17:44
+TN DIRCE CAMARGO
+Sentido: BAIRRO/CENTRO
+Referência: MEIO DO MESMO
 Zona Leste
 Aricanduva/ Vila Formosa
-1 pts.
-De 15:39 a
+6 pts.
+De 15:39 a 18:46
 AV REG FEIJO
 Sentido: AMBOS
 Referência: AV DR EDUARDO COTCHING
+De 16:38 a 18:47
+AV ARICANDUVA
+Sentido: MARGINAL/ITAQUERA
+Referência: ALTURA DO N. 5200
+De 17:06 a 18:51
+AV ARICANDUVA
+Sentido: CENTRO/BAIRRO
+Referência: AV GOV ADHEMAR PEREIRA DE BARROS
+De 17:20 a 17:52
+AV ARICANDUVA
+Sentido: ITAQUERA/MARGINAL
+Referência: AV ITAQUERA
+De 17:32 a 18:46
+AV ARICANDUVA
+Sentido: MARGINAL/ITAQUERA
+Referência: AV DALILA
+De 17:34 a 18:45
+AV ARICANDUVA
+Sentido: MARGINAL/ITAQUERA
+Referência: R MANILHA
 Itaquera
 1 pts.
-De 15:24 a
+De 15:24 a 16:22
 AV ITAQUERA
 Sentido: BAIRRO/CENTRO
 Referência: R CAMPINAS DO PIAUI
-Transitáveis = 0 pts
-Intransitáveis = 2 pts
-}
-Ativos
+Mooca
+1 pts.
+De 17:26 a 18:43
+PC CIRO PONTES
+Sentido: UNICO
+Referência: R BRESSER
+Zona Sudeste
+Ipiranga
+1 pts.
+De 16:45 a 17:32
+R PRES BATISTA PEREIRA
+Sentido: UNICO
+Referência: AV DO ESTADO
+Vila Mariana
+3 pts.
+De 17:00 a 17:23
+AV PROF ASCENDINO REIS
+Sentido: CENTRO/BAIRRO
+Referência: PC JUCA MULATO
+De 17:14 a 17:51
+AV VINTE E TRES DE MAIO
+Sentido: SANTANA/AEROPORTO
+Referência: VD GAL EUCLIDES DE FIGUEIREDO
+De 17:36 a 18:43
+AV ANTONIO J. DE MOURA ANDRADE
+Sentido: IBIRAPUERA/MARGINAL
+Referência: R CANDIDO DO NASCIMENTO
 Transitáveis = 0 pts
 Intransitáveis = 0 pts
+}
+Ativos
+Transitáveis = 5 pts
+Intransitáveis = 14 pts
 }
 Inativos
 Entenda a classificação dos pontos de alagamento.
