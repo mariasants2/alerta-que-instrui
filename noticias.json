@@ -1,9 +1,30 @@
 {
- "atualizado": "2026-12-23T03:42:22+00:00",
+ "atualizado": "2026-12-23T10:59:02+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "23/12/2026",
+   "c": "alerta",
+   "v": "G1",
+   "t": "Campinas pode ter máximas de 34ºC até sexta em meio a alerta de onda de calor; veja a previsão",
+   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWGl2NXNQWjZFdnV6S3VLeUZBM3hWb2VBM01iSlkwVG9wTVNSakprMEQwYzdQSmZ1cTg0ODhfaGktcVgyUnl0cFp5clZ2Z3ZQQ0stNGZqR25vV3BaY1dQb0tuUUNnMlpLVjBRWnpXM0lvak9YVHVrSWdWbF9uQ0lXMVNZejdQSmJpMnB2ZzE3SVF3bDE3LU5CUVY1SHQzN21sMU5mVHppcnI3V05rOXNsRWw4ZTc3TjUzRUl0Z210OWtPRzNPTzctS3AtUVExLTBJZDJPZi1HRmRJRkxDZkxxMUVWejFmbnpnZ3kwYWlTWdIB_gFBVV95cUxNMjlCbm1zN0FJUnRvaWZQemRreHUtWVJ1ZUdVYk1SOE9jX3ZTa0dZMGJfYXhtMmI1cTFHc1NIMGc4OFU5SFVCSU94NVh1enZtUlMyWms1dVFaSVdaTkVuTllPSlBTZlZKaUFFRFJnaDM1bW1zRFhXVTl3TElneUtrMExPU1BPM21RbnA1eFBURkt0TGpERWdrMS13cnh6dFkzYVBsd08zMEpYNkNaTTJ0ajdmOVZBQ29abVRSUUxyWUNHbVBGb3NoZWR6TTdqeUhYY1hTM2dSbXc3TkJUY0s2TlhaLVpNWVBTRXp4NHZsQVVneDdCbEEtZ1FfSmRCZw?oc=5"
+  },
+  {
+   "d": "23/12/2026",
+   "c": "chuva",
+   "v": "G1",
+   "t": "Prédio residencial desaba em Franco da Rocha, na Grande SP, após deslizamento de terra; família de 4 pessoas dormia no imóvel",
+   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcXJDa3U5YTYxZWNkTGRQSGp2UldvQkloSjhVQ3lZcV82RmdOTVM0OHJFa0JlYnR3d3Y2eklpSjNFVnBXTEJlbElLWGo3djlaNlYxOGhCUVV6eW45WkF4WXk1dU83a3JKVkhfcVp2U3gzSXMwbEJhTVMwM251X2hvNmhxc19rWmVJaW5aaFIzdC02LVE4YlQzbWNVSlFjS1RGZFZCcldpbThLeWtMeWFncHczWmJSckp1TVV5eUNoYXYzZUtIT0psajZhSzVUVjc4QmpLZG02UjdBMTUtRWpwNUV30gHwAUFVX3lxTFBneldhZVRFZTVUMzVuMlY5cDFTVXFhOERDX1hKSTdadDFFNkMyandZQzBvTkhjYWxyeWEtMVpMM1dPM0NZdlJ5MlBIb24zSjJYeHhxWi1XaW50eks5VjdESlRlc2VfbVQ5ZklWRGJIV0ktUDE0a25PWENZWll0elp6a09aUWcwRGctc3lWdDVpUm9ZUGh4cFctMkhFSzdrX1VkTHhLVzN0X3JTNzhhbnljMUxFbXRCMDc4Q3hmYzlVeU9TNTlRVjJDQ0s5bVFJVWwzeFhwQjI1WHdSQjJjU2VLYXdUMmJOUnhMTGJvYzBFUw?oc=5"
+  },
+  {
+   "d": "23/12/2026",
+   "c": "chuva",
+   "v": "O GLOBO",
+   "t": "Deslizamento de terra atinge imóvel e deixa pessoas soterradas em Franco da Rocha (SP)",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeFpnOW9tQ01HUTBBV0hXcFZsVEpwTl9wQmVnWG9RZmhwbEk4SjZKcHptVndPblc5enVOazNReW93a2NiMDVLRGg2QVRNYnh4QnhIYmxxamZtdFJOSjVyZlBiamdMTmJnODdaT1ZFY2lqa3VBLTZjdG9vSm9QNkMwbThlVVlhdWROU2htUk96QXhaa1pyVXpQVTBjODNYOFplYThQNEhPSWJVeGo2Nm96Ulk4Wjh0Nm5lUUs1Vm1xODV1SERKUE9VbF85TDlqcWd2RXNaam5RamU2OXFLTm8zbGhRd3J4Z9IB9AFBVV95cUxQdzFhQTlicndWNEJIRE5EUkU2Nk1zVXpBWm56dzdPcUwwMW02MTZPdnFDRmhxUXJzSWRiaTFJdVlWR1Q0NXBONWVXLVZfOWZESXh3NU10SHZYQmltVXZ2QjYxUDlZRTVDa1RXT0IyRlVsbS1COHdIME9SVHBJSUlkc0M3Z2dzZjctQ2lWdkllX1lqWnFHSFh0aDBYU0JXOUhhTGtBYUlXQ0VvMG4yWHhDc3RTX1hhNW5haGhRV2dsdWJ0bENKWDFtMWwyT0FBeU5qbEYzN3dTZ0NsNnZTLVY3TS1GS3lpZmVzdGVMc3BmY09MT3Y4?oc=5"
+  },
   {
    "d": "22/12/2026",
    "c": "calor",
@@ -38,27 +59,6 @@
    "v": "CBN",
    "t": "São Paulo tem alagamentos e queda de energia após recorde de calor",
    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU0QwQUc1WGZuN0ZETl9XcVh4NGZkS0Nwc3ZldFJEenhNc0VUNkE2QzVESWlodUIwMWhpdnFPekg3ZzYyTUtaTVlUSE9RMFFDVHozdV9CdGRLRDVxSlp2UHhWOF80REhZYlByNjd3N0U4QWtKY0hUQ00zNDFBOUE3c01SOXhTTG50aHdtRlFKMzFzaVV3aDluZW9aTW0xX3czZWc3RTFJM0xMaVBrSU5YbHM5SFptMUgxMGVWX1JaTGwtSEtfYXdJ0gHWAUFVX3lxTE1xNkpycE9VWG5mRmxpYkVmTjlaemNlQWtKajZfZmxxRlBhejBzLWxYT1FIZ3VfbGVpSlpGaWZqT0tnUDVDYjh3TE9QMlVpM0pFQzI3UXRrd25qVndUcFRXOUlWYV9RbFBwM0lyV3kwZkdidU9IYmpEX1libE1halhELVdHR0FpeDlBVlo1bi1pWFlONDdVXzlZV1pfRy1Yd2hfUGtGcEkyTWRmTXdvMkZwcEg4UlBfcWM0OXAxRFhPbklJNFhXTXZuTHJLS0VoV3ZFT2U4aFE?oc=5"
-  },
-  {
-   "d": "22/12/2026",
-   "c": "calor",
-   "v": "SBT News",
-   "t": "SP registra dia mais quente do ano com 34,9°C e é atingida por temporal",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTGxOX0ZLb21hZWpNN0gtTEZSU0hBdk1oRVNzYVY4WVRxYUVCbWt6UFFPd2tfMXZCZVdmcGJaY2lRUm9yN0JvLWVhNWdqNVdqWjBtcjQzaVVqSjJUUVJYT3pCaTVpMENiRmZEYVVaQ2dxN21kcFF3WExIVGJOUXo0ekJaZTNDekF4aF9NbUhyRDdwMmZEdndaQS1BNjBrckZDZFlyRUJZNWhhbzZ1VFNZVlJERQ?oc=5"
-  },
-  {
-   "d": "22/12/2026",
-   "c": "calor",
-   "v": "UOL Notícias",
-   "t": "Com onda de calor, regiões de SP podem bater quase 40ºC nesta semana",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOcGJadjlSWGs2TUp5Vno3Qmlfd3hRT3AtaGIzLW16LTgydnBGdkxSOW1oOEZXNjNsODRlNWJsOXYycm10RUswTE9taFRKcXNUUm5rZjVXT0FsNkxGRzF4a3pRSHc0TW1VdGJzRHFLdVY1UWpuM0hGUjB6X1FXM0ljT19qbE14REV2NU1RazJUQVZ6elpsRElpWnF3NnQxQ0FRVDRDZlR0YTJvNlRSRjlDd2hwVENvMVRpMW52MGZXRFJDYWZCVm1IWjQzbmRWcjBXNl9J?oc=5"
-  },
-  {
-   "d": "22/12/2026",
-   "c": "calor",
-   "v": "Terra",
-   "t": "Cidade de São Paulo registra 35,5°C e bate recorde de calor do ano",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOem1XQ3JhYlpXMTFvNF9zekdLWHhaTnBwRWZjclNKbzBqd0dTXzR6enJqU0MyM1pmMEdsbkhNY3dQZWt2OEZPeGNMZU1UQXQ3a0kyNXVSLTd1QzZqYS1pNDM5VUg5ZWJVTUo1Smp1X0psR2ZvSFAtalRlcmJOYjJwTlhfMXZFd3MtaXhjVWVTdW9OVmtVRWdZT2M1NHpYeWhJbnlMMUMwbUFVd2ZIQ0swV2thQ0dYcXNiVU5yMmptMGo5ZXc4aFI0b0EtYm82VGsxb0RxdU16T2lEUk51NzRhUUh4NzhNbml4aEZfaHdhazE?oc=5"
   }
  ]
 }
