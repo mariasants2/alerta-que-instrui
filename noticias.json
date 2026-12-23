@@ -1,64 +1,64 @@
 {
- "atualizado": "2026-12-23T17:50:46+00:00",
+ "atualizado": "2026-12-23T22:39:53+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
   {
    "d": "23/12/2026",
+   "c": "calor",
+   "v": "Climatempo",
+   "t": "Onda de calor provoca recorde de calor em São Paulo e em Curitiba e 42°C em Santa Catarina",
+   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYmxBakVwUzVoQzRKVTE2TXNyYW9aZDJ4aUQ3UnNGRWZvZ09SaGNEbnBpUTZPMzQ1cDFRbzF3LXBYMU5hT0hHdWdBdllvUncwNFhyaWEwdnJHRjAyTER4NFY1TjM5Tk5vV001Ui1lU0tCRVNCRzVRT25YQ0JDbXlWZVl2Ykp3b2lYWG1fMVNWeU1FeHRoNERxYzlxcVpIZmpaaUIwZHJnR3dNZDFRQ3VvRzFLbHgwanJlX0RYTXR1dHFzN2pNMDc0aVZDRWM3UQ?oc=5"
+  },
+  {
+   "d": "23/12/2026",
    "c": "alerta",
    "v": "G1",
-   "t": "Defesa Civil alerta para onda de calor no Natal e última semana de 2026, com temperaturas de até 39°C no estado de SP",
-   "u": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQbC12eGJRVHpyNUM2OXpaUEtUNjQ0bmlxZHpzSG5EZ0h2ZjgyU1Z1WWlUZm9Mc3NaR0kyWF9xQ0FWWVpIYm1GazBndHJBc1pNZDM2MjZyaHVia1pwa2E0Y0xiU3BzVF9tRkh0QlZfUkJWUlBJT2FEamZRbGZubDNGSDhuTDJWemxJWkhuQUhFRWJWT1E4ZDQwOVhiVHpnRzFDaGlxLVNYMDFMLW9rR0NCUTJkOFFEWXI4N3JabmVKOEFoZnBnenJINW9GazNrOHBWVGtPRnVXYzBPQ3luSkJZVkE0LXNGZDdmSkctWjV2QzRBdldoMXJRN2hhR1ltN19UdmVzQtIBkwJBVV95cUxOT2NKb0xVUHU3VnRtQm80TlM5eEF6VC1NbUZ3VEpBVmhNMWV4SFZQS1NianpqcWtKb0o4YWE2cGdwZXBpdGxGMmJYVUhieEIxdGVGZkdQYnQ4UFFhelBVV3NEVVdma0hnMGZPY1RqQll4U0JnV1MwR3pCdHRINVRYQjJvTFhaaUtmRXJiNmVNdllEM3hzRVFoWl9wOUJYOXMzNDE3MWhLTEJkSXJBVUhTU0VfX21SZHAya2FaMjc3NmpOOEUxT0JtM05MNlJSSVNqX2Y5ZUZmMnVjd29hNlpYMVNxdXJZSXdiZF9FRjB0VDNvUU8tUjM3VU1OLWxVZm5uN3NXOXRWbFgwNDVOS3JEQktvbw?oc=5"
+   "t": "Onda de calor: Piracicaba tem alerta vermelho e temperaturas de até 36ºC no Natal",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZGJXaEZpTXhpa3RlZjQ5RlNIWmpNUGZlVUpHdENPRERZM0ljRnBUS2VtQmtQRmRuNlZOWElHWHVYVnBQRWoxdDhtVXJSTWQwQXFESWVPSkZ3ZkVVXzdyYktmMHlCSEwxZ0t2N3ZyOV96NUd1dzBmdDR3c1pVd1pOSjVSQWhyR2ZEYjFOSEFmNUpral9IdTU4VlI1SVdXYkNIWF9BTkpudDBzcHZRZWpWNF9lTWZSNjdFR2MyVEl4NFR3SDJwVjJxNjRNLUFPbG91V0dIU3R4WFlTZnRpcW5oONIB7wFBVV95cUxPWEZRcDI1RHFPWENuSmlWWFlJdG4wV3k4aEdTWFBlMmVFRTZXOUVLZ3UtQkdPWUoxdm5iMV94TFI0UG5kdFM1Y1BVNEluZi10eUNMMXdLTER1ZTl4VnFia21QTUFwR0E1bGdrcUZZcWg1R05aYzIwMkxENVNDRWt1akxqUVF3dGtkcV9vLUFMMlp5Z0lOcUdMX2hwNjFyT3hudF9aR01sWkxSWEZLRnV1TGwxcWxWd3ZoeExRUWhLZlBsX1pWTG1ob1hVZHo4Nk1OZjdXdDI3bFFwZGdPbWg4SEJ2dEc0Z1lGSkpaUWxKTQ?oc=5"
   },
   {
    "d": "23/12/2026",
-   "c": "chuva",
+   "c": "arvore",
+   "v": "band.com.br",
+   "t": "São Paulo registra alagamentos e ventos fortes durante temporal",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMkdWOEV3SGRiZ2ItR3ZFUDFyVVRkZkVVR0k1Q2lFU1lGUDRTWU96QjZ6c0NqOWhwbGl0Q296eVVkNGpOQ2V1LVNRYjBDYjg3VUxNQVozM3g5SzJBVHQxYWxsUG1IS3JOUllQcUlBQkpfWlNsbE1GTDlSaWtaMWUwbWNsa1A2N245NXlQa3ZtN29pMlU2UEZXdVFPal9nODQyaEl5RkJn?oc=5"
+  },
+  {
+   "d": "23/12/2026",
+   "c": "alerta",
    "v": "G1",
-   "t": "Quem são as vítimas do deslizamento de terra que derrubou sobrado de três andares na Grande SP",
-   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWHJyNlpjU0YzekRsdFl1dkV1Q0lvUnhNb2s4SmFJQUhXWERseXBMTUtZMXlxU1FrQWM3SG83c3NsVU8zTFFOUGs4UXlpWU8zMVI5TGFqNE9odXVWU05WazZjR1ZnOWxFLWw2QVBTaU9FZFNqZWR5RmlGQVBRYmp5YkZyOHJaYjJ4WFJvUEY4Q0FHNXhyRTNxVFMtTEg1WTNyTGZLejBNWnRqa1ZKN1ZraHZPLTVCaE04V0pGWEJYNmthTXZPa3JWYlpiQ0o2NC1tYXh4QXZjclNUdlN4eGh0Z2l0eHJObXJh0gH3AUFVX3lxTE5KQzUyWUJCdklNWDkzMkMtc0lITEhXeWhpRlhsWHR0Q29iZzFrV1hwSENIMk5uSFBtZTgycWRxeDhLd3V5VUh4Y0N0elhFb3ljbTBQLW9nZWhRRlZNd1FsaENKUXduMDZYVUtnc2hQSThqMkdhN3RQWHBZVnhqNEhCdzZNVWI3ZGFXeU9NMU1KdUMtc3VrSEh2UHZ1SUQ5NkwzbzdkZm0tdThFQVNlUlFxRlBvZHJsbFN1ZXpjODV3RTZDM0IwTkg4WG5NVjFMeTBJcHZMWnZVUzVtT3BWZVlHSGxHaUQ3dC1BV1VVQzljS3UyR1VzS3c?oc=5"
-  },
-  {
-   "d": "23/12/2026",
-   "c": "chuva",
-   "v": "VEJA",
-   "t": "Deslizamento de terra na Grande São Paulo soterra família e deixa três desaparecidos",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT3IyMHJ0MGk5cmhDajVyUE9rV3JTdHVpQ2J5UWtDa0FYRW9oTW9LUzRYU0tiYTFYWWtMamg2TWNWOENwTWc2TkNiTmU2ZjJKeW1ETlduQnlhVVlhVkhMYVdTNlFZNlYtVUtfSklOcGIyZmdPMTFZVk5DVktsMURPVmZnOVFzc1RCLWJ4eEpSV2hyVE1VQzhIQ3ItM3FVV2J4Um5yemFKSkNpbW80MEdSOGY3bDZSYkE1OGc?oc=5"
+   "t": "Chuva forte alaga ruas de Mogi das Cruzes após alerta da Defesa Civil",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN3NUOGhmUm1kajNUUTUxZHk2bWV0SVppSFNhV01QcjV4Qm5LcllNc25BdVpHX0JfNGZUakgzWTZGSWxQZWxNOGRjT3BnOVQzcDZIS3V6Z2FHTmJIbGtlZlRPZjFZM2RSSDAzR1lNZ2FmYk9WZUs2OE9UMDJXbWRpcFJqa3kzOUEwaVkwOXBRaV9laS12dzFNN0VKVTZhWDhiZjJXMlMyYjFGdmdkMUlNMnRBZ3ZsZ3ltcHg5dHA3NnlUQ3FURVl3a1psQndqYWp3R2FFN2UxMjXSAecBQVVfeXFMUEVIYWxZUGR2VFpPUS15ckRRNkluTElLdk9MY04tcGhFUnpGNlgxTmE0WnR6TlA2Q1dNUTdXVWZxdGR2Q3FZUTlHamRTTVpyeTdYX1FuS2dxbjdyUzR4RXJhUWFkTm5MTGthOUlVMHZleVRjRzN5X1JMVFZ5V3ZhVUJFMENEMllGMWRxejBWeEpuMFdrM1p5UXFYVk1FYzdnUVZvbTY4VXl3Rl9uMm93d2Q5ZlIxbkxFeUJmQldiZUZDYkIwUWVWdGxuQk5oXzBnT1h5WWpXdkNIQkxQd3NVVXlQQm5ZMUtJ?oc=5"
   },
   {
    "d": "23/12/2026",
    "c": "calor",
-   "v": "band.com.br",
-   "t": "Onda de calor atinge Sul e Sudeste, e provoca temporais na Grande São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZmdRZ2dyUnBSY054ZjAydVIySEZ1MnFTb19JZk5jM2dJUnpyQjM4WDdjVDJkN3FPaDNaZlJnQUI1MXI5REpYY2RUcExuS0Mycm1ibDR1QnN5cUtIc0plSGIwNVNObmRJUklZZlVncTU3TWZ0NTZTeEhvaEZBanBmQ0RkMHpIMWg5YUJtZkZ2NWJYMHgtZmgwNEQ5MVI2VzNJSGVjUjJxZV9SdDFGV2o2aFFhRFY?oc=5"
+   "v": "CNN Brasil",
+   "t": "Calor sufocante: com 36°C, São Paulo bate recorde pelo segundo dia seguido em meio à onda de El Niño",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRy1vMVlYbG5ZVkJ1amtiZnFtTk82YlpMbUJSaWZmaHNGd0ZpMFJFclhyTDNHaGVaTmt1czFmRXZ5em5fUXFxOXVNYm9ydWJnMlFfM2pwMkE3aWVYYTgza2QzaUxrMU5ZWmY4Qlh5cWYyT0prVjBFYl9mRTl0aVJ5alR1dk9NaDI3OEs3X3A2dHRHWEVPb1dSLTY0cVV6OS1BLVR1OS1xVlFsbHhnLVpsSGhSeDRDd0czT3cyV1VXOHhhTGthTVpqYU5PMWkzTXVkVHg0U3E1elJ3WXlpYkc2Rw?oc=5"
   },
   {
    "d": "23/12/2026",
    "c": "chuva",
-   "v": "R7",
-   "t": "Casa desaba após deslizamento de terra em Franco da Rocha, na Grande São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc3dDTFVkNUdSUWp5ZmdPcVh6cmpTczJycVM4VXJfejlrQlJzaEZnTE92UFRGMjR0Rk1lbUlFOVFMOW9JVnRtWkJVeTB4cXVwR3F4cVp2V1p5cEFBQmhsd2REeVNhUmtQUUNDZElDdjFGOEJSX2VZU1JONktCODFUVVNNTmFuVE0xcXhPTFJIc0FrVGl6a3hseXVHZTBtU1RfanNKcGsxS29LX1F0MEpya0JYRm9BM2JhdWRjZElNTG9XMXRXMGZLSWp5Rml6MFg2?oc=5"
+   "v": "Metrópoles",
+   "t": "Zona sul e leste de SP entram em estado de atenção para alagamentos",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWmw1RjYyMEFPaXRRbWp2bFpMbFB5eDZSajhrdFpneFVIWWN5emQ5ZjRQWWFwbnRybGFCZ19iUFJoZHJOaGZBZl95T2U2Z2ktUHNtVDVsRTZBVk12WF9ZMmpjbEJCXzVoNzV3NlphNk9xZk1XYnVLYzN4TEJZNU9Vblpra1NyY1NvMldYaGVmMWpxNHlxTnBmSnRDWlNaMU1fSUlleGlGZw?oc=5"
   },
   {
    "d": "23/12/2026",
-   "c": "chuva",
-   "v": "CBN",
-   "t": "Adolescente é resgatada com vida após deslizamento fazer casa desabar em SP; três seguem desaparecidos",
-   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQRS1zMGk5T01nUllIY1I5WHZMNUxoTWZhSTlIMWh5X0hibGZURk9YVDBGa3lTZjFMeUQ5NHQwYzBqU1FoN1o3V01LQUNCRjdyWEZ4LUtEaXNybUJubEhOckt3WVVBdkVzVFA5UlVBQm51c0IyLTJlN0M2Vk9IU3g4SzZldFlxT2wwdkdzRnM5dGpoQ293aUxYMktqZnZXdWthdDBHMDhnaHp5dEtMMTRNbDZWNVJfVWdwb3JqV3dZVmE1UmNjeTVmOGJ4bzdwWU95NjNvLUFPRTJIVGl0UGc0dDZJZ1ZrQjhqQUR3OXprc9IB_gFBVV95cUxOOGRTZUZKR1pvUVk5N2Zob3JmM2RzWERmTlRTVHZRd1hyRTFOaXh1RmZZMFFFN1lkWldfOHBEeEdkT3hWVGVma2pkbVVITlFSVnI4SUVsOEN1dkNmdlJqdW82a3Nzeks0WlNXbUR4dVJKYkVjd0ZUMHd3dDA5RXR4aEFYNVlYR1QtMkFsYjR1aXRWZS0wME5XZ3U0cnptWk1XMzBfcXI5NmYwcjBRZFJKVEJubk5IWWNQSWZPU0RiMUpUY1ZjYTRYWEprUG9pV1J1THljaEV0ZmsxUDRaNkpQM2ZuYTNKNUpMblJhUUpfRVV0QnZYcDhGblhaUnJYQQ?oc=5"
+   "c": "calor",
+   "v": "UOL Notícias",
+   "t": "Com onda de calor, termômetros batem 36ºC na zona sul de SP",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObjMxR1Rkd3M1a2dLUUFJQkM4N0ZEZmxzLXNJOU1oSFdYM2JJc2cwb0JtM0w5WDRJZmVzRVBjMjlFZG1XZFdkcWZrX1hCVGl2dnFxNzQ1Yk5DblRxcGVPUElqYWc2RGd5N3ExVHM0S0xnWlA0RHl4cEIwUXI3VWlBdGZLRzVldjB6VWZUSnE3TzJTVzAySE05dUVHaDZnWklhaFE?oc=5"
   },
   {
    "d": "23/12/2026",
-   "c": "chuva",
-   "v": "SBT News",
-   "t": "Deslizamento de terra soterra pessoas em Franco da Rocha (SP)",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNk1SWDRhREo1cHZfOXlSdkgtWjZ5cG5FZ0RTS21EbldYbUJVd1A5S1lCUk1HTG5FbHgzYVFWenhnNVNoNkN4cE1nLWF1cmRjeDdpMnE1Ny1XZDZpbU4za0VPcnlmNjNrYzZ5N1FZQlk0bkFtdHJXQnJPVHRTb09sbi1vYlJQNjVQeFhpb1plUzNUc0hGZFA4YkF0b0xUQ3pwZTM0?oc=5"
-  },
-  {
-   "d": "23/12/2026",
-   "c": "chuva",
-   "v": "O GLOBO",
-   "t": "Adolescente de 17 anos é resgatada com vida após deslizamento em Franco da Rocha (SP)",
-   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV0kyeERLbzhBZnlrQkxEMi1mRk9VdE9QOVBWMTE2eTNNTUtmQWNzSkJ2TGxUNXZVLTBqU2lvNnMtMXY0WUx5UnZHeUFBYUJ4TTFjTTR1dVZyQVhHZGk4MUctYWJPMXUtZTNtVEdmSlN3bU5mNjBVYUNSYk9DUUJDT0hlWF9WZ011ZWx0Y2Y4VmxVMVlHbHB1STl3M01LZnNxOVhlQkZYQkhreWd2dEVCcUdOY3cycHNsd3k1N3ZmSzVHbTRpOXhkcVZFTHFzRXBBdUc0SGxlQklJN0xMU2sybGVBVVbSAfMBQVVfeXFMTmhBSmpnbW5qdkVJOF9FYS1oS1g2M1hhWVliV2sxMmpFSkZsWFQ5R3lqZUNVZVZEdHA1SnJyeDB3aUpQWVdLZ0dEcjhWWlFES2tCcFo0SHJxSUpWLUJtZnlXME5ZQzd4cExNVEpXQXVXMjU1c3pEbE44VENJak1wNmdDQmUzanNaNmkzSEJKR1l5ZjBLRnl6dkpwa3BTbjlHSnUzM3hRb2puZlJNbG1PdVo3MlF2UFRKOVNVTkUwM1FoZGZrYXZWbW1XMWlWYXRhZGFkRm56T2RVaEM5RVVETk9aRkVpaVoyZWpqcGhOVGtYZ0pV?oc=5"
+   "c": "calor",
+   "v": "G1",
+   "t": "Regiões de SP entram em estado de atenção para alagamentos após calor recorde",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc19Malg5QktpZ2lab3o0dVlFdjBvcEl6WU5HVm1uT2V2aEFwVzJQZjI0alhDWkpRYnZMUXlad0tMWUZSVW9QOVVjMkVlc19KS01fQk5iOENHbTQyYThhX2N1QjJ0b25SWlV3aGFjQUtqMEFSU1hoWVgyeHJ0OGYwcTMxbXBZelM4clk5SlRPRkFMZEZoSzVwZDVFVHF1Wnd3YzdxcVh1LTd5bFFqTHh6QkhLaG5aTzY1ZUxj0gHKAUFVX3lxTFBVeGpxaHRyaGFkSXJyZFZYOS1ud3F4NlMwbjhSX0Y0YWhzY2VRamRTWFRidFZvT3MyekxaenMzZnRzYi1aRGl0Z2E4N0pBTjJXeUxnVXdJSlpySDlGS1ZEbGhNRlBKUF80YlVYTlZ1UUtIaW5RVWlCaVhQLVZqQlJDRTZWT3E5Yzh5RlJQSW5aVTBmblBNaUhMVW1jVUZhQ3ZuWGVqN2RHSUVaaU95Q2hSeEZZNDdYZlBXM0VmajVVd19GOXBhNFVaWHc?oc=5"
   }
  ]
 }
