@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-22T23:46:59Z</updated>
-  <dc:date>2026-12-22T23:46:59Z</dc:date>
+  <updated>2026-12-23T03:41:01Z</updated>
+  <dc:date>2026-12-23T03:41:01Z</dc:date>
   <entry>
-    <title>TEMPESTADE LOCAL/CONVECTIVA - VENDAVAL</title>
+    <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>205277/2026</id>
-    <updated>2026-12-22T11:49:51Z</updated>
+    <id>205305/2026</id>
+    <updated>2026-12-22T15:42:22Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205277/2026</identifier>
+        <identifier>205305/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-22T08:49:51-03:00</sent>
+        <sent>2026-12-22T12:42:22-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>TEMPESTADE LOCAL/CONVECTIVA - VENDAVAL</event>
+          <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Expected</urgency>
-          <severity>Severe</severity>
+          <urgency>Future</urgency>
+          <severity>Moderate</severity>
           <certainty>Observed</certainty>
-          <onset>2026-12-22T08:49:51-03:00</onset>
-          <expires>2026-12-22T10:50:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Rio Grande do Sul</senderName>
-          <headline>Defesa Civil:RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de destelhamento. Val. ate 10h50. Mantenha-se seguro</headline>
-          <description>RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de destelhamento. Val. ate 10h50. Mantenha-se seguro</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 190 ou 193.</instruction>
+          <onset>2026-12-22T12:42:22-03:00</onset>
+          <expires>2026-12-22T15:30:00-03:00</expires>
+          <senderName>Defesa Civil Estadual De São Paulo</senderName>
+          <headline>Defesa Civil:12h41 Chuva forte em Charqueada, Sao Pedro, Limeira e Piracicaba. Tem raios e vento. Atinge cidades vizinhas. Tenha cuidado nas proximas horas!</headline>
+          <description>12h41 Chuva forte em Charqueada, São Pedro, Limeira e Piracicaba. Tem raios e vento. Atinge cidades vizinhas. Tenha cuidado nas próximas horas!</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,29 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>RIO GRANDE DO SUL/RS</areaDesc>
-            <polygon>-27.229,-54.014 -27.235,-54.014 -27.253,-54.025 -27.263,-54.054 -27.284,-54.067 -27.296,-54.077 -27.299,-54.088 -27.482,-53.762 -27.579,-53.593 -27.368,-53.339 -27.218,-53.635 -27.219,-53.637 -27.22,-53.641 -27.218,-53.645 -27.217,-53.647 -27.213,-53.649 -27.211,-53.649 -27.179,-53.713 -27.181,-53.717 -27.188,-53.729 -27.192,-53.739 -27.19,-53.744 -27.19,-53.748 -27.19,-53.748 -27.19,-53.748 -27.185,-53.749 -27.154,-53.761 -27.147,-53.776 -27.156,-53.788 -27.172,-53.808 -27.172,-53.808 -27.172,-53.808 -27.174,-53.819 -27.169,-53.833 -27.167,-53.837 -27.16,-53.843 -27.16,-53.843 -27.16,-53.843 -27.127,-53.86 -27.125,-53.876 -27.137,-53.885 -27.157,-53.888 -27.174,-53.902 -27.175,-53.907 -27.172,-53.917 -27.159,-53.926 -27.153,-53.935 -27.153,-53.952 -27.16
+            <areaDesc>SÃO PAULO/SP</areaDesc>
+            <polygon>-22.376,-47.713 -22.508,-48.065 -22.754,-47.933 -22.835,-47.807 -22.83,-47.518 -22.683,-47.345 -22.48,-47.307 -22.363,-47.455 -22.376,-47.713</polygon>
+          </area>
+        </info>
+      </alert>
+    </content>
+  </entry>
+  <entry>
+    <title>CHUVAS INTENSAS</title>
+    <author>
+      <name />
+    </author>
+    <id>205306/2026</id>
+    <updated>2026-12-22T15:45:55Z</updated>
+    <content type="text/xml">
+      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>205306/2026</identifier>
+        <sender>CENAD-SEDEC</sender>
+        <sent>2026-12-22T12:45:55-03:00</sent>
+        <status>Actual</status>
+        <msgType>Alert</msgType>
+        <source>Defesa Civil</source>
+        <scope>Public</scope>
+        <info>
+          <language>pt-BR</language>
+   
