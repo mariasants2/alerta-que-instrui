@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-23T22:38:49Z</updated>
-  <dc:date>2026-12-23T22:38:49Z</dc:date>
+  <updated>2026-12-24T02:54:14Z</updated>
+  <dc:date>2026-12-24T02:54:14Z</dc:date>
   <entry>
-    <title>TEMPESTADE LOCAL/CONVECTIVA - VENDAVAL</title>
+    <title>ONDA DE CALOR</title>
     <author>
       <name />
     </author>
-    <id>205435/2026</id>
-    <updated>2026-12-23T10:46:20Z</updated>
+    <id>205463/2026</id>
+    <updated>2026-12-23T15:08:51Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205435/2026</identifier>
+        <identifier>205463/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-23T07:46:20-03:00</sent>
+        <sent>2026-12-23T12:08:51-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>TEMPESTADE LOCAL/CONVECTIVA - VENDAVAL</event>
+          <event>ONDA DE CALOR</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Severe</severity>
-          <certainty>Observed</certainty>
-          <onset>2026-12-23T07:46:20-03:00</onset>
-          <expires>2026-12-23T09:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Rio Grande do Sul</senderName>
-          <headline>Defesa Civil:RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de destelhamento. Val. ate 09h. Mantenha-se seguro</headline>
-          <description>RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de destelhamento. Val. ate 09h. Mantenha-se seguro</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 190 ou 193.</instruction>
+          <severity>Extreme</severity>
+          <certainty>Likely</certainty>
+          <onset>2026-12-23T12:08:51-03:00</onset>
+          <expires>2026-12-28T23:55:00-03:00</expires>
+          <senderName>Defesa Civil Estadual da Bahia</senderName>
+          <headline>Defesa Civil:Defesa Civil ALERTA: Onda de calor! Hidrate-se, evite sol forte e redobre os cuidados. Em caso de Emergencia: ligue 193.</headline>
+          <description>ALERTA: SUDEC Onda de calor! Beba bastante água, evite exposição ao sol nos horários mais quentes e redobre os cuidados com crianças e idosos.</description>
+          <instruction>Defesa civil ALERTA: Onda de calor! Hidrate-se, evite sol forte e redobre os cuidados. Em caso de Emergência: ligue 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,28 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Alegrete/RS, Uruguaiana/RS</areaDesc>
-            <polygon>-29.668,-56.164 -29.828,-56.483 -29.898,-55.674 -29.622,-55.693 -29.668,-56.164</polygon>
-          </area>
-        </info>
-      </alert>
-    </content>
-  </entry>
-  <entry>
-    <title>TEMPESTADE LOCAL/CONVECTIVA - GRANIZO</title>
-    <author>
-      <name />
-    </author>
-    <id>205436/2026</id>
-    <updated>2026-12-23T11:08:41Z</updated>
-    <content type="text/xml">
-      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205436/2026</identifier>
-        <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-23T08:08:41-03:00</sent>
-        <status>Actual</status>
-        <msgType>Alert</msgType>
-        <source>Defesa Civil</source>
-        <scope>Public</scope>
-        <info>
-          <language>pt-BR</lang
+            <areaDesc>BAHIA/BA</areaDesc>
+            <polygon>-13.178,-41.647 -13.178,-41.647 -13.178,-41.648 -13.177,-41.649 -13.176,-41.65 -13.174,-41.65 -13.173,-41.651 -13.173,-41.651 -13.171,-41.652 -13.169,-41.653 -13.168,-41.653 -13.168,-41.653 -13.176,-41.666 -13.179,-41.67 -13.179,-41.672 -13.179,-41.673 -13.179,-41.674 -13.179,-41.676 -13.181,-41.676 -13.193,-41.673 -13.2,-41.681 -13.201,-41.682 -13.202,-41.683 -13.203,-41.684 -13.206,-41.69 -13.214,-41.689 -13.214,-41.689 -13.214,-41.689 -13.214,-41.689 -13.214,-41.689 -13.214,-41.689 -13.214,-41.689 -13.214,-41.689 -13.214,-41.689 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.
