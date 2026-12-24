@@ -2,38 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-24T17:08:48Z</updated>
-  <dc:date>2026-12-24T17:08:48Z</dc:date>
+  <updated>2026-12-24T21:57:31Z</updated>
+  <dc:date>2026-12-24T21:57:31Z</dc:date>
   <entry>
-    <title>CORRIDAS DE MASSA - SOLO/LAMA</title>
+    <title>TEMPESTADE LOCAL/CONVECTIVA - VENDAVAL</title>
     <author>
       <name />
     </author>
-    <id>205567/2026</id>
-    <updated>2026-12-24T06:21:44Z</updated>
+    <id>205570/2026</id>
+    <updated>2026-12-24T10:37:10Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205567/2026</identifier>
+        <identifier>205570/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-24T03:21:44-03:00</sent>
+        <sent>2026-12-24T07:37:10-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
         <scope>Public</scope>
         <info>
           <language>pt-BR</language>
-          <category>Geo</category>
-          <event>CORRIDAS DE MASSA - SOLO/LAMA</event>
+          <category>Met</category>
+          <event>TEMPESTADE LOCAL/CONVECTIVA - VENDAVAL</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
           <severity>Severe</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-12-24T03:21:44-03:00</onset>
-          <expires>2026-12-24T13:15:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Amazonas</senderName>
-          <headline>Defesa Civil:ALERTA RISCO ALTO: Deslizamento. Evite encostas e areas de risco. Siga as orientacoes da defesa civil local.</headline>
-          <description>Os acumulados de chuva registrados nas últimas 24 horas foram superiores a 40 mm. Esse volume, associado ao histórico de ocorrência de movimentos de massa nos referidos municípios, indica elevada probabilidade de deslizamentos em áreas vulneráveis. Além disso, a previsão meteorológica aponta para a continuidade das chuvas, mantendo condições favoráveis à ocorrência desses eventos.</description>
-          <instruction>Observe os sinais de movimentação do terreno, como rachaduras no chão; árvores, postes ou cercas inclinadas ou embarrigadas; desníveis ou fendas no terreno; levantamento do piso da residência; barulhos vindos do chão como se fossem pequenos terremoto. Se observar algum desses sinais de movimentação do terreno, saia imediatamente da sua casa. Auxilie crianças, idosos e pessoas com dificuldade de locomoção.</instruction>
+          <certainty>Observed</certainty>
+          <onset>2026-12-24T07:37:10-03:00</onset>
+          <expires>2026-12-24T08:35:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Rio Grande do Sul</senderName>
+          <headline>Defesa Civil:RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de destelhamento. Val. ate 08h35. Mantenha-se seguro</headline>
+          <description>RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de destelhamento. Val. ate 08h35. Mantenha-se seguro</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 190 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Humaitá/AM</areaDesc>
-            <polygon>-6.256,-61.761 -6.256,-61.76 -6.256,-61.76 -6.256,-61.759 -6.256,-61.758 -6.256,-61.757 -6.255,-61.756 -6.255,-61.754 -6.255,-61.753 -6.255,-61.752 -6.255,-61.751 -6.255,-61.751 -6.255,-61.749 -6.255,-61.748 -6.255,-61.747 -6.255,-61.746 -6.255,-61.745 -6.255,-61.744 -6.254,-61.743 -6.254,-61.742
+            <areaDesc>Sant'Ana do Livramento/RS</areaDesc>
+            <polygon>-31.311,-55.105 -31.307,-55.108 -31.309,-55.113 -31.312,-55.121 -31.304,-55.124 -31.302,-55.124 -31.302,-55.124 -31.302,-55.124 -31.301,-55.135 -31.293,-55.151 -31.285,-55.155 -31.285,-55.155 -31.285,-55.155 -31.285,-55.162 -31.28,-55.165 -31.279,-55.163 -31.279,-55.161 -31.279,-55.161 -31.279,-55.161 -31.274,-55.165 -31.273,-55.166 -31.269,-55.168 -31.269,-55.168 -31.269,-55.168 -31.27,-55.178 -31.267,-55.181 -31.265,-55.182 -31.261,-55.213 -31.258,-55.234 -31.26,-55.239 -31.253,-55.239 -31.252,-55.243 -31.252,-55.245 -31.248,-55.247 -31.216,-55.246 -31.212,-55.251 -31.211,-55.252 -31.206,-55.249 -31.205,-55.249 -31.205,-55.249 -31.205,-55.249 -31.196,-55.259 -31.194,-55.261 -31.193,-55.281 -31.185,-55.284 -31.182,-55.279 -31.176,-55.269 -31.17,-55.
