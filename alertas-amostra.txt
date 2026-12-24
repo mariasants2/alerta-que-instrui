@@ -2,38 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-24T09:54:55Z</updated>
-  <dc:date>2026-12-24T09:54:55Z</dc:date>
+  <updated>2026-12-24T17:08:48Z</updated>
+  <dc:date>2026-12-24T17:08:48Z</dc:date>
   <entry>
-    <title>VENDAVAL</title>
+    <title>CORRIDAS DE MASSA - SOLO/LAMA</title>
     <author>
       <name />
     </author>
-    <id>205549/2026</id>
-    <updated>2026-12-23T22:19:48Z</updated>
+    <id>205567/2026</id>
+    <updated>2026-12-24T06:21:44Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205549/2026</identifier>
+        <identifier>205567/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-23T19:19:48-03:00</sent>
+        <sent>2026-12-24T03:21:44-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
         <scope>Public</scope>
         <info>
           <language>pt-BR</language>
-          <category>Met</category>
-          <event>VENDAVAL</event>
+          <category>Geo</category>
+          <event>CORRIDAS DE MASSA - SOLO/LAMA</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
           <severity>Severe</severity>
           <certainty>Likely</certainty>
-          <onset>2026-12-23T19:19:48-03:00</onset>
-          <expires>2026-12-23T21:15:00-03:00</expires>
-          <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
-          <headline>Defesa Civil:Alerta de tempestade com vendaval e chuva moderada a forte. Evite areas de risco, arvores e estruturas que possam cair. Proteja-se</headline>
-          <description>Alerta de tempestade com vendaval e chuva moderada a forte. Evite áreas de risco, árvores e estruturas que possam cair. Proteja-se</description>
-          <instruction>Durante vendavais, procure abrigo em uma construção segura e resistente. Feche portas e janelas e mantenha distância de vidraças. Evite permanecer próximo a árvores, postes, placas de publicidade, andaimes e estruturas que possam cair. Não se aproxime de fios elétricos rompidos. Evite deslocamentos durante as rajadas de vento. Acompanhe os alertas da Defesa Civil e proteja-se!</instruction>
+          <onset>2026-12-24T03:21:44-03:00</onset>
+          <expires>2026-12-24T13:15:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Amazonas</senderName>
+          <headline>Defesa Civil:ALERTA RISCO ALTO: Deslizamento. Evite encostas e areas de risco. Siga as orientacoes da defesa civil local.</headline>
+          <description>Os acumulados de chuva registrados nas últimas 24 horas foram superiores a 40 mm. Esse volume, associado ao histórico de ocorrência de movimentos de massa nos referidos municípios, indica elevada probabilidade de deslizamentos em áreas vulneráveis. Além disso, a previsão meteorológica aponta para a continuidade das chuvas, mantendo condições favoráveis à ocorrência desses eventos.</description>
+          <instruction>Observe os sinais de movimentação do terreno, como rachaduras no chão; árvores, postes ou cercas inclinadas ou embarrigadas; desníveis ou fendas no terreno; levantamento do piso da residência; barulhos vindos do chão como se fossem pequenos terremoto. Se observar algum desses sinais de movimentação do terreno, saia imediatamente da sua casa. Auxilie crianças, idosos e pessoas com dificuldade de locomoção.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,6 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>MINAS GERAIS/MG</areaDesc>
-            <polygon>-20.443,-45.588 -20.461,-45.579 -20.467,-45.588 -20.495,-45.538 -20.52,-45.535 -20.509,-45.49 -20.491,-45.483 -20.419,-45.497 -20.396,-45.511 -20.395,-45.537 -20.378,-45.551 -20.443,-45.588</polygon>
-            <polygon>-20.847,-45.389 -20.821,-45.398 -20.799,-45.427 -20.762,-45.453 -20.763,-45.464 -20.744,-45.483 -20.708,-45.512 -20.696,-45.512 -20.689,-45.529 -20.694,-45.552 -20.685,-45.579 -20.703,-45.613 -20.695,-45.638 -20.719,-45.675 -20.734,-45.733 -20.754,-45.735 -20.783,-45.713 -20.804,-45.675 -20.859,-45.681 -20.874,-45.658 -20.868,-45.614 -20.925,-45.6 -20.936,-45.589 -2
+            <areaDesc>Humaitá/AM</areaDesc>
+            <polygon>-6.256,-61.761 -6.256,-61.76 -6.256,-61.76 -6.256,-61.759 -6.256,-61.758 -6.256,-61.757 -6.255,-61.756 -6.255,-61.754 -6.255,-61.753 -6.255,-61.752 -6.255,-61.751 -6.255,-61.751 -6.255,-61.749 -6.255,-61.748 -6.255,-61.747 -6.255,-61.746 -6.255,-61.745 -6.255,-61.744 -6.254,-61.743 -6.254,-61.742
