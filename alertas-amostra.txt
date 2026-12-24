@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-24T02:54:14Z</updated>
-  <dc:date>2026-12-24T02:54:14Z</dc:date>
+  <updated>2026-12-24T09:54:55Z</updated>
+  <dc:date>2026-12-24T09:54:55Z</dc:date>
   <entry>
-    <title>ONDA DE CALOR</title>
+    <title>VENDAVAL</title>
     <author>
       <name />
     </author>
-    <id>205463/2026</id>
-    <updated>2026-12-23T15:08:51Z</updated>
+    <id>205549/2026</id>
+    <updated>2026-12-23T22:19:48Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205463/2026</identifier>
+        <identifier>205549/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-23T12:08:51-03:00</sent>
+        <sent>2026-12-23T19:19:48-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>ONDA DE CALOR</event>
+          <event>VENDAVAL</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Extreme</severity>
+          <severity>Severe</severity>
           <certainty>Likely</certainty>
-          <onset>2026-12-23T12:08:51-03:00</onset>
-          <expires>2026-12-28T23:55:00-03:00</expires>
-          <senderName>Defesa Civil Estadual da Bahia</senderName>
-          <headline>Defesa Civil:Defesa Civil ALERTA: Onda de calor! Hidrate-se, evite sol forte e redobre os cuidados. Em caso de Emergencia: ligue 193.</headline>
-          <description>ALERTA: SUDEC Onda de calor! Beba bastante água, evite exposição ao sol nos horários mais quentes e redobre os cuidados com crianças e idosos.</description>
-          <instruction>Defesa civil ALERTA: Onda de calor! Hidrate-se, evite sol forte e redobre os cuidados. Em caso de Emergência: ligue 193.</instruction>
+          <onset>2026-12-23T19:19:48-03:00</onset>
+          <expires>2026-12-23T21:15:00-03:00</expires>
+          <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
+          <headline>Defesa Civil:Alerta de tempestade com vendaval e chuva moderada a forte. Evite areas de risco, arvores e estruturas que possam cair. Proteja-se</headline>
+          <description>Alerta de tempestade com vendaval e chuva moderada a forte. Evite áreas de risco, árvores e estruturas que possam cair. Proteja-se</description>
+          <instruction>Durante vendavais, procure abrigo em uma construção segura e resistente. Feche portas e janelas e mantenha distância de vidraças. Evite permanecer próximo a árvores, postes, placas de publicidade, andaimes e estruturas que possam cair. Não se aproxime de fios elétricos rompidos. Evite deslocamentos durante as rajadas de vento. Acompanhe os alertas da Defesa Civil e proteja-se!</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,6 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>BAHIA/BA</areaDesc>
-            <polygon>-13.178,-41.647 -13.178,-41.647 -13.178,-41.648 -13.177,-41.649 -13.176,-41.65 -13.174,-41.65 -13.173,-41.651 -13.173,-41.651 -13.171,-41.652 -13.169,-41.653 -13.168,-41.653 -13.168,-41.653 -13.176,-41.666 -13.179,-41.67 -13.179,-41.672 -13.179,-41.673 -13.179,-41.674 -13.179,-41.676 -13.181,-41.676 -13.193,-41.673 -13.2,-41.681 -13.201,-41.682 -13.202,-41.683 -13.203,-41.684 -13.206,-41.69 -13.214,-41.689 -13.214,-41.689 -13.214,-41.689 -13.214,-41.689 -13.214,-41.689 -13.214,-41.689 -13.214,-41.689 -13.214,-41.689 -13.214,-41.689 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.69 -13.214,-41.
+            <areaDesc>MINAS GERAIS/MG</areaDesc>
+            <polygon>-20.443,-45.588 -20.461,-45.579 -20.467,-45.588 -20.495,-45.538 -20.52,-45.535 -20.509,-45.49 -20.491,-45.483 -20.419,-45.497 -20.396,-45.511 -20.395,-45.537 -20.378,-45.551 -20.443,-45.588</polygon>
+            <polygon>-20.847,-45.389 -20.821,-45.398 -20.799,-45.427 -20.762,-45.453 -20.763,-45.464 -20.744,-45.483 -20.708,-45.512 -20.696,-45.512 -20.689,-45.529 -20.694,-45.552 -20.685,-45.579 -20.703,-45.613 -20.695,-45.638 -20.719,-45.675 -20.734,-45.733 -20.754,-45.735 -20.783,-45.713 -20.804,-45.675 -20.859,-45.681 -20.874,-45.658 -20.868,-45.614 -20.925,-45.6 -20.936,-45.589 -2

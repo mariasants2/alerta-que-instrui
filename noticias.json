@@ -1,9 +1,44 @@
 {
- "atualizado": "2026-12-24T02:55:55+00:00",
+ "atualizado": "2026-12-24T09:57:48+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "24/12/2026",
+   "c": "calor",
+   "v": "Folha de S.Paulo",
+   "t": "Massa de ar quente reduz chuvas e eleva calor em SP; Rio pode ter 40°C no Natal",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTFdyNi1xZzJqMHUwU0VFaUdMUkFZOXJUMzdzaWJ0NmRxY203eWgwMUJ2WXBMZlJMZ1R2S3MxOE1xUGVjbURrQXY3TnlBcEgycG5RMk4yQkhJU2VNMnRxcGhqNF9EVF9CZjBBQlJnSkhoWGtrZE5xWXpJeFcybnMxc0EySGJWQlVrVUtKbG81T3ZWdmlSZjBPc3pia2JVQVU1R2FDSF9nczZnOHN1akVQWFpWTEVWS2QycFUwX2NYdFpoQ29UbVpFTF9BYw?oc=5"
+  },
+  {
+   "d": "24/12/2026",
+   "c": "chuva",
+   "v": "G1",
+   "t": "Sobe para 3 o número de mortos após deslizamento de terra em Franco da Rocha, na Grande SP",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY0s3N3o0VFNXMlh0VzMzMFFJQzU2ZWRfY1RiYU1FNHQ0RjJPZXQ1VDZRWWVKUEl0ZmhaLUx6c1JSS0xiaWp4YTV5ZXN2Y3F2dl9TNTdkUFFVS2RoZEdnQWFrZXQ2V29iT2htVEpFalhFQVBhSmN5OXJoUWJrOUZYSG44cFhVN1EwQ1hULWNabTJvRmlVVWRvQW5fWUdYTzd4azlNaGY5ZzRERU5GT1FDVzFOQUNmajUxLXhaUHdfQ0ZUWDhPb0tWeWd2amdybnZJ0gHfAUFVX3lxTE1LdVBnQUlfeFN5YkRPNUw3djBDc2wwRGFab0FXRHN4MlMyZXREWGVreTFTVHhtN0JIc2FzYXVNR0I0anBaZWhXY1BUc3lYVTlld3diclhJSERYNnlISEZvWDNBa2t3dzZyc29QOUNlVHdIQXBKaTQ0OE1ZZTRSRmNEa19rNkduUG5oT0E5RWMyZUYzMzM1QmpFVGp1OHJnYmtPbHhPQnN3Z2Fmd3k4dEtYRkRhQWtBeWtYYmNaR1RvOVNlR0ZNWFBRekVVcThUY2tjUWtteloyalZOdG5LWVk?oc=5"
+  },
+  {
+   "d": "24/12/2026",
+   "c": "calor",
+   "v": "G1",
+   "t": "Natal terá onda de calor em 15 estados e no DF; Rio pode chegar a sensação térmica de 45°C e SP deve bater recorde",
+   "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQQ2JFYnJvWWZyS056dGh5OWFtMlgyVFJ5cTZ4OEY4cWZyZWMzR1RoeWhONHpYS0V6OUJtb3l3MGVwYmpHanliTEFzU1I0Z1BwQjR3X1FXbVdkQ3FqOHk2U2t6YXFPM2tVY19tOXBOaWd6REpoRUsxY2xiMkRaZUxMQnpENmdPcWM5YXJyMVB6LUZnYTBZYm10ZDVxQXNHT0dhbHpqQWlDdldubTFzOGdYT0diek5fLS02ZVlLWXNaMlRESlhxWFNnMFpmZWFHX1QzUlNkNm9kcndZYlFQXzVqRjNULTRVMEN2Ri1uTjBYN1dOR2o2cHBYQ2lUSFNPdjhDd1HSAZACQVVfeXFMTVRQNzQyMXNFc0tuUHIwX2szNXhHOWhGUEtsQjFGZVAxZ2tIQUc4eDU1QklmZ0xMUGN0ZEYxbmpMMzI4MnhHUUJCeW9qOWdUQzVCU2IzdnVHQmZnZFZVZzVtZHVmQzZxbFBJN2lQSkpaU0I3MVl1blpTUXd6WHhRbzJhTzZCZ25INVlfY2pjWUtaUUg1UkZUOWxkanpXOTUydjJIRWRiSjU2OEp6U2xHcTU2WEk1TkVrdXNOR0ZNcThsekQyQnduUHQ4R21FdF9LTkpVWURONEExSjNHYTJJZzBsT2JfSDVsS3ZlY3BYYnRQMHRuNVR0VFVCRzJONFVtMm9Ha3FMTmQ1QWp2dktBQ2g?oc=5"
+  },
+  {
+   "d": "24/12/2026",
+   "c": "chuva",
+   "v": "G1",
+   "t": "O que se sabe sobre deslizamento que derrubou sobrado e deixou mortos em Franco da Rocha, na Grande SP",
+   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZGF5RlFwQlpPSHRXRGUtR09meXEtTjJYWUNvZnlaT2Z1cjIzeGhic2ozUmxUUU4zWFdvU05SZ093Q2xiLWRKT1RPVzVJcHlSZEstdFJWd3cyckd3eDB5MHo2enc5TVFYUVh3cGI2U0lwTGxGRlp6a0FxQ0ZwNVkyNkhLSVFabUU5MUg5a0hMSmRTY1JqZVU5Q0hkY19lTnpkTGhwTkdCSXI3QjN4cm5yNlhPMXJVVjJ5UUhVd0JTNEtaYUxQVW9iLTM0R3ViRXhYNWpBQjBsOTJhRTluNUxpYy1lX01wRnZxTTRpN0RKWXpEd9IBgAJBVV95cUxNSG9IVWppd2RmQ0wwTHdhMl9yYWVaWFB1aEVIcVV5b2o0TDNqaXU1QXhGV2RBcWJKRWo1QTJxOHlLXzBPb0pqaTczaER0TXpBaUkzNjRwRjJFM3QtWGc4Skc0eFJqb3ZqaTdDVlBKNE82Z0RHQ0FfaDBIaHg4bldYSFN0dnY2eGNuRUdfSHBXVVFoR0Q4ZXo4blBlVG85WmsxYWdSLUt0OXl4YzRKRDFPZi1WWlVEekhQZF84UjAtNFp3eU9JOWd4UExocDlUdXlwajJsVFM2MWt3WE9oNkJPOURVdkRSWkFpVnFuN0ExNm1fR284bU04U0JMSGxZNTJp?oc=5"
+  },
+  {
+   "d": "23/12/2026",
+   "c": "calor",
+   "v": "SBT News",
+   "t": "SP registra 36°C e bate novo recorde de calor em 2026",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRnA3RDEwVTNsQmlPYXg1cS0tUmd6NzRMejBXemRwV2NfZVBaSjAxZnJkWjJLUFZtd1JPZDRKLUl0QXBFRWZmVWpfYlVxREFYdDhtX3N3NldzZWw2UUFZeFhSandKaDQyMjRiTHBNZUM0VFJ5bExpS3NVNGk4dW5YOEVwNGRDS09nZDlDU29BOEQxVkF4N2ZfMlZMaw?oc=5"
+  },
   {
    "d": "23/12/2026",
    "c": "calor",
@@ -24,41 +59,6 @@
    "v": "band.com.br",
    "t": "São Paulo registra alagamentos e ventos fortes durante temporal",
    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMkdWOEV3SGRiZ2ItR3ZFUDFyVVRkZkVVR0k1Q2lFU1lGUDRTWU96QjZ6c0NqOWhwbGl0Q296eVVkNGpOQ2V1LVNRYjBDYjg3VUxNQVozM3g5SzJBVHQxYWxsUG1IS3JOUllQcUlBQkpfWlNsbE1GTDlSaWtaMWUwbWNsa1A2N245NXlQa3ZtN29pMlU2UEZXdVFPal9nODQyaEl5RkJn?oc=5"
-  },
-  {
-   "d": "23/12/2026",
-   "c": "alerta",
-   "v": "G1",
-   "t": "Chuva forte alaga ruas de Mogi das Cruzes após alerta da Defesa Civil",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQN3NUOGhmUm1kajNUUTUxZHk2bWV0SVppSFNhV01QcjV4Qm5LcllNc25BdVpHX0JfNGZUakgzWTZGSWxQZWxNOGRjT3BnOVQzcDZIS3V6Z2FHTmJIbGtlZlRPZjFZM2RSSDAzR1lNZ2FmYk9WZUs2OE9UMDJXbWRpcFJqa3kzOUEwaVkwOXBRaV9laS12dzFNN0VKVTZhWDhiZjJXMlMyYjFGdmdkMUlNMnRBZ3ZsZ3ltcHg5dHA3NnlUQ3FURVl3a1psQndqYWp3R2FFN2UxMjXSAecBQVVfeXFMUEVIYWxZUGR2VFpPUS15ckRRNkluTElLdk9MY04tcGhFUnpGNlgxTmE0WnR6TlA2Q1dNUTdXVWZxdGR2Q3FZUTlHamRTTVpyeTdYX1FuS2dxbjdyUzR4RXJhUWFkTm5MTGthOUlVMHZleVRjRzN5X1JMVFZ5V3ZhVUJFMENEMllGMWRxejBWeEpuMFdrM1p5UXFYVk1FYzdnUVZvbTY4VXl3Rl9uMm93d2Q5ZlIxbkxFeUJmQldiZUZDYkIwUWVWdGxuQk5oXzBnT1h5WWpXdkNIQkxQd3NVVXlQQm5ZMUtJ?oc=5"
-  },
-  {
-   "d": "23/12/2026",
-   "c": "calor",
-   "v": "CNN Brasil",
-   "t": "Calor sufocante: com 36°C, São Paulo bate recorde pelo segundo dia seguido em meio à onda de El Niño",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNRy1vMVlYbG5ZVkJ1amtiZnFtTk82YlpMbUJSaWZmaHNGd0ZpMFJFclhyTDNHaGVaTmt1czFmRXZ5em5fUXFxOXVNYm9ydWJnMlFfM2pwMkE3aWVYYTgza2QzaUxrMU5ZWmY4Qlh5cWYyT0prVjBFYl9mRTl0aVJ5alR1dk9NaDI3OEs3X3A2dHRHWEVPb1dSLTY0cVV6OS1BLVR1OS1xVlFsbHhnLVpsSGhSeDRDd0czT3cyV1VXOHhhTGthTVpqYU5PMWkzTXVkVHg0U3E1elJ3WXlpYkc2Rw?oc=5"
-  },
-  {
-   "d": "23/12/2026",
-   "c": "chuva",
-   "v": "Metrópoles",
-   "t": "Zona sul e leste de SP entram em estado de atenção para alagamentos",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWmw1RjYyMEFPaXRRbWp2bFpMbFB5eDZSajhrdFpneFVIWWN5emQ5ZjRQWWFwbnRybGFCZ19iUFJoZHJOaGZBZl95T2U2Z2ktUHNtVDVsRTZBVk12WF9ZMmpjbEJCXzVoNzV3NlphNk9xZk1XYnVLYzN4TEJZNU9Vblpra1NyY1NvMldYaGVmMWpxNHlxTnBmSnRDWlNaMU1fSUlleGlGZw?oc=5"
-  },
-  {
-   "d": "23/12/2026",
-   "c": "calor",
-   "v": "UOL Notícias",
-   "t": "Com onda de calor, SP bate 35,2ºC e tem novo recorde de temperatura do ano",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObjMxR1Rkd3M1a2dLUUFJQkM4N0ZEZmxzLXNJOU1oSFdYM2JJc2cwb0JtM0w5WDRJZmVzRVBjMjlFZG1XZFdkcWZrX1hCVGl2dnFxNzQ1Yk5DblRxcGVPUElqYWc2RGd5N3ExVHM0S0xnWlA0RHl4cEIwUXI3VWlBdGZLRzVldjB6VWZUSnE3TzJTVzAySE05dUVHaDZnWklhaFE?oc=5"
-  },
-  {
-   "d": "23/12/2026",
-   "c": "calor",
-   "v": "G1",
-   "t": "Regiões de SP entram em estado de atenção para alagamentos após calor recorde",
-   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc19Malg5QktpZ2lab3o0dVlFdjBvcEl6WU5HVm1uT2V2aEFwVzJQZjI0alhDWkpRYnZMUXlad0tMWUZSVW9QOVVjMkVlc19KS01fQk5iOENHbTQyYThhX2N1QjJ0b25SWlV3aGFjQUtqMEFSU1hoWVgyeHJ0OGYwcTMxbXBZelM4clk5SlRPRkFMZEZoSzVwZDVFVHF1Wnd3YzdxcVh1LTd5bFFqTHh6QkhLaG5aTzY1ZUxj0gHKAUFVX3lxTFBVeGpxaHRyaGFkSXJyZFZYOS1ud3F4NlMwbjhSX0Y0YWhzY2VRamRTWFRidFZvT3MyekxaenMzZnRzYi1aRGl0Z2E4N0pBTjJXeUxnVXdJSlpySDlGS1ZEbGhNRlBKUF80YlVYTlZ1UUtIaW5RVWlCaVhQLVZqQlJDRTZWT3E5Yzh5RlJQSW5aVTBmblBNaUhMVW1jVUZhQ3ZuWGVqN2RHSUVaaU95Q2hSeEZZNDdYZlBXM0VmajVVd19GOXBhNFVaWHc?oc=5"
   }
  ]
 }
