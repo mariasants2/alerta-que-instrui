@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-25T09:20:56Z</updated>
-  <dc:date>2026-12-25T09:20:56Z</dc:date>
+  <updated>2026-12-25T16:44:22Z</updated>
+  <dc:date>2026-12-25T16:44:22Z</dc:date>
   <entry>
-    <title>INUNDAÇÕES</title>
+    <title>GRANIZO</title>
     <author>
       <name />
     </author>
-    <id>205665/2026</id>
-    <updated>2026-12-24T21:25:05Z</updated>
+    <id>205702/2026</id>
+    <updated>2026-12-25T05:31:29Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205665/2026</identifier>
+        <identifier>205702/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-24T18:25:05-03:00</sent>
+        <sent>2026-12-25T02:31:29-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,16 +23,16 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>INUNDAÇÕES</event>
+          <event>GRANIZO</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
           <severity>Extreme</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-12-24T18:25:05-03:00</onset>
-          <expires>2026-12-25T18:20:00-03:00</expires>
+          <certainty>Observed</certainty>
+          <onset>2026-12-25T02:31:29-03:00</onset>
+          <expires>2026-12-25T03:25:00-03:00</expires>
           <senderName>Defesa Civil Estadual do Rio Grande do Sul</senderName>
-          <headline>Defesa Civil:RS: Alerta VERMELHO: INUNDACAO do rio Quarai. Risco MUITO ALTO em Quarai. Valido por 24h. Evite areas inundaveis. Emergencia: 190/193.</headline>
-          <description>RS: Alerta VERMELHO: INUNDAÇÃO do rio Quaraí. Risco MUITO ALTO em Quaraí. Válido por 24h. Evite áreas inundáveis. Emergência: 190/193.</description>
+          <headline>Defesa Civil:RS: Alerta VERMELHO p/ tempestade c/ GRANIZO GRANDE na prox. hora. Risco MUITO ALTO de destelhamento. ABRIGUE-SE. Emerg.190/193.</headline>
+          <description>RS: Alerta VERMELHO p/ tempestade c/ GRANIZO GRANDE na prox. hora. Risco MUITO ALTO de destelhamento. ABRIGUE-SE. Emerg.190/193</description>
           <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
@@ -41,17 +41,31 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Quaraí/RS</areaDesc>
-            <polygon>-30.408,-56.447 -30.406,-56.445 -30.403,-56.447 -30.399,-56.45 -30.395,-56.447 -30.394,-56.444 -30.392,-56.443 -30.391,-56.443 -30.389,-56.444 -30.39,-56.446 -30.39,-56.448 -30.388,-56.449 -30.387,-56.451 -30.384,-56.453 -30.381,-56.456 -30.379,-56.46 -30.38,-56.465 -30.381,-56.469 -30.382,-56.471 -30.383,-56.472 -30.385,-56.474 -30.387,-56.478 -30.388,-56.479 -30.389,-56.481 -30.391,-56.483 -30.388,-56.49 -30.39,-56.493 -30.399,-56.488 -30.399,-56.482 -30.391,-56.477 -30.384,-56.461 -30.384,-56.461 -30.384,-56.461 -30.405,-56.45 -30.408,-56.447</polygon>
+            <areaDesc>RIO GRANDE DO SUL/RS</areaDesc>
+            <polygon>-29.63,-53.209 -29.845,-53.16 -29.809,-52.709 -29.508,-52.8 -29.63,-53.209</polygon>
           </area>
         </info>
       </alert>
     </content>
   </entry>
   <entry>
-    <title>TEMPESTADE LOCAL/CONVECTIVA - TEMPESTADE DE RAIOS</title>
+    <title>GRANIZO</title>
     <author>
       <name />
     </author>
-    <id>205666/2026</id>
-    <updated>2026-12-24T21:31:22Z</updated
+    <id>205703/2026</id>
+    <updated>2026-12-25T07:59:13Z</updated>
+    <content type="text/xml">
+      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>205703/2026</identifier>
+        <sender>CENAD-SEDEC</sender>
+        <sent>2026-12-25T04:59:13-03:00</sent>
+        <status>Actual</status>
+        <msgType>Alert</msgType>
+        <source>Defesa Civil</source>
+        <scope>Public</scope>
+        <info>
+          <language>pt-BR</language>
+          <category>Met</category>
+          <event>GRANIZO</event>
+          <responseType>Execute</respo

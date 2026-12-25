@@ -1,9 +1,44 @@
 {
- "atualizado": "2026-12-25T09:21:37+00:00",
+ "atualizado": "2026-12-25T16:45:11+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "25/12/2026",
+   "c": "alerta",
+   "v": "Folha Metropolitana",
+   "t": "Onda de calor em SP: Defesa Civil alerta para temperaturas altas nos próximos dias; saiba como se proteger",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUjFhRHRobEI1Z3hNeDFFeG9QZ0F3TldWcl85UW9DY3BLaWRmd3R6em5PLU1oTExJT0d0V3hNc3BrWnNOQ3hhNFBKRzdPeF9zQUZtNkVTYl9PejVHeEN5Q2k2M1lsRldvOFpobHQ1NGVoZlZNcmpWQ3l3UzQ3bGZYNFV2Ty11cFpGVTl4cmQ5Q0JNV2E4WFBLQXF2SW54S3RJS1d3Mm1RRnRBcnJjUDBWYnJCZ2ZhNGlid2tSaEhiTlFxRnJQa0x1UGYtM3dOMzljZWRGVUFR?oc=5"
+  },
+  {
+   "d": "25/12/2026",
+   "c": "chuva",
+   "v": "O GLOBO",
+   "t": "Deslizamento de terra deixa dois feridos na Zona Norte de São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMldzTkg3UmNhZ2xJVHhwMkVBZ29tdDI4QkE3TTYyVVRMQXJkUXd0Q3BBakx5QXI0bnRxcEVpbGJoMDlWTzZpT0hFV1UwVy1CR1JrM19ibnZwamlhT01CcEhObzFzcndwd1JJQzFQTGNsakM4ZENMMlktWWdZOFgtc0ZmYkMyUzhXRk9xUFRISXhKTUJDUkw0UnNJNW9oNG9QZ0JyN2JwWXlNQ3BoX1BRYjVsWkhqWFF4MC1LTUY1elZwNXAtVXBaTGNBODhQWk3SAd4BQVVfeXFMT2xZOU5ERnFtOWNybFRPTFR0dTVieWhTZ0JYd2FYQXlUOGRja0p3R0t5ekRIeXhWck0wcGgyNmRxeHR4QlRKQmVFcWR3WklCbzh1bkMyTFlCSWlBZnVUNjlLNXhpcE1kT2VxRjV3SHhwb3VZSDIxZFNuYkk5bUpqaWxUYmtCMFNFMEhSMUlZYXRwMm43ekNvY19uS0lJSDhlSE9SWFNIR0kwU2l3ZElCbjlzNnpIRDhnZlFweUxINWdlNkwtWXZQLVJ6TzNKamJhQ1l1Q1lDemJJbmYzNlV3?oc=5"
+  },
+  {
+   "d": "25/12/2026",
+   "c": "calor",
+   "v": "Estadão",
+   "t": "Calor persiste em SP, no Rio e em outras capitais, e temperatura pode chegar aos 40°C no Natal; veja",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxON0VWdEJPN3NJakk4SGtPZjRHaHd4bDJVcFVNRnFfY1J1TFFFQmhZNHdwWVZCTmthR3JCWmtBME8waEd5V0U2TlNyZkdSTnR6R1gzWmhweWYxV0lINUZma3NpTExuQk9tV081REQzZURzZXdmY0FaZ29Lc3FUOEdhZUVMeVNjZElrMkhNN1U3bkdQN2QyTnRsekZMWjJ3U19iQlZTM0tCbHJhbEZYc2FKSkhPRnN6ZlBNMHU2MTY3ZWg1SERoeGk1WXlJOXlLdUwt0gHWAUFVX3lxTE5zV0ZNM2lHblVveG81TUdlZjREeFZaWDM1WndtZWRpaXBtUzRhWXhKRFV2WXBSRDUzZXI4YjNJM2NaLW1JeFhBQkFleTFJUW82bUlrS09oay1JcXNTT1pIOU9RalZ3ang5SVpidlFnUlBXcUpQTnJVQ04tQi1MSHB3VU1Uc19rR0ctemtIa0ttTUxHV1JGMF9mVlVLd1VrTUN6SWVoM1JEQjNLbDlVdnUyQkdrQWlDS1FpQVRydWtiYUJpeGtLYktLaWhGM0RScWkzcUVtVHc?oc=5"
+  },
+  {
+   "d": "25/12/2026",
+   "c": "chuva",
+   "v": "Folha de S.Paulo",
+   "t": "Deslizamento de terra atinge residência e deixa dois feridos na zona norte de São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcnF4RWpzTGJFbGpEUW16YTBjME5EMDNSRnU4a0otMU9oUWVvQno1WE9pb2dMLUQ0Qko5cVB2b1FScFdpTGJyMWJ1ekp3YWxyX0syVE9zXzNDOG44TW1QX3FpM3h6VTFrLVJJUEpwbjhqQzY1REVYR3lrU1Y5Z3FqNXQ3ekMtalZRTEdZcUtwZTJWQkcyMWZLZEdGTjBSNjJYY21OTVBPMHpEbVpJRGVkQWpNYl81VXVPZzJQRlYwSW85emp6OXdJT3pSOXBUeEM4T3NPUkNYWWU?oc=5"
+  },
+  {
+   "d": "25/12/2026",
+   "c": "calor",
+   "v": "Metrópoles",
+   "t": "Onda de calor: SP pode registrar novos recordes de temperatura neste Natal",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYkNuSy1nZTJ5NW9IcDdwaTNLZFN3ZmE3OHRLYmJnZHNlY0hoQ2VTVnhXYzRMTEZZWkhiTG5ic2JWRzB5dmxiTHZQekhDTGl0bGFmQnR2X18yU0RhTVJDY3dnUnJkNUQ2VXdOaTZuclRhV3pPRHoxSWVwZWxCQ0ktV09aX2M2OFg3UlFqbTdpX1dBYnQwZVoxZWpwSTRNZXBrWjY4WjdnYTVSZ3lWSEZB?oc=5"
+  },
   {
    "d": "25/12/2026",
    "c": "calor",
@@ -24,41 +59,6 @@
    "v": "G1",
    "t": "Justiça decreta prisão de suspeito após deslizamento matar três pessoas em SP",
    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa2l0dHZTZy05cGlMbm51SmdPU0VRYmtOaVNJTV9yZ2dXdzlkNEo3Si1FSkpqRjk1bEMzYnU3MjhhWEd2MUYzQTdaVUVoelFZMTM2QllmZzliTkFWOWVxbG9SZjlIS21la0R4ZzFHbjg0UHZNclB1NUVkMHd1MDF0RG9KZ0lPWFh5WnRJdUhVckM2UkMwa3RxWEI1YWh2SG5JMVJ3QXJaSG5SMk0xUE13ODBkQ1FGSTVUZ0lJQ3VPT0JyNWZLcm5PQ2RoSWxIakpmUEtmWVNn0gHkAUFVX3lxTE1Xdk5XbmI3X1dZMkdNQmtBeUl5azJwQUEtRFQtUGFEMzBuSC1ielB3VV90Y2xjTDhxeDNuRHBaZFFFb1dOY0NMQUZ0R1FVOGROUVlCLTZ5OUtBNmkxZ1dQNEpRNVprSkVxNEV6U1JJZ29QNVBIZURMSHEwOUFUcHNQNmpab0pxMTZoaVVrVXJrQVdSNnF0V1doN1ZLRFVOZllGdUEwRnF6djhISDNDTTF4c2F4bnlXWFNCdTkybU0xVGJuQ3pDczZXREwwVHBoUFU3QVZzOUhZcDV0amJoRGE0UFl0SQ?oc=5"
-  },
-  {
-   "d": "24/12/2026",
-   "c": "calor",
-   "v": "G1",
-   "t": "Onda de calor: cidades no interior de SP registram recordes de temperatura no ano com até 39°C",
-   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYktLcXdTcncydEhPai1nUWNYTXB1WWNfMGhHZHdMNmNQMnB0NkFPbTBZaUhGNzZCMmR1M2pTWGRlcHljeGRsVkxWVGd5ekRXN3Z6bjhxRndMR2FFYkVxVzJ4aWMzTDA0bXNKVG9QMzJncS1lUFVqbG0wd24xaV9pdnFSVEpsZ2o2NFJZVXB5dWp4clM5M3ptZHdYTlQ5aUF0VUFqMmtnVVV3bVJqOGNhamtuemhIN19ydUJJZFk0RVUzUlRPUlpQVzM5Qk9JLXZja3VRUXJiR1F4WVFvYnc4WFhHQ3Qyd3AzVEJF0gH6AUFVX3lxTE1UNnBkdFp6Z0JEZ0xLdjZCOE1NMU0yU0NYVVM2RnZWNjV2aXJyWGRHcVIyd2VLc01MSGFlTTBiSXpjaVQwa29sRlNlMlMyOGVnb05feWVoZkd4bTF2TUUzeTVJeHBTWjl1ZW12U19oeUhjVlFpSlZZMDBoM0VMVUttM0UwRDZVSnNSVXJRYUFDR25nc19nME5NYzFxOUZXR0kzSW0wRnpSLWF3bktfUmEzeGtVeG9mbXAxU3NXUWd6VmpjRVpQVUNFMnhGeGhONlVGbUV2elBEdHU0TjUwSU1wN3VfNkNGcG5LSGwwanhXYWdLVzFBQnd5WEE?oc=5"
-  },
-  {
-   "d": "24/12/2026",
-   "c": "alerta",
-   "v": "Metrópoles",
-   "t": "Regiões de SP e Marginal Tietê entram em estado de alerta para alagamentos",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTDFWdVdHckhvWFA1QnoybG1NcW9ENVhEUDFvaFVOS2hPbjFHaEc5U0Y3YjBhM3B0a3UzUlE0WmJqVDlmTnBzOU44NzF4czE1aDRHZGhXMXR2NjN0VzFDLUJ1UjRZb3MxLXlVT1FqTlRaVFBlQ05ZblBlaGx2VnIxTnE4TDhzTktHd0pYRlVDdE5DLUQxOXFSd0NiM2FmM0JuZkZvT2JoaFBfUE1GZmJ2RA?oc=5"
-  },
-  {
-   "d": "24/12/2026",
-   "c": "calor",
-   "v": "VEJA",
-   "t": "Natal será de calor e abafamento em São Paulo; veja a previsão do tempo para o feriado",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR0dqckxfYjZ4dUptbWNVdFNibXgxbXZwR2RhZDhmaFBwa1JuZjF6VDZ2X0lvd2JyR3N5OWFpcXJUQUxhaG1uVXdOOVNtUDgtUUJrcUx5MmJ0YVV3NjY4bVAxSU5vdTBfU3AwNGZCOV8yOW1kcXMyS2J0U2ZzOEhIMjEzZkN4SnhiUWdqTTlfeklXM2lCaUVUcUQ3eC1lajAtTGV3ZFhNalR5UTh1cTloYXZQTGZIdlZfVUZOZEUwaTZCM2M?oc=5"
-  },
-  {
-   "d": "24/12/2026",
-   "c": "calor",
-   "v": "Band",
-   "t": "Calor de 36°C provoca chuva e coloca SP em estado de atenção",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcXNudTFtdVl2bnlQenloS1JpaVQ1cXV3RHZJR29XcHRKSGVKcnM4WGpqNDVoTFBLVTlGQl85SW9qUm5EN1hxNTlQVFNvOS1DeGlSRXc4MzFqdl81V0hDdEU2TUVoaHpYbDNqamRsS1lnNkVoS2xWV1FGdGV3anZEczNIdjBYejNlZkk2ZUQwOXZRYmZlWl9WX0ZrSQ?oc=5"
-  },
-  {
-   "d": "24/12/2026",
-   "c": "alerta",
-   "v": "R7",
-   "t": "Em São Paulo, temporal com granizo provoca alerta para motoristas e pedestres",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY0RTZ0FBQTZCX2N3TGxDTGV2VnJUcUFCdnVLRW9nQkdyVFZybWc1LWxEVGstV1dBRWFUc29LQXNMZEpLLWl6M1ZheDY3UGtBRXpjRXkwOUppRkZjdlhZSFNrWHJlX24xZ1lHSVFZcldHVHFWMkxxU1FCcTM1SFNFTENrYmR0QVlVWDF1ZlQtcDN3bVZzbUY4cWFOeHkxRk51TGoxVm9mcVFITWFLYktfak5kckU1N0hWRkVXbFo5VW5jU2REeDR3?oc=5"
   }
  ]
 }
