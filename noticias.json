@@ -1,22 +1,36 @@
 {
- "atualizado": "2026-12-24T21:59:36+00:00",
+ "atualizado": "2026-12-25T02:24:41+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
   {
    "d": "24/12/2026",
-   "c": "alerta",
-   "v": "Metrópoles",
-   "t": "Regiões de SP e Marginal Tietê entram em estado de alerta para alagamentos",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTDFWdVdHckhvWFA1QnoybG1NcW9ENVhEUDFvaFVOS2hPbjFHaEc5U0Y3YjBhM3B0a3UzUlE0WmJqVDlmTnBzOU44NzF4czE1aDRHZGhXMXR2NjN0VzFDLUJ1UjRZb3MxLXlVT1FqTlRaVFBlQ05ZblBlaGx2VnIxTnE4TDhzTktHd0pYRlVDdE5DLUQxOXFSd0NiM2FmM0JuZkZvT2JoaFBfUE1GZmJ2RA?oc=5"
+   "c": "chuva",
+   "v": "CNN Brasil",
+   "t": "Deslizamento atinge casa em SP e deixa duas pessoas feridas",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQmVoQm80Zm5JMGp3M2g5bUZzWnBTUVFLd0tjS2d1SVc2R2lHOWtjMWY4VXJUQ21WYjNDWWpMMTZkQzczOXRsUG13NXZrbVgzeWltb0NxWHg0akpUZmNXR2ZBY25MVGEtZ2tnMUR1ajZDRFloUXNGZWptT3FFYmtXZnBsbVR2LTc3YXNoSXRPNzlSM0UtU1NyRTZBTk9TSjhtY0hobFl0T05mSS0yTkE?oc=5"
+  },
+  {
+   "d": "24/12/2026",
+   "c": "chuva",
+   "v": "G1",
+   "t": "Justiça decreta prisão de suspeito após deslizamento matar três pessoas em SP",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa2l0dHZTZy05cGlMbm51SmdPU0VRYmtOaVNJTV9yZ2dXdzlkNEo3Si1FSkpqRjk1bEMzYnU3MjhhWEd2MUYzQTdaVUVoelFZMTM2QllmZzliTkFWOWVxbG9SZjlIS21la0R4ZzFHbjg0UHZNclB1NUVkMHd1MDF0RG9KZ0lPWFh5WnRJdUhVckM2UkMwa3RxWEI1YWh2SG5JMVJ3QXJaSG5SMk0xUE13ODBkQ1FGSTVUZ0lJQ3VPT0JyNWZLcm5PQ2RoSWxIakpmUEtmWVNn0gHkAUFVX3lxTE1Xdk5XbmI3X1dZMkdNQmtBeUl5azJwQUEtRFQtUGFEMzBuSC1ielB3VV90Y2xjTDhxeDNuRHBaZFFFb1dOY0NMQUZ0R1FVOGROUVlCLTZ5OUtBNmkxZ1dQNEpRNVprSkVxNEV6U1JJZ29QNVBIZURMSHEwOUFUcHNQNmpab0pxMTZoaVVrVXJrQVdSNnF0V1doN1ZLRFVOZllGdUEwRnF6djhISDNDTTF4c2F4bnlXWFNCdTkybU0xVGJuQ3pDczZXREwwVHBoUFU3QVZzOUhZcDV0amJoRGE0UFl0SQ?oc=5"
   },
   {
    "d": "24/12/2026",
    "c": "calor",
-   "v": "VEJA",
-   "t": "Natal será de calor e abafamento em São Paulo; veja a previsão do tempo para o feriado",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR0dqckxfYjZ4dUptbWNVdFNibXgxbXZwR2RhZDhmaFBwa1JuZjF6VDZ2X0lvd2JyR3N5OWFpcXJUQUxhaG1uVXdOOVNtUDgtUUJrcUx5MmJ0YVV3NjY4bVAxSU5vdTBfU3AwNGZCOV8yOW1kcXMyS2J0U2ZzOEhIMjEzZkN4SnhiUWdqTTlfeklXM2lCaUVUcUQ3eC1lajAtTGV3ZFhNalR5UTh1cTloYXZQTGZIdlZfVUZOZEUwaTZCM2M?oc=5"
+   "v": "G1",
+   "t": "Onda de calor: cidades no interior de SP registram recordes de temperatura no ano com até 39°C",
+   "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQYktLcXdTcncydEhPai1nUWNYTXB1WWNfMGhHZHdMNmNQMnB0NkFPbTBZaUhGNzZCMmR1M2pTWGRlcHljeGRsVkxWVGd5ekRXN3Z6bjhxRndMR2FFYkVxVzJ4aWMzTDA0bXNKVG9QMzJncS1lUFVqbG0wd24xaV9pdnFSVEpsZ2o2NFJZVXB5dWp4clM5M3ptZHdYTlQ5aUF0VUFqMmtnVVV3bVJqOGNhamtuemhIN19ydUJJZFk0RVUzUlRPUlpQVzM5Qk9JLXZja3VRUXJiR1F4WVFvYnc4WFhHQ3Qyd3AzVEJF0gH6AUFVX3lxTE1UNnBkdFp6Z0JEZ0xLdjZCOE1NMU0yU0NYVVM2RnZWNjV2aXJyWGRHcVIyd2VLc01MSGFlTTBiSXpjaVQwa29sRlNlMlMyOGVnb05feWVoZkd4bTF2TUUzeTVJeHBTWjl1ZW12U19oeUhjVlFpSlZZMDBoM0VMVUttM0UwRDZVSnNSVXJRYUFDR25nc19nME5NYzFxOUZXR0kzSW0wRnpSLWF3bktfUmEzeGtVeG9mbXAxU3NXUWd6VmpjRVpQVUNFMnhGeGhONlVGbUV2elBEdHU0TjUwSU1wN3VfNkNGcG5LSGwwanhXYWdLVzFBQnd5WEE?oc=5"
+  },
+  {
+   "d": "24/12/2026",
+   "c": "alerta",
+   "v": "Metrópoles",
+   "t": "Regiões de SP e Marginal Tietê entram em estado de alerta para alagamentos",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTDFWdVdHckhvWFA1QnoybG1NcW9ENVhEUDFvaFVOS2hPbjFHaEc5U0Y3YjBhM3B0a3UzUlE0WmJqVDlmTnBzOU44NzF4czE1aDRHZGhXMXR2NjN0VzFDLUJ1UjRZb3MxLXlVT1FqTlRaVFBlQ05ZblBlaGx2VnIxTnE4TDhzTktHd0pYRlVDdE5DLUQxOXFSd0NiM2FmM0JuZkZvT2JoaFBfUE1GZmJ2RA?oc=5"
   },
   {
    "d": "24/12/2026",
@@ -34,31 +48,17 @@
   },
   {
    "d": "24/12/2026",
+   "c": "calor",
+   "v": "Metrópoles",
+   "t": "Temperatura pode chegar aos 39ºC em onda de calor que atinge SP até domingo",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSk9ReFpiM0hBakE2QnAtQ0M5bFJKME5lNXVsTUY0Ny1hS2d0Wkw4VjBpdkpWWG83blpuUDV0a2Y5SWxOdzl6eDRUMnZuZDVJMHJkWFh3SXdGQXNqU25GblZ6Tk81a0dESW9mamg2ZVRDOS00MER5UVY3TDE4NmZ0Tm04clE4MHJLRkRWcXFHNUtwRTNoLXVOUTkzMFZndjYxeWxvWWlFSkhQY3B6X21BWkh3?oc=5"
+  },
+  {
+   "d": "24/12/2026",
    "c": "alerta",
    "v": "G1",
    "t": "Defesa Civil emite alerta severo para chuva forte e risco de granizo após SP bater recorde de calor; ventos interrompem duas linhas de trem",
    "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOakdGYkZWUXRqVXhzdmdVbElFdlYwVnVjRHFoeVR3aHI3MkpZbnJVTmdUa3FJbWV5Q3JCMVl4dlRuVG9tZ1JkVFV6bGlHNUN2N1NaaUpsUi0yR1FiV3lWNlFxM2hvSmdfNFFWNzg1OEhaM1k0VkxWQnI1T2Zxc0JJUk0ydW5sbXlEblE2d285cDF2U3VMTmxnRFBHbTl4OW5nRUE1MDdjbDRhc1QyLTViZUk0ekdpSnRuTTBlUVo1cDNNUUlwNjlHS254bjFsUEF3aVJ4RjJ6a01HRXh0Zmg4T3k5YmZJaXpHdERHQ0p6NzE0aW4zRDZ2X3IyY3psWXROSGJLSHVQdE5jZ9IBmAJBVV95cUxQU295dWdkM2RsS3p2emlvQlpsclp1NUM2empzN0NnRjRwT2xJdVNtbzFzZkdROGEwdHpsNTB0dmdJX0s0VEdUQm1KUERUWFM0QjlDQ1l2ZXBBUlFMRUpIdWhoZ3ZGS01EN2lnczBIZGNVNHQ0TGxibFg0aFhkUVdJYmJEakFjNGZxYTNBWmtyQU1SeU12RmdqTWpFajU2SnZPM3hrcEFzNm91NFNDU3d5VkpDUUNMcVkzZXg4OEMtM3UyRkgwTG15TmNXZnhpYUlQQmZrWmlNdEVYV3RNNXFIZ21adF9kcVZPWnRUUS1GdElNQnBlRmlJbEh2OVE3SVNSUmxFaXBoanA5ZTVLazdqS1oxV2NWMVhI?oc=5"
-  },
-  {
-   "d": "24/12/2026",
-   "c": "alerta",
-   "v": "CBN",
-   "t": "Defesa Civil emite alerta severo para chuva forte nas zonas Norte e Central de SP e em Guarulhos",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMHdIOTlpeXBsSXR4QTFHS1JCQnVaZEp0NDJDUDhReUE5TmkzcVJJMjl2cE4wN0tvSHhUYzA5VVZKaER6eUY2TmRUS2VnMG5QQlpoZjVSMDQxQXRFWTN4Z2x4YUFfajV6STYtbFl6Mm5QVHlNNUJxM28zYmNZbzd2OEwwRXg0UGMtUC13RlF4YmN2YjNZQVY2Qm9sMmRhREhUZnVVbUVvZ05LNDF1QlNFTFZUZmNSZFU1VXpKa2I3ZkMxbFk1ZzVLc2wzc9IB2gFBVV95cUxPOTVFUGJnZVE4YmxUTzk5OHp1d1czVVhUVFd6NVcyUHVSQjgzRjN2aTZRRF9ERUR5M1JZaEhVb21jZHc0S0lGb09wR2twaVdfSXNVTi1jSmRDVHpVQzdrZ0JLbUpEaWNHU1Y5Y0dudGpyQkVrUkRyRzZwaHFDQ1BZZi1aTzVlMy1weWNkckNLUDhlbzM0NG9YbVdlY2VwM0tadUluVnRYejVKVzRzYXlzRXhJeDBLdG1UOWFyU2wwc253NU5WNzBQNWpWUTQ3RHZTeFdJRl9xaHh5Zw?oc=5"
-  },
-  {
-   "d": "24/12/2026",
-   "c": "alerta",
-   "v": "Band",
-   "t": "Defesa Civil emite alerta severo para temporais em SP nesta quinta-feira",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNY0JXNUF6NnozSFVJeW5fWVJfYmd0TnhLM3VGV1FaQzRQSWstd0tWQ3VIMHM4aGpRLWs5OHREX2IwM3lwU3hIS2FwbGo5cE01cHpET25La05hcmVaRGNKdWJ0VW5ET1FtXzRNb2h3NnVhR3ZPRDR6ZWxJVDBvOVpBQ0gzaTlDeU5EZTFza0N4N2FQby00WUtVY0IyeFRWdk5KUk5GY3VyMnhJRHE2?oc=5"
-  },
-  {
-   "d": "24/12/2026",
-   "c": "calor",
-   "v": "CBN",
-   "t": "Cidade de São Paulo bate recorde de calor pelo terceiro dia consecutivo",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTmtJNVpoWS1qZnRwdm5ZNlpYeS1FQ1BkbHAyTzUwSVRLQzRnS3c2MHZjTXM0WkY5QUlNU0lXemIySUd3dVJuRl9TMklIc0RkYnVEczRMSW1VcXlMY3c0QzFZWHhVYXBUNUhyVEppb2xDb1dKVi1MQ09IWWt6MF9JX1hOOWtpTjNJb1d2c2xYSmFzRFhBZ0VRdWN3alQ2eVBzZHNfNnpjcjR0LW04VlhKejlwb2N1Mm5DZHBPVnd6N0oxZ2tvUUQ00gHWAUFVX3lxTFBrbTJVbXlwQjVkRGhpR2NMcU5zaDZmc19pZVFWZi1fSm91X2tib1dnQ1VCLTdNNjZMeklqWXhjbDA2WUNJbV83OE9sR1U3RHM5SUcyX2ZMUFNuLVJtalNDLXFwWjgwQzlZMDZWUkpHRG80RzlZMTVmTS1lSGVSUFUtU3JHUDg1bFFQTnNMN3NORU43cEZSTnRDaHhHbmhiTFR6MExYajZKczJYbmc2NElXMk1Ia0RzVXpOYmY0RE14R0FXU2Q0SjBNSzczZk1RbXNJejg4V1E?oc=5"
   }
  ]
 }
