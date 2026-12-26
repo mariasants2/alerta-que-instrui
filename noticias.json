@@ -1,9 +1,16 @@
 {
- "atualizado": "2026-12-26T01:50:55+00:00",
+ "atualizado": "2026-12-26T08:18:41+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "25/12/2026",
+   "c": "calor",
+   "v": "UOL Notícias",
+   "t": "Chuva de granizo assusta motoristas em São Paulo em dia de calor recorde: 'Não parava nunca'",
+   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVzEtM2QzZE42dHZfbUtNdlBkaGJJYXJ4dUtoRXJoSUUyZ05YN3B3NjBZLUwtZVdnZVM2TGtnR0pqejdOZ0Q4Rk54X29hanR0RjFfSEhoQUVHY21lZ0hjMGtiMnR2VHg4ak5aUEtsQXVHT3FHY042bjZKSWVXVVotUUdGM1l5bk1xZU5qdDB1clN6S1VyU3h2T1dGSi0teGFvVWU4S3A4OGZWUnBMQlEyZWI5dHJVRGNxb2lldjg0SW4tUHhTN2FxUlY1TUtiNzEzX19zR2toaFh0Z0psZlkxUUVNeGhSNlF5QjBWYTRkYXBuWEdkS3hB?oc=5"
+  },
   {
    "d": "25/12/2026",
    "c": "arvore",
@@ -48,17 +55,10 @@
   },
   {
    "d": "25/12/2026",
-   "c": "alerta",
-   "v": "Folha Metropolitana",
-   "t": "Onda de calor em SP: Defesa Civil alerta para temperaturas altas nos próximos dias; saiba como se proteger",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUjFhRHRobEI1Z3hNeDFFeG9QZ0F3TldWcl85UW9DY3BLaWRmd3R6em5PLU1oTExJT0d0V3hNc3BrWnNOQ3hhNFBKRzdPeF9zQUZtNkVTYl9PejVHeEN5Q2k2M1lsRldvOFpobHQ1NGVoZlZNcmpWQ3l3UzQ3bGZYNFV2Ty11cFpGVTl4cmQ5Q0JNV2E4WFBLQXF2SW54S3RJS1d3Mm1RRnRBcnJjUDBWYnJCZ2ZhNGlid2tSaEhiTlFxRnJQa0x1UGYtM3dOMzljZWRGVUFR?oc=5"
-  },
-  {
-   "d": "25/12/2026",
    "c": "chuva",
-   "v": "SBT News",
-   "t": "Pai e filho são resgatados após deslizamento em Pirituba (SP)",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb043aDZwQ0RscXFwZTA1bENYejJlWkt3TVhld0RuQ2xfZF9XZGJuNmRWUTRwZmppVXFpTUhMWElfbnlvT1EyNzdlVGlpRnpHLTF2OGFVRFBQc2x6V0h3QS1kMkZ0bDFnbjBGRE91ZFMzTVVYd0lKS2N4TEF0bmF1YllhZXZ6NFdaMDNXUFdENWJFaDE0VTYyUzBycWtEeUkzV2Fj?oc=5"
+   "v": "Estadão",
+   "t": "Deslizamento de terra atinge casa na zona norte de SP e duas vítimas são levadas para pronto-socorro",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWTVvYm9nMXktRUpkdmJsS1k1S3dvNzNCbjlaUHJPUWJyMlc1ZnFaODlyTVViRlZDRl9jZWl5bTBFeUpHckF0d3kyZndyMHFUVndwWGtXeFVRcWNZVFBHckw1Q1NDVjJPbnIzaG1YYVNrSHZzeEpXWVJjTjJmdzk2cGRLZzRhRElUOHduQXdwYVJCb3MtOXBCTkJjMnpIbDlGZGtTQ2dYZWhOQVdpWFM4OUUtaWt1VnFUR1BHajZlNnl4UXd2ZUUza3NRZVJZQ0lMTk1ab0NtUWJSQdIB3wFBVV95cUxPekl2RU5USW9CNmRRdUhyT0RTV1l0LVFrQXM4bGQtN0xKOXhBZGl3S3ZVVWRudFoyUlZUTFZYTGlCeVN5OFJCR2V3bTZ0Q1VFWVlObEtGbmNLaTR0djFZTWRieXZiekR1ZmIyUUZsSEpuUFFSdEpkblBzWkRrc2d6MV9ERlhLcGdjYnJDUUVCMUNGLWt2cHlrbFctRHZOQ1I3cGV1ME1VX0d5Q3NHd0hubWktbXJuUU1ndjFEczBTaTJVX29NcUVHS2JOaTU3WlJ2VjVVaUM4Tno3emdmRFd3?oc=5"
   }
  ]
 }
