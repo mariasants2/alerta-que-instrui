@@ -1,9 +1,23 @@
 {
- "atualizado": "2026-12-25T21:40:14+00:00",
+ "atualizado": "2026-12-26T01:50:55+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "25/12/2026",
+   "c": "arvore",
+   "v": "G1",
+   "t": "Temporal causa alagamentos e deixa ônibus com passageiros ilhado em Campinas",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZTI0bjZMWjZ3ekZNUS1BNGJzMk9xZkFMTHhzX3dlTGtESEIwZXJlYXAxeGNUX0hQdHhCZFRxQUtZZlpWN1VRRGY5ZXNRWHhEdGRBQ0dsNXhaNFVaSHoxUkxBdnlFU0pkemwyNU1Lbm9iWFZjY1pxUEswdHRXLXMtOVc5NmxFYjY2R2RuQzRwRnJnOURyZ3BLRXJjZkZTUG11VkpPaHdFMS0yQk9pQ2JTU3FrclBRbWpXZjBycnFjMFFYMl9GUHFpRG5mOThGcGVudnBqSGVTMG_SAecBQVVfeXFMTXdyeUM4WW9lOTlEdW1GbnZrWlRnbml0cE84cWpFVHJEWTFnaDJSR29udWs0UmxGd3hwbHVuTU5ZZDI4WjQzbmJGQkNJSjBXVDZlYUlaT283YUs1ZkpIMGs3WlVvbXJERFh5eWt6UkRKZ21JUHNJZVMtYUYzRXd2WnJRVlV0VFh5ZjRYRVJMTjRmMjI0VVJ1SGt6TGNicGJDTjhrMm92TDlFMTFWcW4yWl9FM2NXc3I1R2l3bVZwbGtFbzhmQ2dfbGlMNUMzTDJkTnptbnRTNzFSUmk1NDc2bmZqOVdhbEpR?oc=5"
+  },
+  {
+   "d": "25/12/2026",
+   "c": "chuva",
+   "v": "O GLOBO",
+   "t": "Alagamento em trilhos afeta circulação de trens da Linha 7-Rubi, em São Paulo; veja vídeo",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON3hfcnV1czY3X29ySkx4R3JPUkFEaEt6ck1xS1RoTXp5bXpQeHhneDEzSHZWaERJSzdKbjRjLTFJYzdqYzZSZ3h3dlhWMTNQOUpzcFdRZkFVVzBjaTZaTW9ZSlNhMW9lVEgxaGtUc2JVV3NndFQ0WmNzYlJibWtCb2lWa3pmX0stY0dBTkNTYXR0SEtRVXd1b0FqUkJPcnFNVnByYzg3OFZrSkZBQ3lBNGJYSTFOUWQwbWY1cm01ZllXMlRlbFBB0gHWAUFVX3lxTFBVV3EtS3ZwMmxlS2JTb1Qzak1UTzU0U3VpTkNuX3VjaXdKVjZQTTVZeXhnNkp1dFM2dngxLXZuQkNkSXgzcXJVSkJoY0hBWUFLV212OE1LRlRfajllSlY2REtWUTJhaVZLem56R1laU3kydjFWblFFaDhUS2VPanpCeUhiaGdRYjNfemVWNlBwWUlENW5tQ3NnU1RGRHB3TFkzVXdVN1NOTTlYVDdaQndaZnFqOEl5amNNYmxVdE9Zc2JLdGc3OE5kMDA1RGpyYldVdHdieGc?oc=5"
+  },
   {
    "d": "25/12/2026",
    "c": "calor",
@@ -14,9 +28,9 @@
   {
    "d": "25/12/2026",
    "c": "calor",
-   "v": "G1",
-   "t": "Fim de semana deve ter calor de até 36°C e pancadas de chuva no Alto Tietê",
-   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQ2hzTUI0cy0zcXhyOVBkMlctOXJveUgwaFU5LTZZbURQcEZ5bHhwbFljeVgzTHN0UFVYV3lrQzhLMEVkRnBRQWZsWEg1WWJGX2ZfX1llaDJ2RXNpRG90OEFYdDBQcnNXOUN6VVBYVnZLMmZaU1VKSmRTdmtMVXRJUDlnckZpMWxaZDZNT0xSdEtQS184X1lwTGtJaTdYdVNrVFJRZWYzbjNvWGtZdE85aHY2X3VjNXRjYTRjdlVtdXY5RHBMdlNEa0FsdEdZLTNiZ0MtNWctOEpmakRqVHfSAewBQVVfeXFMTkpGbXRsWEVYTDdsX3l3LUtHb2FkT0NJVDg1bHl4RHdlaWdFYi1yMTA0X2hPdWRDbUR6ek81UDlkN2M2Z2tfa3ZpN0JjRXV1elM0Q2dqVGZ2QldHZmJXY2tVRGFpXzAzem9CdGRnTTNiZUV0andaNGg2QU5NaV9rRVVKSkFwYzVYTm1VeWp4b256S2RoLXhhX1pGM18yNW9zNXNmY05fYW5hbzRoT3VMUm1xY09NQlNpWHROVmc2LUdoUWRYZjd3dVdSUlE4RTMyOVUyWWNSRmJtSmFYR0taMnN5dEZ3TXhWVHp6bWg?oc=5"
+   "v": "Estadão",
+   "t": "Calor vai dar trégua em SP? Frente fria pode refrescar algumas regiões; veja detalhes",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnNkX0RqSDV0NGJZMmNLNE9UNUV3eVpjajBZZU1SQ1czbkVoVkFXN2xXd0lzTkdDV3BGT3YwOVVjR0M3OGhXLWFMejRSN2NlekdxcXJpNXRkU2hFeERpeDBTd0pidDRqZERSSkZrT1ZENGxZRlUtSmlNZXc2LTZ1aWpMb3NSbS1MUzZXVXVtcXdtMnFUVFo4Vks3SlI2MHU5VEc1QWZSQXpHUGVTYk8zV2VXQVFMVlZ2T2VzQVNn0gHDAUFVX3lxTFA5azBfTFpTS0twLUVpa0x0ZEROY3NHVGxsTGw3LUtIQTVzU2FUcmk4VVExN3poN2ZoUmI2NUVLQUlkVzRuQ0hkdkcwNUMxUm9KS1JWUk9WOUloNk15WTRQRVBYRUFMYWxBUWdxT1g4c0lja1BtRGs1NFdwSm1NUzAwdHFMbFdVMDB4S2NuaTZoUzQ5YmF1dGdjNDRUT1R5NGtfX2J2c0JOREZSbFdwemt5V1JoR0Y1b0dlZGdLN0ZGRlNvaw?oc=5"
   },
   {
    "d": "25/12/2026",
@@ -45,20 +59,6 @@
    "v": "SBT News",
    "t": "Pai e filho são resgatados após deslizamento em Pirituba (SP)",
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb043aDZwQ0RscXFwZTA1bENYejJlWkt3TVhld0RuQ2xfZF9XZGJuNmRWUTRwZmppVXFpTUhMWElfbnlvT1EyNzdlVGlpRnpHLTF2OGFVRFBQc2x6V0h3QS1kMkZ0bDFnbjBGRE91ZFMzTVVYd0lKS2N4TEF0bmF1YllhZXZ6NFdaMDNXUFdENWJFaDE0VTYyUzBycWtEeUkzV2Fj?oc=5"
-  },
-  {
-   "d": "25/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "Deslizamento de terra atinge duas casas na Zona Norte de São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTkJYZEZqRTBEcnNjU1VxUFBKbklqcnZ2OU9qX1dZZ2pvbHBsMHFKOFBqdm5VZzByRTJaREl3Q1FXQVdxY3pGS0lTNXZfemRRRXBYclYzcnNWeE9jdXBPMS16Wk41VzdMMkNDR3E5aEN6R29SSnJGaUNnOTZMbDdScVQ1cl9CTlhNNmMxSldWMDBWS1BzczA0eUg2UXcxTnF5WmxwVkNVcDNXSC1FNjBiOHY2MlBJQ21DZXlUa0VTVjPSAc8BQVVfeXFMTkpyQktBWlJoOHlBVHF6WDVwM1R3SW85Wk9vZWVURFhOS0t2Tzd1aDM4LTBVemcwc3U2SnpJS01wbW9PTnNNbTZpSlhMcE1EeTUzT0tvSHBQZ3JUaUlYeFh2Y28yajRtaDJUbkRPS3V3RFdEVkhKZGtTYXlub1FXdHNqdUJtM0pwdmpycG9zc21WZDRrd2ZDWWkyem4yd3ItejlidlJpZEMzM1hkTzcxemdhaTZERlBUOG56MUhkbE9ZYXFYMWlXa2hrSm9BMVFB?oc=5"
-  },
-  {
-   "d": "25/12/2026",
-   "c": "chuva",
-   "v": "O GLOBO",
-   "t": "Deslizamento de terra deixa dois feridos na Zona Norte de São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMldzTkg3UmNhZ2xJVHhwMkVBZ29tdDI4QkE3TTYyVVRMQXJkUXd0Q3BBakx5QXI0bnRxcEVpbGJoMDlWTzZpT0hFV1UwVy1CR1JrM19ibnZwamlhT01CcEhObzFzcndwd1JJQzFQTGNsakM4ZENMMlktWWdZOFgtc0ZmYkMyUzhXRk9xUFRISXhKTUJDUkw0UnNJNW9oNG9QZ0JyN2JwWXlNQ3BoX1BRYjVsWkhqWFF4MC1LTUY1elZwNXAtVXBaTGNBODhQWk3SAd4BQVVfeXFMT2xZOU5ERnFtOWNybFRPTFR0dTVieWhTZ0JYd2FYQXlUOGRja0p3R0t5ekRIeXhWck0wcGgyNmRxeHR4QlRKQmVFcWR3WklCbzh1bkMyTFlCSWlBZnVUNjlLNXhpcE1kT2VxRjV3SHhwb3VZSDIxZFNuYkk5bUpqaWxUYmtCMFNFMEhSMUlZYXRwMm43ekNvY19uS0lJSDhlSE9SWFNIR0kwU2l3ZElCbjlzNnpIRDhnZlFweUxINWdlNkwtWXZQLVJ6TzNKamJhQ1l1Q1lDemJJbmYzNlV3?oc=5"
   }
  ]
 }
