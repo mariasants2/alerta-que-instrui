@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-26T08:15:48Z</updated>
-  <dc:date>2026-12-26T08:15:48Z</dc:date>
+  <updated>2026-12-26T14:59:29Z</updated>
+  <dc:date>2026-12-26T14:59:29Z</dc:date>
   <entry>
-    <title>CHUVAS INTENSAS</title>
+    <title>INUNDAÇÕES</title>
     <author>
       <name />
     </author>
-    <id>205836/2026</id>
-    <updated>2026-12-25T20:15:56Z</updated>
+    <id>205883/2026</id>
+    <updated>2026-12-26T06:28:22Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205836/2026</identifier>
+        <identifier>205883/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-25T17:15:56-03:00</sent>
+        <sent>2026-12-26T03:28:22-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,16 +23,16 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
+          <event>INUNDAÇÕES</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
           <severity>Extreme</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-12-25T17:15:56-03:00</onset>
-          <expires>2026-12-25T20:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual De São Paulo</senderName>
-          <headline>Defesa Civil:17h14 Chuva persistente em Bauru se deslocando para Lencois Paulista. Tem raios, vento e granizo. Atinge municipios vizinhos. Abrigue-se!</headline>
-          <description>17h14 Chuva persistente em Bauru se deslocando para Lençois Paulista. Tem raios, vento e granizo. Atinge municípios vizinhos. Abrigue-se!</description>
+          <certainty>Possible</certainty>
+          <onset>2026-12-26T03:30:00-03:00</onset>
+          <expires>2026-12-26T15:30:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Rio Grande do Sul</senderName>
+          <headline>Defesa Civil:RS: Alerta VERMELHO: INUNDACAO do rio Santa Maria. Risco MUITO ALTO em Dom Pedrito. Valido por 12h. Evite areas inundaveis. Emergencia: 190/193.</headline>
+          <description>RS: Alerta VERMELHO: INUNDAÇÃO do rio Santa Maria. Risco MUITO ALTO em Dom Pedrito. Válido por 12h. Evite áreas inundáveis. Emergência: 190/193.</description>
           <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
@@ -41,8 +41,8 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>SÃO PAULO/SP</areaDesc>
-            <polygon>-22.236,-49.139 -22.556,-49.174 -22.723,-48.911 -22.713,-48.581 -22.553,-48.515 -22.437,-48.499 -22.266,-48.79 -22.221,-48.946 -22.236,-49.139</polygon>
+            <areaDesc>Dom Pedrito/RS</areaDesc>
+            <polygon>-30.97,-54.691 -30.974,-54.693 -30.979,-54.694 -30.99,-54.692 -30.992,-54.689 -30.991,-54.687 -30.986,-54.687 -30.979,-54.687 -30.975,-54.687 -30.97,-54.691</polygon>
           </area>
         </info>
       </alert>
@@ -53,17 +53,16 @@
     <author>
       <name />
     </author>
-    <id>205837/2026</id>
-    <updated>2026-12-25T20:20:14Z</updated>
+    <id>205884/2026</id>
+    <updated>2026-12-26T08:13:18Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205837/2026</identifier>
+        <identifier>205884/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-25T17:20:14-03:00</sent>
+        <sent>2026-12-26T05:13:18-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
         <scope>Public</scope>
         <info>
-          <language>pt-BR</language>
-          <category>Me
+          <language>pt-BR</lan

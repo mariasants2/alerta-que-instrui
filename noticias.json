@@ -1,15 +1,43 @@
 {
- "atualizado": "2026-12-26T08:18:41+00:00",
+ "atualizado": "2026-12-26T14:59:56+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
   {
+   "d": "26/12/2026",
+   "c": "arvore",
+   "v": "G1",
+   "t": "Temporal provoca queda de árvores e galhos e deixa estragos em Águas de São Pedro",
+   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSjMwYkJhR0ZVZW5DR3FfRFZsZnJORFdhRnpkSUV1Q2NsRi1PU0tZTkRNUkY0aDRtRzBTcjNDeW9RUlN5OGFpb2FHbjNFMU9xWXRod0pnR202OGNkaVgxYng5UlVsbWQ2M1lNcFpHQnNTWVp4WmlMRk5KdUlVMkNXSF9uVk5VXzJhbkFIMFhvUktxeWFQRXZfUk9TZjJaMVNrWFA3X3Zrc1ZPZlU4YTh5OFFreTM0OWg0N1VUZHRIV2NZNFZYNWQ3akI2UWZleHhVczRiMk9PenJmUlpDVmtHWGZn0gHwAUFVX3lxTE5LcFR4QXhlcGNyV0dKaHY3NExTeG52Qmtoc1lUSmNVbHBoWExLeGVkY0d4WlQ1bGwzNnlDS3VVcWVMUG0wazdkSy1BWmwyMUhoZ3RaUTVTQWlRREVja2dicEFBeFhpUHV2SVJYbDZrQlQ5amRHUnhYdnV3TENsa3hRSk5TUzc4UmtoRTJWdngtbmpBT2dZeTNWcWxOaGNvMU5xZDdmbV9vY1lDU2s4V2s0WFByVzB1TEtjWUhOdlRObTdkUEtoWG56SjdtQnk5Q2tPUUhHV2MydlM0MTFIUWkyc0VOb3ZNUXExeno2Ny1LTQ?oc=5"
+  },
+  {
+   "d": "26/12/2026",
+   "c": "calor",
+   "v": "CNN Brasil",
+   "t": "Cidade paulista registra ventos de 117 km/h durante fortes tempestades geradas pelo calor",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeXNtSGNuUVE2bEx0bEVSS3BzeVRHRE1SejE5a0ZISHFjUWNHTzhCVENpVjRHRkZjeXFkaGdkR1ViSkRWQXEyNlhleUVhOUlZNF96VXpDem9qMGdfTXFBVkV6WlNSekhoSjhzNmJIa0J5Zk1PWVRoR1NvVm9kZ2UxU2syQ0lTdy0yMm1BcVFLblJvRGFRb2Rxd2VOU0FHbkpYczdERUJvSHVBblVINGozWG9sX1RuNGxueTJzNWwyZHNaa2p6SHNocmVTSzVpR2RXbHBaUFNR?oc=5"
+  },
+  {
+   "d": "26/12/2026",
+   "c": "arvore",
+   "v": "G1",
+   "t": "Até 50,1 mm em 1h: entenda temporal que causou estragos na região de Campinas e por que evento pode ocorrer de novo",
+   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdmdPeVY0d0xnUnIzc0lxaDRpbkNLMDNYbVI3ZzNsT0FNa3FTWDBEalp2RzdsT0ZwUTBCamY4TzRJenBaRnB2QU5wdFhQOGlTNl90dk9sTzQ0YzdWWDBKY2JheC1xZ2FOMTVuNlloTW1sTVZPeFJJMXVyUUJKVmdERmg2b0tZYjVmNjdYYTFnaGozZUxoaUFLLXk0a0E3U1pCdTVZV3BFSHM0QzNZUEFXeXg2cWpOMmhMUGNBZnNiX3FtN19tbzBpN08zU05rUV9JcFo0RlRxX016Uk1RUFdwMmcwQdIB8gFBVV95cUxNQlVHQlBaRHRkcFhGanM2MjNDTnU3LURDemozRUx1MTMxOGFEcV9Bb2VrS0JPSU9UTTQ1YlB0TnA3V25IZkZycFNVcU9HX0ozeWl6cTRCRHpEek5hT294YXFJNXdmbEJPV0VScmVnNVBjd255em1FVmVxV0RtWWFRZU93TkhEck9UZGFnTEREVGxzYUs0TVU1UmtreDlxVU8xSUxQblZlYUtxT2tvSE51ODVnRHF0RV95T0k5QTFMX3YzNk1OVVRFbWx4a1Y3d2k4MWtUa21DX0tnZkJ4QjJUMTRUZUNBUFgwUzQ2NGwzWEpMdw?oc=5"
+  },
+  {
+   "d": "26/12/2026",
+   "c": "calor",
+   "v": "O GLOBO",
+   "t": "Defesa Civil prevê janeiro mais quente que a média e com temporais em São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWC1CeVJjQnlYN1lLQkQzU2cwRkxuQU9GQ2FvMGVBd3lfTzExTk4xY19feVZFQnBfbnJ1TFdfYk0za2ZtYVBOUDNIdTNzWjFnQnJRVUVWaGlqRUtmZXZBZXVDOFJxZzVPbm5rVmFHNmhLT1VoZ2IyUHlRVXF5Q2NGOGpwVXMxT0gyTWRQcW9udXVYZlQ2eXZ3MlhyZkZiSUhvbmphSGxicXo2ck5kTWNMajVmMmp2ODBMUFY0VXItclZaRUllRkUySnV2UF9IWlhKeDV4a25SX0dfWXlIbXpyODBQMNIB8gFBVV95cUxNMVdud1c3R0NldmdhU2ZKcXBFR3hrazlEVlBfbmo0anRudlpiTExwa3Rfcmh0MUROVXZnSWt3eURZZ29yTlFvQ0UyTUZmQXpoT2t1SlRkVVVXMTFWc2ctb0RZQTJsYjkyUS1WNWZZMV95RDZLejBDTGZKcTNnT3FsY0dQcl83eVp4WDk5dzlRVTRleXk1dU5LUUFtUUh2VGk2MjcwS0YxUUlfM2VTT2t1NU52cmdCUUNuYXhNa3BBazRhMVJ3ZWJaeGVSV2VsSDJiQ25xaGpFcnVRZVc3aVZkYmxUcjBKWnU1MzZaNmE1cnNRUQ?oc=5"
+  },
+  {
    "d": "25/12/2026",
    "c": "calor",
-   "v": "UOL Notícias",
+   "v": "Folha de Pernambuco",
    "t": "Chuva de granizo assusta motoristas em São Paulo em dia de calor recorde: 'Não parava nunca'",
-   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNVzEtM2QzZE42dHZfbUtNdlBkaGJJYXJ4dUtoRXJoSUUyZ05YN3B3NjBZLUwtZVdnZVM2TGtnR0pqejdOZ0Q4Rk54X29hanR0RjFfSEhoQUVHY21lZ0hjMGtiMnR2VHg4ak5aUEtsQXVHT3FHY042bjZKSWVXVVotUUdGM1l5bk1xZU5qdDB1clN6S1VyU3h2T1dGSi0teGFvVWU4S3A4OGZWUnBMQlEyZWI5dHJVRGNxb2lldjg0SW4tUHhTN2FxUlY1TUtiNzEzX19zR2toaFh0Z0psZlkxUUVNeGhSNlF5QjBWYTRkYXBuWEdkS3hB?oc=5"
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOODN4R3Zpc1dvWkdyLW01UmhUMDlGOU5CZVZUMnhOdnVzWWR2ZUF2U3M5d3VJZGZJVGlJTTZaOExYcThNLWZzTVlybEJQMzBqLUdOTzVoY0g1eEJkR2NCSTNlZUxWNVBGN2FPRllNWlZZekVhVmFXTmkzMHpDTlF0UmhlWmhrZTNiRmZhV1ZudDBjOTE1UEp4UlZDb1JDeFJFZWU1YV90WU9nZGN00gGwAUFVX3lxTE8yYTBENzROTnpSUmhZSkpVM2hrNEhMMmFWc3d6WElsOERoWjlRM1NvMHdNaFRCMG1sRjNibHBpdzVjMXRFb0pDWnptQmYwRERRWDVLTmZicnVoek9qNjM4Z2RXaTZZNkt4azBhcEtDQVFST04yZVFybHoxSG9UbnFGUzIwTzZDQWRZMlZPZUN1WFUtV1VSN01UU042NzlPWnhRM053VjY1cmcxTWhvNUx0?oc=5"
   },
   {
    "d": "25/12/2026",
@@ -31,34 +59,6 @@
    "v": "CNN Brasil",
    "t": "Horas após bater recorde de calor, São Paulo registra chuva de granizo com pedras de até 3 cm",
    "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSHIzcXdvQ2Fzd0xPZ0lUYS1rZnlOZW51cUtGdHN1NmRhdk5SY0lBVURsQ29PYXZYaTR1LW5TUXE5TTFhd0ZSVlNkTURzYXo0R1ZFa0xLbGw0RzIyZFRxX1hnMmlmSVNVa1g4UTkyZE52b2JfWVJjMmZ5VVR4ejF5MTFteDF3a1BYRFJYRmdSODZzNWZRQkdmdHZyU2RPMkJOTEIzQzItN1I3NWlmSHYxR1hBRGE4Uk9BVnR3Z1RmdHpZQnNEOE5kLTNYX1czVC1ZTFpyRGdrbUM3QQ?oc=5"
-  },
-  {
-   "d": "25/12/2026",
-   "c": "calor",
-   "v": "Estadão",
-   "t": "Calor vai dar trégua em SP? Frente fria pode refrescar algumas regiões; veja detalhes",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnNkX0RqSDV0NGJZMmNLNE9UNUV3eVpjajBZZU1SQ1czbkVoVkFXN2xXd0lzTkdDV3BGT3YwOVVjR0M3OGhXLWFMejRSN2NlekdxcXJpNXRkU2hFeERpeDBTd0pidDRqZERSSkZrT1ZENGxZRlUtSmlNZXc2LTZ1aWpMb3NSbS1MUzZXVXVtcXdtMnFUVFo4Vks3SlI2MHU5VEc1QWZSQXpHUGVTYk8zV2VXQVFMVlZ2T2VzQVNn0gHDAUFVX3lxTFA5azBfTFpTS0twLUVpa0x0ZEROY3NHVGxsTGw3LUtIQTVzU2FUcmk4VVExN3poN2ZoUmI2NUVLQUlkVzRuQ0hkdkcwNUMxUm9KS1JWUk9WOUloNk15WTRQRVBYRUFMYWxBUWdxT1g4c0lja1BtRGs1NFdwSm1NUzAwdHFMbFdVMDB4S2NuaTZoUzQ5YmF1dGdjNDRUT1R5NGtfX2J2c0JOREZSbFdwemt5V1JoR0Y1b0dlZGdLN0ZGRlNvaw?oc=5"
-  },
-  {
-   "d": "25/12/2026",
-   "c": "alerta",
-   "v": "CNN Brasil",
-   "t": "Onda de calor: Defesa Civil alerta para janeiro mais quente que a média em SP",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUjZkNDNWeTQxRElkWTJabHBhLVUwX18zOGRQWC03VEZfdmhTQ2pQOVluRy0zU0c0SzNpdkxFOGh4NVJvdXk4OC1SSHBiU1Z1d0ZlWGR4eGhHaW1qUGk5VGtmZndwR3BEd1ZCWmZsX2xoMUpjRHF1YmFhbWh6VHI4TkgzM3B6czdOMWxWLWk2eEo3RUQ4QVlaaGZQR3IwaXVPcnJqZERuXzU5c25fUnkzOVROT1o0SEpmYUpVOUdPc0xmOWRL?oc=5"
-  },
-  {
-   "d": "25/12/2026",
-   "c": "calor",
-   "v": "O GLOBO",
-   "t": "Onda de calor pressiona abastecimento em SP, Sabesp pede economia e reforça rede com caminhões-pipa",
-   "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNYlo1azhwdUphNEwxd21qb2ZjcWo4azlOSkFCSldYeU1VXy15N3pEcHd6UXFETTIxaEViLXc4bDd3QnZuM3JJRGN5MTR3Z3V1TE1pQUxlM0sxMGtLa2JSam13czNaNm8yczFLeXZ0TFlOajZNMkVxVm95YXFfeE1qSDlKSVFZeTAxREpVajF5T3dCM2JiQXYtV19kNG1idGYyQUUwaTJ3MzNJMkxuSVZDLWtZVEJmQ0taN255Y29WLXBpcnpKdnBZMkdnMnRfTno1MjZPTnF1TWRsRzRpSTYxbkJ0LWY4S0MtQy1oa1REcXZpV3Nxd1N6MtIBhwJBVV95cUxOZ1dIT2ltS2piT29uNVNad0cyZ3VCWjZ2UWUtNGZKV3h5UEk0UUxDTjBHV0NRWVBUeUtrcm85TjRyLUJpNW5Nc3Q4SnBxTTFmRVdOWThnTHRmdzJad3VhdlozRUIzR0VzQW1XazV6Y1lwdTlsX2s2VTNxUEh1cTBqcVVFQXk0M19Za3lWTFVESUk5Y2ZwUW9VdFl5VmM3cUNiUmxpeVU2ZURzZVpDWE4tbWpLV1g0WUVLYjBWVjBTY1F4azNYUlNvVXJQTjZmeTU2bE90Z0xLV2lwTE8yR3lMMFpZMmRrZEJQV21Pd2x0ZW40UkRpVTlRM05vZHNDcUZKR1N5c2s5VQ?oc=5"
-  },
-  {
-   "d": "25/12/2026",
-   "c": "chuva",
-   "v": "Estadão",
-   "t": "Deslizamento de terra atinge casa na zona norte de SP e duas vítimas são levadas para pronto-socorro",
-   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWTVvYm9nMXktRUpkdmJsS1k1S3dvNzNCbjlaUHJPUWJyMlc1ZnFaODlyTVViRlZDRl9jZWl5bTBFeUpHckF0d3kyZndyMHFUVndwWGtXeFVRcWNZVFBHckw1Q1NDVjJPbnIzaG1YYVNrSHZzeEpXWVJjTjJmdzk2cGRLZzRhRElUOHduQXdwYVJCb3MtOXBCTkJjMnpIbDlGZGtTQ2dYZWhOQVdpWFM4OUUtaWt1VnFUR1BHajZlNnl4UXd2ZUUza3NRZVJZQ0lMTk1ab0NtUWJSQdIB3wFBVV95cUxPekl2RU5USW9CNmRRdUhyT0RTV1l0LVFrQXM4bGQtN0xKOXhBZGl3S3ZVVWRudFoyUlZUTFZYTGlCeVN5OFJCR2V3bTZ0Q1VFWVlObEtGbmNLaTR0djFZTWRieXZiekR1ZmIyUUZsSEpuUFFSdEpkblBzWkRrc2d6MV9ERlhLcGdjYnJDUUVCMUNGLWt2cHlrbFctRHZOQ1I3cGV1ME1VX0d5Q3NHd0hubWktbXJuUU1ndjFEczBTaTJVX29NcUVHS2JOaTU3WlJ2VjVVaUM4Tno3emdmRFd3?oc=5"
   }
  ]
 }
