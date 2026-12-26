@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-26T19:18:21Z</updated>
-  <dc:date>2026-12-26T19:18:21Z</dc:date>
+  <updated>2026-12-26T22:53:12Z</updated>
+  <dc:date>2026-12-26T22:53:12Z</dc:date>
   <entry>
-    <title>VENDAVAL</title>
+    <title>TEMPESTADE LOCAL/CONVECTIVA - VENDAVAL</title>
     <author>
       <name />
     </author>
-    <id>205884/2026</id>
-    <updated>2026-12-26T08:13:18Z</updated>
+    <id>205896/2026</id>
+    <updated>2026-12-26T11:05:51Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205884/2026</identifier>
+        <identifier>205896/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-26T05:13:18-03:00</sent>
+        <sent>2026-12-26T08:05:51-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>VENDAVAL</event>
+          <event>TEMPESTADE LOCAL/CONVECTIVA - VENDAVAL</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
           <severity>Severe</severity>
           <certainty>Observed</certainty>
-          <onset>2026-12-26T05:13:18-03:00</onset>
-          <expires>2026-12-26T08:00:00-03:00</expires>
+          <onset>2026-12-26T08:05:51-03:00</onset>
+          <expires>2026-12-26T10:00:00-03:00</expires>
           <senderName>Defesa Civil Estadual do Rio Grande do Sul</senderName>
-          <headline>Defesa Civil:RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de destelhamento. Val. ate 08h. Mantenha-se seguro</headline>
-          <description>RS: Alerta LARANJA. Condicao de ALERTA p/ tempestade c/ vento e granizo. Risco ALTO de destelhamento. Val. ate 08h. Mantenha-se seguro</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <headline>Defesa Civil:RS: Alerta LARANJA. Condicao de ALERTA p/ chuva, vento e granizo. Risco ALTO de alagamentos e destelhamento. Val. ate 10h. Mantenha-se seguro</headline>
+          <description>RS: Alerta LARANJA. Condicao de ALERTA p/ chuva, vento e granizo. Risco ALTO de alagamentos e destelhamento. Val. ate 10h. Mantenha-se seguro</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 190 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -42,4 +42,5 @@
           </parameter>
           <area>
             <areaDesc>RIO GRANDE DO SUL/RS</areaDesc>
-            <polygon>-29.971,-57.327 -30.002,-57.345 -30.002,-57.345 -30.002,-57.345 -30.03,-57.405 -30.047,-57.424 -30.052,-57.429 -30.071,-57.445 -30.106,-57.461 -30.123,-57.481 -30.163,-57.547 -30.176,-57.584 -30.177,-57.606 -30.177,-57.619 -30.176,-57.635 -30.187,-57.64 -30.193,-57.643 -30.187,-57.629 -30.19,-57.606 -30.209,-57.562 -30.22,-57.556 -30.22,-57.556 -30.22,-57.556 -30.258,-57.565 -30.264,-57.554 -30.273,-57.548 -30.286,-57.522 -30.287,-57.497 -30.269,-57.488 -30.267,-57.486 -30.266,-57.484 -30.266,-57.46 -30.266,-57.46 -30.266,-57.46 -30.276,-57.451 -30.275,-57.429 -30.277,-57.423 -30.28,-57.413 -30.28,-57.413 -30.28,-57.413 -30.282,-57.414 -30.291,-57.421 -30.302,-57.419 -30.3,-57.409 -30.304,-57.395 -30.303,-57.388 -30.291,-57.385 -30.273,-57.368 -30.272,-57.359 -30.272,-57.359 -30.272,-57.359 -30.273,-57.358 -30.285,-57
+            <polygon>-30.674,-51.296 -30.664,-51.316 -30.666,-51.316 -30.676,-51.316 -30.679,-51.318 -30.688,-51.313 -30.688,-51.313 -30.688,-51.313 -30.703,-51.316 -30.714,-51.305 -30.714,-51.305 -30.714,-51.305 -30.716,-51.305 -30.73,-51.299 -30.762,-51.294 -30.77,-51.293 -30.783,-51.304 -30.777,-51.33 -30.797,-51.286 -30.797,-51.286 -30.797,-51.286 -30.806,-51.284 -30.815,-51.298 -30.816,-51.294 -30.817,-51.289 -30.815,-51.286 -30.812,-51.281 -30.801,-51.28 -30.751,-51.293 -30.707,-51.292 -30.674,-51.296</polygon>
+            <polygon>-30.637,-51.372 -30.639,-51.376 -30.654,-51.386 -30.661,-51.385 -30.663,-51.386 -30.668,-51.39 -30.683,-51.393 -30.712,-51.399 -30.742,-51.403 -30.756,-51.405 -30.782,-51.403 -30.839,-51.39 -30.86,-51.381 -30.86,-51.381 -30.86,-51.
