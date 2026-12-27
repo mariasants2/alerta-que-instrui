@@ -1,9 +1,23 @@
 {
- "atualizado": "2026-12-27T09:16:07+00:00",
+ "atualizado": "2026-12-27T16:22:14+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "27/12/2026",
+   "c": "alerta",
+   "v": "G1",
+   "t": "Defesa Civil alerta para onda de calor de até 42°C e temporais com ventos de 75 km/h no estado de SP até a virada do ano",
+   "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONi0xQ2tCUWEwWlcxWVZseTIzU0FJVlRHR2ZBTDFNY2RzbHU5Y3VLZ0FwekN3a2tBR2tuaWZlWWZONHlKRWk1UENVUmdYa19HczNqUzY1cHJ0djVzbmEzUXpURWFyVmxFb1ZzRkYtZkJjdm9WY1pXcTVNOGZSam9ORjB5Q2ttNVVYQW5CaVlXVnNwbXRuUklQQXVxZGZ4M203RlVPVnVwWjBwZG9XVEVKOFFTMUZrVkRzS1FrN0RRMF9uUjNwcnhLX3hCTS14U2FqaHFWVUQwcWlLcjFFamt4a1pvQ3BiRTdVb3BRcllLZHpwRWk1dTdfbVlta2tsY0tlbUN3Z3dlWF_SAZcCQVVfeXFMTjl4U0l4RURuUEFuR0ZSU0NPLXFVS0wxaEdja0VERk1sVmYyUnBKYmRrWkYwWU5UM0FMbDc2LXg2aHRvUHQtaHE5bjZEZkkzTXZrSkZGb1VoVVhUTERFa1lYdHlGVmhjcXBCSVBmUEQyaHgwLTBMLXJDU2Zfd254cTVkYURZR2xFWlA4YjlnbWpLd203ZHlJUUpfaUk5NGMxV0hXbXRHNE9iUGZBRXd1dzFYYzlWVVFTQUtab3NBOElIZEZxWTgtZmJoNkFyMnlIZkZmNGw4T2xwT0kybFEtNUZtaVpPczVtdldRVktKdzhpWGlPbEdCZlY0Y0ZiSV9sSFQyd014M3R5YVB1MTB2MlZ0R2ZicGxZ?oc=5"
+  },
+  {
+   "d": "27/12/2026",
+   "c": "arvore",
+   "v": "G1",
+   "t": "Chuva forte coloca regiões de SP em estado de atenção para alagamentos neste domingo; há risco de granizo e ventos fortes",
+   "u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQam1na2phaDhPRGlNOTVtX3dxZldPVFpTUzR4TGg0WDVIVkxGbEdoZTlhOTY4c1hQczhiSGxMel9sV2VFMUhmVW9ybTF0M3FmRXMyVnJLdzFoODVHYzNTR1c1SDRBMHZCN2NDRUdnMTE3RUZjOGY2U2dUaExXelNDOXdVeGd0RFlZT09Ic3g4azNxYVI1a01pdGpMaURpU004b3RFZUhnYjVBTTYwRk5BZjdhaXlJTlhSMVpROWVPX0d3QnBFQTZJUkZPdTBjekROTnBGQjhxUDJrWW9sU0d6bVlqcjAtV1ZLNTFwUU80bWo1MEV2d1lBMG4wMGEzTDhYSDNWWUN0eUM0bGPSAZoCQVVfeXFMTnNUTDFZbzRLUk1zT25FQ1ktWFVhandOZFdCUk5FeUloN21UQ1c5NE5XYUp6MmZjT2JxZkM3OFk1QXdRVW5SWTJmNi1YbWoxWWp2V1hsVXJuY2lfZDZlTUs0SjYzRFEzWFZBaHIzbjkxREpMSU5XVi1DU1dvZjl4blhWRzliTEQwb05YTVhqemxXaUN2dHRfYnRqN1RGNm1nWUVxMjFaZUw2U0g1SDlTb0cxeFJlUGVmaHNfbmlzRTF2TGI0WE5EbUtaVERiYmg1WGVVU2lubTRqRGJrSjVHalpTeFV6N1ctSUVDRTN6LUVOVlJ1N2VmUjVFczlIOUd0bEdwcHRYeGh1SWVGeUxoWV8wbnRWTGc1cEdB?oc=5"
+  },
   {
    "d": "27/12/2026",
    "c": "calor",
@@ -35,30 +49,16 @@
   {
    "d": "26/12/2026",
    "c": "calor",
+   "v": "CNN Brasil",
+   "t": "Calor não dá trégua: São Paulo registra 37,2°C e bate novo recorde em 2026",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZURGMnNiRGJEM0xBeEJWNzQ4dWNGV3RDcVp5YThDUVFFS3ZFREdpOGtTZGJvYWFKM0JhMmFwVHpVTzJHNXhlTXJDSUhDU1NVY005aWdlWEVfSGZWcVR4T1BFcklnUmFfbTNLWk1CdWZ4bU1qWWlhczZoUUxzdXB0Ql9BLU43VG1SVTY3WkEyTUdsSmo1YkdGeGJXZUdDMkc2Qk1hYjMybVcyRk9SUjlHdzhZeTFLVUQzTkFsYkJn?oc=5"
+  },
+  {
+   "d": "26/12/2026",
+   "c": "calor",
    "v": "UOL Notícias",
    "t": "São Paulo marca 37,2°C e bate recorde de calor em 2026",
    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWHRFSTdTY0FDM3lYZV9BdEpGR1IyZVRNZ2lwcU1SYmVReVl1TjhiX3ozLTU5YVFLRUdMcFdKTVRjaTY3QUJISHZsTGJ2a2lfYjg5ZnFPNW40YldfQllBVmdMSEQ1MERHcUhuSjR2R1lDWVNzekdVb24tTkxGN1dQLWpIVnVpR0FXMXh3RER3Q2YxbkFGWk5sYi1R?oc=5"
-  },
-  {
-   "d": "26/12/2026",
-   "c": "calor",
-   "v": "Folha de S.Paulo",
-   "t": "Calor atinge 36,1°C em São Paulo neste sábado (26), a segunda maior temperatura da semana",
-   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPcFdwOXZDLXAtaHBYQUJsRVZkTzRvUHdVbGdkQzA0M28xYTJzMUhvdjZmc0QxQkJRbmxjOU1pTzJndDZ4bzNUUkFvTW5NemlWUmkxc3l6alJiMXdCcE5DRFBUNlBrVGp4bTNlc3Fad0pJR2RzUjVoZGw2bWJJc1dYWkF0OVJWRnoxUk0zMnBjd25PVHh0LUx3YktKRzJtWk9HRWI3cFhmS2VnN3lrRXZfNXVBOWRKV3AtdUFaMkloNTlNakhINEt2dlFNenRoWXFtTWtfZg?oc=5"
-  },
-  {
-   "d": "26/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "Águas de São Pedro decreta situação de emergência após temporal que derrubou árvores e deixou ruas sem energia: 'cenário de guerra'",
-   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSjMwYkJhR0ZVZW5DR3FfRFZsZnJORFdhRnpkSUV1Q2NsRi1PU0tZTkRNUkY0aDRtRzBTcjNDeW9RUlN5OGFpb2FHbjNFMU9xWXRod0pnR202OGNkaVgxYng5UlVsbWQ2M1lNcFpHQnNTWVp4WmlMRk5KdUlVMkNXSF9uVk5VXzJhbkFIMFhvUktxeWFQRXZfUk9TZjJaMVNrWFA3X3Zrc1ZPZlU4YTh5OFFreTM0OWg0N1VUZHRIV2NZNFZYNWQ3akI2UWZleHhVczRiMk9PenJmUlpDVmtHWGZn0gHwAUFVX3lxTE5LcFR4QXhlcGNyV0dKaHY3NExTeG52Qmtoc1lUSmNVbHBoWExLeGVkY0d4WlQ1bGwzNnlDS3VVcWVMUG0wazdkSy1BWmwyMUhoZ3RaUTVTQWlRREVja2dicEFBeFhpUHV2SVJYbDZrQlQ5amRHUnhYdnV3TENsa3hRSk5TUzc4UmtoRTJWdngtbmpBT2dZeTNWcWxOaGNvMU5xZDdmbV9vY1lDU2s4V2s0WFByVzB1TEtjWUhOdlRObTdkUEtoWG56SjdtQnk5Q2tPUUhHV2MydlM0MTFIUWkyc0VOb3ZNUXExeno2Ny1LTQ?oc=5"
-  },
-  {
-   "d": "26/12/2026",
-   "c": "calor",
-   "v": "CNN Brasil",
-   "t": "Cidade paulista registra ventos de 117 km/h durante fortes tempestades geradas pelo calor",
-   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeXNtSGNuUVE2bEx0bEVSS3BzeVRHRE1SejE5a0ZISHFjUWNHTzhCVENpVjRHRkZjeXFkaGdkR1ViSkRWQXEyNlhleUVhOUlZNF96VXpDem9qMGdfTXFBVkV6WlNSekhoSjhzNmJIa0J5Zk1PWVRoR1NvVm9kZ2UxU2syQ0lTdy0yMm1BcVFLblJvRGFRb2Rxd2VOU0FHbkpYczdERUJvSHVBblVINGozWG9sX1RuNGxueTJzNWwyZHNaa2p6SHNocmVTSzVpR2RXbHBaUFNR?oc=5"
   }
  ]
 }

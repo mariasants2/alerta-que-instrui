@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-27T09:12:08Z</updated>
-  <dc:date>2026-12-27T09:12:08Z</dc:date>
+  <updated>2026-12-27T16:21:43Z</updated>
+  <dc:date>2026-12-27T16:21:43Z</dc:date>
   <entry>
-    <title>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</title>
+    <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>206009/2026</id>
-    <updated>2026-12-26T21:18:06Z</updated>
+    <id>206050/2026</id>
+    <updated>2026-12-27T04:32:11Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206009/2026</identifier>
+        <identifier>206050/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-26T18:18:06-03:00</sent>
+        <sent>2026-12-27T01:32:11-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,15 +23,16 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</event>
+          <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Expected</urgency>
+          <urgency>Immediate</urgency>
           <severity>Moderate</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-12-26T18:18:06-03:00</onset>
-          <expires>2026-12-26T20:20:00-03:00</expires>
-          <senderName>Defesa Civil Estadual de Santa Catarina</senderName>
-          <description>OBSERVAÇÃO - 26/12 18:14 - TEMPORAIS ISOLADOS com RAIOS, RAJADAS DE VENTO e ALAGAMENTOS pontuais para as regiões do Planalto Sul, Litoral Sul, Grande Florianópolis e Alto Vale do Itajaí nas próximas 2 horas. Ocorrências ligue 199 ou 193.</description>
+          <certainty>Observed</certainty>
+          <onset>2026-12-27T01:32:11-03:00</onset>
+          <expires>2026-12-27T03:35:00-03:00</expires>
+          <senderName>Defesa Civil Estadual De São Paulo</senderName>
+          <headline>Defesa Civil:01h31 Chuva isolada na regiao de Castilho e Itapura. Tem raios. Atinge municipios vizinhos. Busque abrigo.</headline>
+          <description>01h31 Chuva isolada na região de Castilho e Itapura. Tem raios. Atinge municipios vizinhos. Busque abrigo.</description>
           <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
@@ -40,6 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>SANTA CATARINA/SC</areaDesc>
-            <polygon>-28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6</polygon>
-            <polygon>-27.911,-48.594 -27.834,-48.659 -27.675,-48.842 -27.493,-49.017 -27.39,-49.139 -27.433,-49.381 -27.478,-49.59 -27.578,-49.603 -27.815,-49.34 -27.9,-49.118 -28.033,-49.075 -28.266,-49.076 -28.091,-48.631 -28.091,-48.632 -28.091,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.
+            <areaDesc>SÃO PAULO/SP</areaDesc>
+            <polygon>-20.459,-51.409 -20.459,-51.409 -20.458,-51.408 -20.452,-51.403 -20.451,-51.402 -20.661,-51.312 -20.702,-51.408 -21.052,-51.439 -21.084,-51.575 -21.201,-51.665 -21.104,-51.794 -21.102,-51.789 -21.089,-51.783 -21.073,-51.775 -21.056,-51.773 -21.053,-51.772 -21.051,-51.772 -21.05,-51.772 -21.049,-51.772 -21.048,-51.772 -21.047,-51.772 -21.047,-51.772 -21.045,-51.771 -21.042,-51.771 -21.04,-51.77 -21.04,-51.77 -21.04,-51.77 -21.036,-51.768 -21.032,-51.765 -21.031,-51.765 -21.029,-51.764 -21.028,-51.763 -21.024,-51.76 -21.022,-51.759 -21.02,-51.758 -21.019,-51.756 -21.018,-51.756 -21.017,-51.755 -21.015,-51.753 -21.014,-51.753 -21.013,-51.752 -21.013,-51.752 -21.012,-51.751 -21.011,-51.748 -21.009,-51.746 -21.007,-51.745 -21.005,-51.743 -21.003,-51.743 -21.001,-51.742 -20.995,-51.737 -20.987,-51.731 -20.983,-51.728 -20.977,-51.722 -20.977,-51.722 -20.976,-51.722 -20.974,-51.7
