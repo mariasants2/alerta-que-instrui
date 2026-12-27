@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-26T22:53:12Z</updated>
-  <dc:date>2026-12-26T22:53:12Z</dc:date>
+  <updated>2026-12-27T02:22:02Z</updated>
+  <dc:date>2026-12-27T02:22:02Z</dc:date>
   <entry>
-    <title>TEMPESTADE LOCAL/CONVECTIVA - VENDAVAL</title>
+    <title>ONDA DE CALOR</title>
     <author>
       <name />
     </author>
-    <id>205896/2026</id>
-    <updated>2026-12-26T11:05:51Z</updated>
+    <id>205926/2026</id>
+    <updated>2026-12-26T14:29:15Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205896/2026</identifier>
+        <identifier>205926/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-26T08:05:51-03:00</sent>
+        <sent>2026-12-26T11:29:15-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,23 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>TEMPESTADE LOCAL/CONVECTIVA - VENDAVAL</event>
+          <event>ONDA DE CALOR</event>
           <responseType>Execute</responseType>
-          <urgency>Expected</urgency>
-          <severity>Severe</severity>
+          <urgency>Immediate</urgency>
+          <severity>Moderate</severity>
           <certainty>Observed</certainty>
-          <onset>2026-12-26T08:05:51-03:00</onset>
-          <expires>2026-12-26T10:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Rio Grande do Sul</senderName>
-          <headline>Defesa Civil:RS: Alerta LARANJA. Condicao de ALERTA p/ chuva, vento e granizo. Risco ALTO de alagamentos e destelhamento. Val. ate 10h. Mantenha-se seguro</headline>
-          <description>RS: Alerta LARANJA. Condicao de ALERTA p/ chuva, vento e granizo. Risco ALTO de alagamentos e destelhamento. Val. ate 10h. Mantenha-se seguro</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 190 ou 193.</instruction>
+          <onset>2026-12-26T11:30:00-03:00</onset>
+          <expires>2026-12-26T18:00:00-03:00</expires>
+          <senderName>Defesa Civil Nacional</senderName>
+          <headline>Defesa Civil:Defesa Civil de Resende: Ha previsao de temperaturas elevadas hoje(26/12). Hidrate-se. Em caso de emergencia ligue 192 ou 193.</headline>
+          <description>Defesa Civil de Resende: Há previsão de temperaturas elevadas hoje(26/12). Hidrate-se. Em caso de emergência ligue 192 ou 193.</description>
+          <instruction>Evitar o contato direto com o Sol entre as 11h e 16h;
+Não fazer atividades físicas cansativas sob o Sol;
+Cuidar da hidratação e ter sempre uma garrafinha de água à mão, mesmo em casa;
+Ficar em locais com sombra;
+Aplicar protetor solar no rosto, braços, pernas e em demais áreas expostas do corpo;
+Hidrate os animais, deixe sempre água limpa e fresca à disposição;
+Evite Passeios nos horários quentes, passeie com cães apenas nas primeiras horas da manhã ou no final da tarde;</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,6 +47,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>RIO GRANDE DO SUL/RS</areaDesc>
-            <polygon>-30.674,-51.296 -30.664,-51.316 -30.666,-51.316 -30.676,-51.316 -30.679,-51.318 -30.688,-51.313 -30.688,-51.313 -30.688,-51.313 -30.703,-51.316 -30.714,-51.305 -30.714,-51.305 -30.714,-51.305 -30.716,-51.305 -30.73,-51.299 -30.762,-51.294 -30.77,-51.293 -30.783,-51.304 -30.777,-51.33 -30.797,-51.286 -30.797,-51.286 -30.797,-51.286 -30.806,-51.284 -30.815,-51.298 -30.816,-51.294 -30.817,-51.289 -30.815,-51.286 -30.812,-51.281 -30.801,-51.28 -30.751,-51.293 -30.707,-51.292 -30.674,-51.296</polygon>
-            <polygon>-30.637,-51.372 -30.639,-51.376 -30.654,-51.386 -30.661,-51.385 -30.663,-51.386 -30.668,-51.39 -30.683,-51.393 -30.712,-51.399 -30.742,-51.403 -30.756,-51.405 -30.782,-51.403 -30.839,-51.39 -30.86,-51.381 -30.86,-51.381 -30.86,-51.
+            <areaDesc>Resende/RJ</areaDesc>
+            <polygon>-22.244,-44.289 -22.243,-44.291 -22.243,-44.292 -22.245,-44.293 -22.245,-44.294 -22.244,-44.295 -22.245,-44.296 -22.245,-44.297 -22.246,-44.297 -22.246,-44.296 -22.246,-44.296 -22.247,-44.296 -22.248,-44.295 -22.248,-44.295 -22.248,-44.295 -22.248,-44.295 -22.249,-44.296 -22.249,-44.296 -22.25,-44.297 -22.25,-44.297 -22.25,-44.297 -22.25,-44.297 -22.25,-44.297 -22.25,-44.298 -22.25,-44.298 -22.25,-44.299 -22.251,-44.299 -22.251,-44.3 -22.252,-44.3 -22.252,-44.3 -22.252,-44.3 -22.252,-44.301 -22.25

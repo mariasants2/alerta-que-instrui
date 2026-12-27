@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T22:56:42+00:00",
+ "atualizado": "2026-12-27T02:23:35+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
@@ -7,9 +7,30 @@
   {
    "d": "26/12/2026",
    "c": "calor",
+   "v": "G1",
+   "t": "Onda de calor mantém temperaturas de até 42°C no estado de SP até quinta",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1E4N0IzZTNqeEJnTXU2TXJlZVlQNV9lOXF0STBhSFZ1aEQ0UDNRQlNEcU5INk9QRUNKR1dEVTJfcXJHNkh3X0FYMUlUQ3F5STZRenZpY01CbXB1VDRHZ1JaMk1hYlBIbFZ3VmxOUmFFSkwzY0E5a015NmpHNlBGVjgzS2Eybkw0QkpPdGg3LUdVcTNYbEp5ZkpDLS1yUVRBa3p5NlBDUXRMTHBxT2dKOWlIenoxNGNmREE4QTNOT2ZIWVl6RmtPSFR30gHYAUFVX3lxTE1hZW9FRkR3NHZhdGtmRjliMmJXaWdSRnFHSWlwREdVZEV3THpUN1E0ZkNBZWRKZHM1TVdYdnlOeDJrWlRvUFVXaXljQS15eTJjNDg3QlFELU4tNE5lQlBuMkJWMzdXSUpvTFBCVG1qUHZnSFdaWTVhMllBSUdLbHc3aThkOFVWMUFfeHBaUUphV3JIOXRWMHQ1MTNFY24wNG90RzFXYzRDSEl2RDhWZ1NzUXBNY2pMN2RXWThySENVSE1Vd0RGS3pabWJSb2RQQl91NE1hN1p2Qg?oc=5"
+  },
+  {
+   "d": "26/12/2026",
+   "c": "calor",
+   "v": "CNN Brasil",
+   "t": "Com calor intenso, morador de Ribeirão Preto (SP) consegue fritar ovo usando apenas a panela no asfalto; veja vídeo",
+   "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdzFacS1MaV91WWVXVkV2UE5vTEFieXpuaDA3ZWVOTmdsZUpabjhPZ3VtcWhlNUpvNUd5M3I1MEFjeVdXcVhCc3ROdFlsMGMwa0E1RC1uRW1sTzFFbDlvOWZUM29LeTVIUW4tNFJiMEg2dDJIOF9oT3lWc19FU1lHeW02ODdWMHphTVREc2NpY25teHBlUXhVRU1uR0UxU21xbFlGSWRqcXJCcHJwbS1LWlhLcjhFaGFXV1NZX0V1b0hMNXZYU1FhT3M2bmZabFRWaWttRkMyc3N2SmRQeWhacFZuNWZNZlN4RHROaFdyR0ZFTm8?oc=5"
+  },
+  {
+   "d": "26/12/2026",
+   "c": "calor",
    "v": "Poder360",
    "t": "São Paulo registra 37,2 °C e bate recorde de calor do ano",
    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdFJLNEZPeTZ4LXhKbTZSdnp5RnhGd005dVJ0WEU4TVlTVm40N3cwMTNvNjE3T0h0X1JldTU2VnFhN0tZX1NmUjlGOFFlY1JMUDhEQTk1TUVkUnRRb1JES0REd0NTSEFvd3lZdUdyS1B6OGNqNXJkZEZSZG9WUHJVNGljb2cwYVlIZGdadVh1Z3lfeFpsdC15SHYtN1Z5Zw?oc=5"
+  },
+  {
+   "d": "26/12/2026",
+   "c": "calor",
+   "v": "UOL Notícias",
+   "t": "São Paulo marca 37,2°C e bate recorde de calor em 2026",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWHRFSTdTY0FDM3lYZV9BdEpGR1IyZVRNZ2lwcU1SYmVReVl1TjhiX3ozLTU5YVFLRUdMcFdKTVRjaTY3QUJISHZsTGJ2a2lfYjg5ZnFPNW40YldfQllBVmdMSEQ1MERHcUhuSjR2R1lDWVNzekdVb24tTkxGN1dQLWpIVnVpR0FXMXh3RER3Q2YxbkFGWk5sYi1R?oc=5"
   },
   {
    "d": "26/12/2026",
@@ -38,27 +59,6 @@
    "v": "G1",
    "t": "Até 50,1 mm em 1h: entenda temporal que causou estragos na região de Campinas e por que evento pode ocorrer de novo",
    "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdmdPeVY0d0xnUnIzc0lxaDRpbkNLMDNYbVI3ZzNsT0FNa3FTWDBEalp2RzdsT0ZwUTBCamY4TzRJenBaRnB2QU5wdFhQOGlTNl90dk9sTzQ0YzdWWDBKY2JheC1xZ2FOMTVuNlloTW1sTVZPeFJJMXVyUUJKVmdERmg2b0tZYjVmNjdYYTFnaGozZUxoaUFLLXk0a0E3U1pCdTVZV3BFSHM0QzNZUEFXeXg2cWpOMmhMUGNBZnNiX3FtN19tbzBpN08zU05rUV9JcFo0RlRxX016Uk1RUFdwMmcwQdIB8gFBVV95cUxNQlVHQlBaRHRkcFhGanM2MjNDTnU3LURDemozRUx1MTMxOGFEcV9Bb2VrS0JPSU9UTTQ1YlB0TnA3V25IZkZycFNVcU9HX0ozeWl6cTRCRHpEek5hT294YXFJNXdmbEJPV0VScmVnNVBjd255em1FVmVxV0RtWWFRZU93TkhEck9UZGFnTEREVGxzYUs0TVU1UmtreDlxVU8xSUxQblZlYUtxT2tvSE51ODVnRHF0RV95T0k5QTFMX3YzNk1OVVRFbWx4a1Y3d2k4MWtUa21DX0tnZkJ4QjJUMTRUZUNBUFgwUzQ2NGwzWEpMdw?oc=5"
-  },
-  {
-   "d": "26/12/2026",
-   "c": "calor",
-   "v": "O GLOBO",
-   "t": "Defesa Civil prevê janeiro mais quente que a média e com temporais em São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPWC1CeVJjQnlYN1lLQkQzU2cwRkxuQU9GQ2FvMGVBd3lfTzExTk4xY19feVZFQnBfbnJ1TFdfYk0za2ZtYVBOUDNIdTNzWjFnQnJRVUVWaGlqRUtmZXZBZXVDOFJxZzVPbm5rVmFHNmhLT1VoZ2IyUHlRVXF5Q2NGOGpwVXMxT0gyTWRQcW9udXVYZlQ2eXZ3MlhyZkZiSUhvbmphSGxicXo2ck5kTWNMajVmMmp2ODBMUFY0VXItclZaRUllRkUySnV2UF9IWlhKeDV4a25SX0dfWXlIbXpyODBQMNIB8gFBVV95cUxNMVdud1c3R0NldmdhU2ZKcXBFR3hrazlEVlBfbmo0anRudlpiTExwa3Rfcmh0MUROVXZnSWt3eURZZ29yTlFvQ0UyTUZmQXpoT2t1SlRkVVVXMTFWc2ctb0RZQTJsYjkyUS1WNWZZMV95RDZLejBDTGZKcTNnT3FsY0dQcl83eVp4WDk5dzlRVTRleXk1dU5LUUFtUUh2VGk2MjcwS0YxUUlfM2VTT2t1NU52cmdCUUNuYXhNa3BBazRhMVJ3ZWJaeGVSV2VsSDJiQ25xaGpFcnVRZVc3aVZkYmxUcjBKWnU1MzZaNmE1cnNRUQ?oc=5"
-  },
-  {
-   "d": "26/12/2026",
-   "c": "arvore",
-   "v": "Band",
-   "t": "Chuva forte com granizo atinge região de Campinas no Natal",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYTk0VGpzMlBKeEJkR2J4ME5WUkxMMG1FNEZMNjNtT1Uya1lZQnAtY09aTlhGanJrdERrODltYlF5ajVMeGJaRWE5eUJvMHBfSjRScnlkY0F2NU1DemhvZVV1OHRPM1V0by1pc0E4TTU0X0c1QnpackhaX3VObnRrY1AtWHdOb1VONWk5M285MXYtNTlWa1J6dmFB?oc=5"
-  },
-  {
-   "d": "25/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "Temporal causa alagamentos e deixa ônibus com passageiros ilhado em Campinas",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZTI0bjZMWjZ3ekZNUS1BNGJzMk9xZkFMTHhzX3dlTGtESEIwZXJlYXAxeGNUX0hQdHhCZFRxQUtZZlpWN1VRRGY5ZXNRWHhEdGRBQ0dsNXhaNFVaSHoxUkxBdnlFU0pkemwyNU1Lbm9iWFZjY1pxUEswdHRXLXMtOVc5NmxFYjY2R2RuQzRwRnJnOURyZ3BLRXJjZkZTUG11VkpPaHdFMS0yQk9pQ2JTU3FrclBRbWpXZjBycnFjMFFYMl9GUHFpRG5mOThGcGVudnBqSGVTMG_SAecBQVVfeXFMTXdyeUM4WW9lOTlEdW1GbnZrWlRnbml0cE84cWpFVHJEWTFnaDJSR29udWs0UmxGd3hwbHVuTU5ZZDI4WjQzbmJGQkNJSjBXVDZlYUlaT283YUs1ZkpIMGs3WlVvbXJERFh5eWt6UkRKZ21JUHNJZVMtYUYzRXd2WnJRVlV0VFh5ZjRYRVJMTjRmMjI0VVJ1SGt6TGNicGJDTjhrMm92TDlFMTFWcW4yWl9FM2NXc3I1R2l3bVZwbGtFbzhmQ2dfbGlMNUMzTDJkTnptbnRTNzFSUmk1NDc2bmZqOVdhbEpR?oc=5"
   }
  ]
 }
