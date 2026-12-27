@@ -1,22 +1,29 @@
 {
- "atualizado": "2026-12-27T02:23:35+00:00",
+ "atualizado": "2026-12-27T09:16:07+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "27/12/2026",
+   "c": "calor",
+   "v": "Folha de S.Paulo",
+   "t": "Domingo (27) tem previsão de calor e pancadas de chuva à tarde em São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVjB0bF85NTFVZkdHNDJuVDVzczA1LU9uUkU3RWNzSWtxTUlKOERNV2pFRk8tMy1EMU5QcGU5ZDhsZG1WTGlrNWFDUllRODE0cXlMaHg3Vi1rWGR6OGhDN1B3T3Zxd2ZUd3A3T3psMHF2aVAxZ01RX0h1UXF1TldUWnRDWXBzNzFKcGNoVy15YU11ekwtSWRiR05mZ05DQWV5NFRfTWFPY3FJdkRnNUdaTURIcmZfNXh0YWppcllKRGNJbkN4LXc?oc=5"
+  },
+  {
+   "d": "27/12/2026",
+   "c": "calor",
+   "v": "CNN Brasil",
+   "t": "São Paulo pode enfrentar calor de 42°C nos próximos dias, enquanto frente fria aumenta risco de temporais com granizo",
+   "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTjY3Q3djQWV3a0xjQ045bnNtQlJJb3RXS29nOFRjTXFONzVlLV9NOHp2ajJmUE9CSGdhWjByTVFQTVV1LWZEUndJeEFiTk5ncHlVbFdvMTZYQ1Fma0IxMlNCS0FnWkNHSXBzTnhGZGNLOEQzaU9vSW85cjI4ak4taTdNTnBxUmRCNUc4SUFLdDZNUHhRS3RkOTZHYUUyT3ViWGJKb1d0YmFaNWRobVR5dW9xdC1QYktOWUJ3X05vaU1qR0xEdENLR1pVemhycjBSRmFCSE0tRDVyZjVYcFFOMlhOTHh1WW1zc29VanRuZG1JdXdKZS1jeA?oc=5"
+  },
   {
    "d": "26/12/2026",
    "c": "calor",
    "v": "G1",
    "t": "Onda de calor mantém temperaturas de até 42°C no estado de SP até quinta",
    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1E4N0IzZTNqeEJnTXU2TXJlZVlQNV9lOXF0STBhSFZ1aEQ0UDNRQlNEcU5INk9QRUNKR1dEVTJfcXJHNkh3X0FYMUlUQ3F5STZRenZpY01CbXB1VDRHZ1JaMk1hYlBIbFZ3VmxOUmFFSkwzY0E5a015NmpHNlBGVjgzS2Eybkw0QkpPdGg3LUdVcTNYbEp5ZkpDLS1yUVRBa3p5NlBDUXRMTHBxT2dKOWlIenoxNGNmREE4QTNOT2ZIWVl6RmtPSFR30gHYAUFVX3lxTE1hZW9FRkR3NHZhdGtmRjliMmJXaWdSRnFHSWlwREdVZEV3THpUN1E0ZkNBZWRKZHM1TVdYdnlOeDJrWlRvUFVXaXljQS15eTJjNDg3QlFELU4tNE5lQlBuMkJWMzdXSUpvTFBCVG1qUHZnSFdaWTVhMllBSUdLbHc3aThkOFVWMUFfeHBaUUphV3JIOXRWMHQ1MTNFY24wNG90RzFXYzRDSEl2RDhWZ1NzUXBNY2pMN2RXWThySENVSE1Vd0RGS3pabWJSb2RQQl91NE1hN1p2Qg?oc=5"
-  },
-  {
-   "d": "26/12/2026",
-   "c": "calor",
-   "v": "CNN Brasil",
-   "t": "Com calor intenso, morador de Ribeirão Preto (SP) consegue fritar ovo usando apenas a panela no asfalto; veja vídeo",
-   "u": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNdzFacS1MaV91WWVXVkV2UE5vTEFieXpuaDA3ZWVOTmdsZUpabjhPZ3VtcWhlNUpvNUd5M3I1MEFjeVdXcVhCc3ROdFlsMGMwa0E1RC1uRW1sTzFFbDlvOWZUM29LeTVIUW4tNFJiMEg2dDJIOF9oT3lWc19FU1lHeW02ODdWMHphTVREc2NpY25teHBlUXhVRU1uR0UxU21xbFlGSWRqcXJCcHJwbS1LWlhLcjhFaGFXV1NZX0V1b0hMNXZYU1FhT3M2bmZabFRWaWttRkMyc3N2SmRQeWhacFZuNWZNZlN4RHROaFdyR0ZFTm8?oc=5"
   },
   {
    "d": "26/12/2026",
@@ -52,13 +59,6 @@
    "v": "CNN Brasil",
    "t": "Cidade paulista registra ventos de 117 km/h durante fortes tempestades geradas pelo calor",
    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeXNtSGNuUVE2bEx0bEVSS3BzeVRHRE1SejE5a0ZISHFjUWNHTzhCVENpVjRHRkZjeXFkaGdkR1ViSkRWQXEyNlhleUVhOUlZNF96VXpDem9qMGdfTXFBVkV6WlNSekhoSjhzNmJIa0J5Zk1PWVRoR1NvVm9kZ2UxU2syQ0lTdy0yMm1BcVFLblJvRGFRb2Rxd2VOU0FHbkpYczdERUJvSHVBblVINGozWG9sX1RuNGxueTJzNWwyZHNaa2p6SHNocmVTSzVpR2RXbHBaUFNR?oc=5"
-  },
-  {
-   "d": "26/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "Até 50,1 mm em 1h: entenda temporal que causou estragos na região de Campinas e por que evento pode ocorrer de novo",
-   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdmdPeVY0d0xnUnIzc0lxaDRpbkNLMDNYbVI3ZzNsT0FNa3FTWDBEalp2RzdsT0ZwUTBCamY4TzRJenBaRnB2QU5wdFhQOGlTNl90dk9sTzQ0YzdWWDBKY2JheC1xZ2FOMTVuNlloTW1sTVZPeFJJMXVyUUJKVmdERmg2b0tZYjVmNjdYYTFnaGozZUxoaUFLLXk0a0E3U1pCdTVZV3BFSHM0QzNZUEFXeXg2cWpOMmhMUGNBZnNiX3FtN19tbzBpN08zU05rUV9JcFo0RlRxX016Uk1RUFdwMmcwQdIB8gFBVV95cUxNQlVHQlBaRHRkcFhGanM2MjNDTnU3LURDemozRUx1MTMxOGFEcV9Bb2VrS0JPSU9UTTQ1YlB0TnA3V25IZkZycFNVcU9HX0ozeWl6cTRCRHpEek5hT294YXFJNXdmbEJPV0VScmVnNVBjd255em1FVmVxV0RtWWFRZU93TkhEck9UZGFnTEREVGxzYUs0TVU1UmtreDlxVU8xSUxQblZlYUtxT2tvSE51ODVnRHF0RV95T0k5QTFMX3YzNk1OVVRFbWx4a1Y3d2k4MWtUa21DX0tnZkJ4QjJUMTRUZUNBUFgwUzQ2NGwzWEpMdw?oc=5"
   }
  ]
 }

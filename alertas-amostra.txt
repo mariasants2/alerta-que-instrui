@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-27T02:22:02Z</updated>
-  <dc:date>2026-12-27T02:22:02Z</dc:date>
+  <updated>2026-12-27T09:12:08Z</updated>
+  <dc:date>2026-12-27T09:12:08Z</dc:date>
   <entry>
-    <title>ONDA DE CALOR</title>
+    <title>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>205926/2026</id>
-    <updated>2026-12-26T14:29:15Z</updated>
+    <id>206009/2026</id>
+    <updated>2026-12-26T21:18:06Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>205926/2026</identifier>
+        <identifier>206009/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-26T11:29:15-03:00</sent>
+        <sent>2026-12-26T18:18:06-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,23 +23,16 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>ONDA DE CALOR</event>
+          <event>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Immediate</urgency>
+          <urgency>Expected</urgency>
           <severity>Moderate</severity>
-          <certainty>Observed</certainty>
-          <onset>2026-12-26T11:30:00-03:00</onset>
-          <expires>2026-12-26T18:00:00-03:00</expires>
-          <senderName>Defesa Civil Nacional</senderName>
-          <headline>Defesa Civil:Defesa Civil de Resende: Ha previsao de temperaturas elevadas hoje(26/12). Hidrate-se. Em caso de emergencia ligue 192 ou 193.</headline>
-          <description>Defesa Civil de Resende: Há previsão de temperaturas elevadas hoje(26/12). Hidrate-se. Em caso de emergência ligue 192 ou 193.</description>
-          <instruction>Evitar o contato direto com o Sol entre as 11h e 16h;
-Não fazer atividades físicas cansativas sob o Sol;
-Cuidar da hidratação e ter sempre uma garrafinha de água à mão, mesmo em casa;
-Ficar em locais com sombra;
-Aplicar protetor solar no rosto, braços, pernas e em demais áreas expostas do corpo;
-Hidrate os animais, deixe sempre água limpa e fresca à disposição;
-Evite Passeios nos horários quentes, passeie com cães apenas nas primeiras horas da manhã ou no final da tarde;</instruction>
+          <certainty>Likely</certainty>
+          <onset>2026-12-26T18:18:06-03:00</onset>
+          <expires>2026-12-26T20:20:00-03:00</expires>
+          <senderName>Defesa Civil Estadual de Santa Catarina</senderName>
+          <description>OBSERVAÇÃO - 26/12 18:14 - TEMPORAIS ISOLADOS com RAIOS, RAJADAS DE VENTO e ALAGAMENTOS pontuais para as regiões do Planalto Sul, Litoral Sul, Grande Florianópolis e Alto Vale do Itajaí nas próximas 2 horas. Ocorrências ligue 199 ou 193.</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -47,5 +40,6 @@ Evite Passeios nos horários quentes, passeie com cães apenas nas primeiras hor
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Resende/RJ</areaDesc>
-            <polygon>-22.244,-44.289 -22.243,-44.291 -22.243,-44.292 -22.245,-44.293 -22.245,-44.294 -22.244,-44.295 -22.245,-44.296 -22.245,-44.297 -22.246,-44.297 -22.246,-44.296 -22.246,-44.296 -22.247,-44.296 -22.248,-44.295 -22.248,-44.295 -22.248,-44.295 -22.248,-44.295 -22.249,-44.296 -22.249,-44.296 -22.25,-44.297 -22.25,-44.297 -22.25,-44.297 -22.25,-44.297 -22.25,-44.297 -22.25,-44.298 -22.25,-44.298 -22.25,-44.299 -22.251,-44.299 -22.251,-44.3 -22.252,-44.3 -22.252,-44.3 -22.252,-44.3 -22.252,-44.301 -22.25
+            <areaDesc>SANTA CATARINA/SC</areaDesc>
+            <polygon>-28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6 -28.035,-48.6</polygon>
+            <polygon>-27.911,-48.594 -27.834,-48.659 -27.675,-48.842 -27.493,-49.017 -27.39,-49.139 -27.433,-49.381 -27.478,-49.59 -27.578,-49.603 -27.815,-49.34 -27.9,-49.118 -28.033,-49.075 -28.266,-49.076 -28.091,-48.631 -28.091,-48.632 -28.091,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.632 -28.09,-48.
