@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-27T16:21:43Z</updated>
-  <dc:date>2026-12-27T16:21:43Z</dc:date>
+  <updated>2026-12-27T20:50:47Z</updated>
+  <dc:date>2026-12-27T20:50:47Z</dc:date>
   <entry>
-    <title>CHUVAS INTENSAS</title>
+    <title>BAIXA UMIDADE DO AR</title>
     <author>
       <name />
     </author>
-    <id>206050/2026</id>
-    <updated>2026-12-27T04:32:11Z</updated>
+    <id>206057/2026</id>
+    <updated>2026-12-27T09:52:21Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206050/2026</identifier>
+        <identifier>206057/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-27T01:32:11-03:00</sent>
+        <sent>2026-12-27T06:52:21-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,22 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
+          <event>BAIXA UMIDADE DO AR</event>
           <responseType>Execute</responseType>
           <urgency>Immediate</urgency>
-          <severity>Moderate</severity>
-          <certainty>Observed</certainty>
-          <onset>2026-12-27T01:32:11-03:00</onset>
-          <expires>2026-12-27T03:35:00-03:00</expires>
-          <senderName>Defesa Civil Estadual De São Paulo</senderName>
-          <headline>Defesa Civil:01h31 Chuva isolada na regiao de Castilho e Itapura. Tem raios. Atinge municipios vizinhos. Busque abrigo.</headline>
-          <description>01h31 Chuva isolada na região de Castilho e Itapura. Tem raios. Atinge municipios vizinhos. Busque abrigo.</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <severity>Severe</severity>
+          <certainty>Possible</certainty>
+          <onset>2026-12-27T06:52:21-03:00</onset>
+          <expires>2026-12-27T18:00:00-03:00</expires>
+          <senderName>Defesa Civil de Mesquita (RJ)</senderName>
+          <headline>Defesa Civil:Mesquita(27/12 6:55):previsao de temperaturas elevadas e baixa umidade do ar entre a manha e a tarde de hoje.Consuma bastante agua.Emerg:199</headline>
+          <description>Atenção moradores de Mesquita.
+Previsão de baixa umidade relativa do ar entre a manhã e a tarde deste domingo (27/12), com valores próximos de 25%, e permanência de temperaturas elevadas. Fiquem atentos aos alertas da Defesa Civil. Consumam bastante água. 
+Em casos de emergência, ligue (21)40421772 ou 199.</description>
+          <instruction>Evitar exercícios físicos ao ar livre até as 17 horas;
+-Umidificar o ambiente através de vaporizadores, toalhas molhadas, recipientes com água, etc;
+-Sempre que possível permanecer em locais protegidos do sol, em áreas vegetadas, etc;
+-Consumir bastante água.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +46,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>SÃO PAULO/SP</areaDesc>
-            <polygon>-20.459,-51.409 -20.459,-51.409 -20.458,-51.408 -20.452,-51.403 -20.451,-51.402 -20.661,-51.312 -20.702,-51.408 -21.052,-51.439 -21.084,-51.575 -21.201,-51.665 -21.104,-51.794 -21.102,-51.789 -21.089,-51.783 -21.073,-51.775 -21.056,-51.773 -21.053,-51.772 -21.051,-51.772 -21.05,-51.772 -21.049,-51.772 -21.048,-51.772 -21.047,-51.772 -21.047,-51.772 -21.045,-51.771 -21.042,-51.771 -21.04,-51.77 -21.04,-51.77 -21.04,-51.77 -21.036,-51.768 -21.032,-51.765 -21.031,-51.765 -21.029,-51.764 -21.028,-51.763 -21.024,-51.76 -21.022,-51.759 -21.02,-51.758 -21.019,-51.756 -21.018,-51.756 -21.017,-51.755 -21.015,-51.753 -21.014,-51.753 -21.013,-51.752 -21.013,-51.752 -21.012,-51.751 -21.011,-51.748 -21.009,-51.746 -21.007,-51.745 -21.005,-51.743 -21.003,-51.743 -21.001,-51.742 -20.995,-51.737 -20.987,-51.731 -20.983,-51.728 -20.977,-51.722 -20.977,-51.722 -20.976,-51.722 -20.974,-51.7
+            <areaDesc>Mesquita/RJ</areaDesc>
+            <polygon>-22.767,-43.42 -22.766,-43.42 -22.766,-43.421 -22.766,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.765,-43.421 -22.764,-43.422 -22.764,-43.422 -22.764,-43.422 -22.764,-43.422 -22.764,-43.422 -22.764,-43.422 -22.764,-43.423 -22.764,-43.423 -22.764,-43.423 -22.764,-43.423 -22.764,-43.423 -22.765,-43.424 -22.765,-43.424 -22.765,-43.424 -22.765,-43.425 -22.765,-43.425 -22.766,-43.425 -22.766,-43.425 -22.766,-43.426 -22.767,-43

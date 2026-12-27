@@ -1,9 +1,23 @@
 {
- "atualizado": "2026-12-27T16:22:14+00:00",
+ "atualizado": "2026-12-27T20:53:30+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "27/12/2026",
+   "c": "chuva",
+   "v": "UOL Notícias",
+   "t": "SP sai de atenção para alagamento, mas tem risco de temporais neste domingo",
+   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQU10VHJuOEVlMGRjTUthdy1DbkZyX0JmMUVVZ1ZlRkU1ZzRmaDVkdWxJY3d5NUl5eUZ2dkZ6czhlbngzQmEybzRDb21LNUlHUFJDd3FXSkNpcHBmRTR1OUNmZnBVa2dWbExVQXc0UUlaVHNFZ3Y3S01XYjRQdS1WQUtlaEc1em1pVEp5ejFnOVFxb1RLZnVtSTZ6VFFfaW5sQldBUlg4Ti1NeVpFeDlWN09Ha0E2QjZRNkpkMHdoeURJWnhGYUNfMmMteGZWWk9FaDNIZ2lVRm9YUTJOdXc?oc=5"
+  },
+  {
+   "d": "27/12/2026",
+   "c": "calor",
+   "v": "O GLOBO",
+   "t": "Onda de calor em SP deve persistir até o Ano-Novo, com temperaturas que podem chegar a 42ºC",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQR2QwajFYTFhsYmZuajhwMWc3QU90aUhVUUxpOUx0R3UzaGFfVlhaemtlYWI3am8zWExlcXFPU0Y5R1B5c0R6VVZhMzhCY0VPNUxHX3pVZzVLbjJvMmpGNHI1QUphWWRFMVhtWnNnV2w3S2xGVEh3X3NfdXMxdEFUSDZWUU11MmhRWVZtbHdJcXo4bHBfS1pqSHZhY1YxV08wTGFKMEZ3eUFqMWM5UGF5c2xTbkQyY2J4Uk9GNzN2d1ZCZTlQcUNoR2RJc0dzOGVWakFjeTdCRS1GWXpRRURfcNIB7wFBVV95cUxQeEpDLWpWZFpBblFJekQyanJlTG55ZVJJRDlFcWZ0eEMtM1ZMRExUYXZXTnhKbkktNERVWFhuVTJxUGZqYzR4MVQyYmJlUU5LTEw0LTBsaUg1MzA1cUZFY2N4cFVqY3hJVmw4RmlCV2FKRThIRUJpcWswV29kdklkYV84U3BKaExVRWVLQWR6REtkVk9JM1ZBYWM5RFNERTJNQ3pISlVxS1BNc0hGN2tqMzRDM0VaaGJmODB1bTNMdU96TUpEV1JPeHk3RlR4LW0yN212YzkwMWh0eFpxQ3dmSEpod2ljSVBsa0hRdEZaRQ?oc=5"
+  },
   {
    "d": "27/12/2026",
    "c": "alerta",
@@ -42,23 +56,9 @@
   {
    "d": "26/12/2026",
    "c": "calor",
-   "v": "Poder360",
-   "t": "São Paulo registra 37,2 °C e bate recorde de calor do ano",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdFJLNEZPeTZ4LXhKbTZSdnp5RnhGd005dVJ0WEU4TVlTVm40N3cwMTNvNjE3T0h0X1JldTU2VnFhN0tZX1NmUjlGOFFlY1JMUDhEQTk1TUVkUnRRb1JES0REd0NTSEFvd3lZdUdyS1B6OGNqNXJkZEZSZG9WUHJVNGljb2cwYVlIZGdadVh1Z3lfeFpsdC15SHYtN1Z5Zw?oc=5"
-  },
-  {
-   "d": "26/12/2026",
-   "c": "calor",
    "v": "CNN Brasil",
    "t": "Calor não dá trégua: São Paulo registra 37,2°C e bate novo recorde em 2026",
    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZURGMnNiRGJEM0xBeEJWNzQ4dWNGV3RDcVp5YThDUVFFS3ZFREdpOGtTZGJvYWFKM0JhMmFwVHpVTzJHNXhlTXJDSUhDU1NVY005aWdlWEVfSGZWcVR4T1BFcklnUmFfbTNLWk1CdWZ4bU1qWWlhczZoUUxzdXB0Ql9BLU43VG1SVTY3WkEyTUdsSmo1YkdGeGJXZUdDMkc2Qk1hYjMybVcyRk9SUjlHdzhZeTFLVUQzTkFsYkJn?oc=5"
-  },
-  {
-   "d": "26/12/2026",
-   "c": "calor",
-   "v": "UOL Notícias",
-   "t": "São Paulo marca 37,2°C e bate recorde de calor em 2026",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWHRFSTdTY0FDM3lYZV9BdEpGR1IyZVRNZ2lwcU1SYmVReVl1TjhiX3ozLTU5YVFLRUdMcFdKTVRjaTY3QUJISHZsTGJ2a2lfYjg5ZnFPNW40YldfQllBVmdMSEQ1MERHcUhuSjR2R1lDWVNzekdVb24tTkxGN1dQLWpIVnVpR0FXMXh3RER3Q2YxbkFGWk5sYi1R?oc=5"
   }
  ]
 }
