@@ -1,9 +1,37 @@
 {
- "atualizado": "2026-12-27T20:53:30+00:00",
+ "atualizado": "2026-12-28T00:43:57+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "27/12/2026",
+   "c": "chuva",
+   "v": "Estadão",
+   "t": "Chuva e alagamentos: regiões de SP entram em estado de atenção neste domingo, 27 de dezembro",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTnlXX1NrUEhfVmdUVjdCV2hLaS1DV2lrVVI1bzBSWFpqZ2QzZHNSekJuWVZHZWlVQ0s3RnZPNnVlRVZ1cTRUdkhjTkdSVlk2RTdpaWxfWmVTRFB2OXVXMTFoR1dnNGg0dDVNZVNoTzVlZnMyMTFCWUY3QkpYRG5hejZKYU8xVnhUQzcxYUJHek5Ic2UxOFVXY1BIMWVoWktW?oc=5"
+  },
+  {
+   "d": "27/12/2026",
+   "c": "chuva",
+   "v": "Band",
+   "t": "Defesa Civil de Campinas registra 28 ocorrências após chuvas deste domingo",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONldqWnVCdVA1TlpVUkI2cmNvU0tuV1Q5Z3NHRmU3N0xNQ2pMd0dUQnhyNTNOTFBGNlF6R0VQbzh0NTdpT3BnZVdBMHBMbE9OSlYyQUJTYkh3RzdzMzMwdVJUUFBNdWQ2aGNHVnlpQVdIZE1DX3JKZ2xidEZDclZsVFYzN3lLM1JkZUZJa1JIRkVYMTNaVlNVZnJvRjMteUVHbGpqMzB6NFYtVDNpc2ln?oc=5"
+  },
+  {
+   "d": "27/12/2026",
+   "c": "alerta",
+   "v": "Metrópoles",
+   "t": "Chuva e alagamentos: regiões de SP têm alerta e entram em estado de atenção",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZkN6dVFSU1Fta0RfVVZfdHFLUU43VzROQjJGSGRCNE5aZ3JOeThoQXM3bnRxT0YyZF9rY3JtU0RsYW5yRUp0VGU2eHgtUFk1SE00VVNaTU1kYVJFeU52RnhGZlVZejVuS19oZW9UYkpzX0IzTklQRmpVbWtTTEw2SUYtSTctUmF3U2dFN3JrTmlwRm5tN2h2VWNYUm5HcWs3SjBHMnc2Y0xtc0c0WEpjMg?oc=5"
+  },
+  {
+   "d": "27/12/2026",
+   "c": "alerta",
+   "v": "G1",
+   "t": "Defesa Civil emite alerta severo para chuva forte em SP; há risco de granizo, alagamentos e ventania",
+   "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNmlXUlliRzBwNVRORGJpWm41S29UVElPTVZtMHY2X3Q5WDdWOGhMcTFOeXpjQjdSSDdvRVNDMXdidlJ1dkpmcHVYeFNwNFFlUHlZSm5wUGtKMG1CdHdXUUlCMTk0MGRPOUFxVGpyZnpPSTRHWXdGRW01RFJ4SG4tb2RjWlBnRmlKaGlYWVFhNlEtS2tHeTU0TXM5UF94aUdDT2NQeVM5bkFVRHRoOUN2WjgydWhka05UMWpyWUpQbUNfMTk5RzNfdk9hS25Ta0tva3dHX1ptUGVPZmxfMlk0TksxTWFoODd2bDZoTjNB0gH8AUFVX3lxTFBDem1kY3Rka0hLMk5uTHhqYjF1endxeVBPWE1MdndzS1R2aElTY1NSTDZ3NmlwdTJ2ZWFRTGhXdXBhN18yOUpCZHJBOGUwdWRaTGdPcHRSNmdMTTNUNGR0eW5fTl9PT2NMcG1tZEhzQ1p4Y3BXREhxTGtnQzI4eXpXOGItQjRSU2xRd21HaWh6NWo5aHk4ZHBLajVpUXFBa1ptdmlMSUhkMWNGXzRhTXhFVS1PUTBFX05Ga2k3dEhZem5oN2tZYmJ3eHNmcURtamoxZDBBNmpFaGZkbXZ5R3hjSDJYb2hiZjFmZDk5SmgzM2QyR3Fseld4eW04Qw?oc=5"
+  },
   {
    "d": "27/12/2026",
    "c": "chuva",
@@ -31,34 +59,6 @@
    "v": "G1",
    "t": "Chuva forte coloca regiões de SP em estado de atenção para alagamentos neste domingo; há risco de granizo e ventos fortes",
    "u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQam1na2phaDhPRGlNOTVtX3dxZldPVFpTUzR4TGg0WDVIVkxGbEdoZTlhOTY4c1hQczhiSGxMel9sV2VFMUhmVW9ybTF0M3FmRXMyVnJLdzFoODVHYzNTR1c1SDRBMHZCN2NDRUdnMTE3RUZjOGY2U2dUaExXelNDOXdVeGd0RFlZT09Ic3g4azNxYVI1a01pdGpMaURpU004b3RFZUhnYjVBTTYwRk5BZjdhaXlJTlhSMVpROWVPX0d3QnBFQTZJUkZPdTBjekROTnBGQjhxUDJrWW9sU0d6bVlqcjAtV1ZLNTFwUU80bWo1MEV2d1lBMG4wMGEzTDhYSDNWWUN0eUM0bGPSAZoCQVVfeXFMTnNUTDFZbzRLUk1zT25FQ1ktWFVhandOZFdCUk5FeUloN21UQ1c5NE5XYUp6MmZjT2JxZkM3OFk1QXdRVW5SWTJmNi1YbWoxWWp2V1hsVXJuY2lfZDZlTUs0SjYzRFEzWFZBaHIzbjkxREpMSU5XVi1DU1dvZjl4blhWRzliTEQwb05YTVhqemxXaUN2dHRfYnRqN1RGNm1nWUVxMjFaZUw2U0g1SDlTb0cxeFJlUGVmaHNfbmlzRTF2TGI0WE5EbUtaVERiYmg1WGVVU2lubTRqRGJrSjVHalpTeFV6N1ctSUVDRTN6LUVOVlJ1N2VmUjVFczlIOUd0bEdwcHRYeGh1SWVGeUxoWV8wbnRWTGc1cEdB?oc=5"
-  },
-  {
-   "d": "27/12/2026",
-   "c": "calor",
-   "v": "Folha de S.Paulo",
-   "t": "Domingo (27) tem previsão de calor e pancadas de chuva à tarde em São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVjB0bF85NTFVZkdHNDJuVDVzczA1LU9uUkU3RWNzSWtxTUlKOERNV2pFRk8tMy1EMU5QcGU5ZDhsZG1WTGlrNWFDUllRODE0cXlMaHg3Vi1rWGR6OGhDN1B3T3Zxd2ZUd3A3T3psMHF2aVAxZ01RX0h1UXF1TldUWnRDWXBzNzFKcGNoVy15YU11ekwtSWRiR05mZ05DQWV5NFRfTWFPY3FJdkRnNUdaTURIcmZfNXh0YWppcllKRGNJbkN4LXc?oc=5"
-  },
-  {
-   "d": "27/12/2026",
-   "c": "calor",
-   "v": "CNN Brasil",
-   "t": "São Paulo pode enfrentar calor de 42°C nos próximos dias, enquanto frente fria aumenta risco de temporais com granizo",
-   "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTjY3Q3djQWV3a0xjQ045bnNtQlJJb3RXS29nOFRjTXFONzVlLV9NOHp2ajJmUE9CSGdhWjByTVFQTVV1LWZEUndJeEFiTk5ncHlVbFdvMTZYQ1Fma0IxMlNCS0FnWkNHSXBzTnhGZGNLOEQzaU9vSW85cjI4ak4taTdNTnBxUmRCNUc4SUFLdDZNUHhRS3RkOTZHYUUyT3ViWGJKb1d0YmFaNWRobVR5dW9xdC1QYktOWUJ3X05vaU1qR0xEdENLR1pVemhycjBSRmFCSE0tRDVyZjVYcFFOMlhOTHh1WW1zc29VanRuZG1JdXdKZS1jeA?oc=5"
-  },
-  {
-   "d": "26/12/2026",
-   "c": "calor",
-   "v": "G1",
-   "t": "Onda de calor mantém temperaturas de até 42°C no estado de SP até quinta",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOT1E4N0IzZTNqeEJnTXU2TXJlZVlQNV9lOXF0STBhSFZ1aEQ0UDNRQlNEcU5INk9QRUNKR1dEVTJfcXJHNkh3X0FYMUlUQ3F5STZRenZpY01CbXB1VDRHZ1JaMk1hYlBIbFZ3VmxOUmFFSkwzY0E5a015NmpHNlBGVjgzS2Eybkw0QkpPdGg3LUdVcTNYbEp5ZkpDLS1yUVRBa3p5NlBDUXRMTHBxT2dKOWlIenoxNGNmREE4QTNOT2ZIWVl6RmtPSFR30gHYAUFVX3lxTE1hZW9FRkR3NHZhdGtmRjliMmJXaWdSRnFHSWlwREdVZEV3THpUN1E0ZkNBZWRKZHM1TVdYdnlOeDJrWlRvUFVXaXljQS15eTJjNDg3QlFELU4tNE5lQlBuMkJWMzdXSUpvTFBCVG1qUHZnSFdaWTVhMllBSUdLbHc3aThkOFVWMUFfeHBaUUphV3JIOXRWMHQ1MTNFY24wNG90RzFXYzRDSEl2RDhWZ1NzUXBNY2pMN2RXWThySENVSE1Vd0RGS3pabWJSb2RQQl91NE1hN1p2Qg?oc=5"
-  },
-  {
-   "d": "26/12/2026",
-   "c": "calor",
-   "v": "CNN Brasil",
-   "t": "Calor não dá trégua: São Paulo registra 37,2°C e bate novo recorde em 2026",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZURGMnNiRGJEM0xBeEJWNzQ4dWNGV3RDcVp5YThDUVFFS3ZFREdpOGtTZGJvYWFKM0JhMmFwVHpVTzJHNXhlTXJDSUhDU1NVY005aWdlWEVfSGZWcVR4T1BFcklnUmFfbTNLWk1CdWZ4bU1qWWlhczZoUUxzdXB0Ql9BLU43VG1SVTY3WkEyTUdsSmo1YkdGeGJXZUdDMkc2Qk1hYjMybVcyRk9SUjlHdzhZeTFLVUQzTkFsYkJn?oc=5"
   }
  ]
 }

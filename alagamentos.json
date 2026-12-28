@@ -1,11 +1,36 @@
 {
- "atualizado": "2026-12-27T20:53:30+00:00",
+ "atualizado": "2026-12-28T00:43:57+00:00",
  "fonte": "CGE, Prefeitura de São Paulo",
  "fonte_ok": true,
  "erro": null,
  "ativos": {
   "transitaveis": 0,
-  "intransitaveis": 0
+  "intransitaveis": 6
  },
- "pontos": []
+ "pontos": [
+  {
+   "local": "AV ORDEM E PROGRESSO",
+   "detalhe": "Sentido: AMBOS Referência: PC DEL AMOROSO NETO"
+  },
+  {
+   "local": "AV ENG CAETANO ALVARES",
+   "detalhe": "Sentido: BAIRRO/CENTRO Referência: AV MANDAQUI (LIMAO)"
+  },
+  {
+   "local": "AV GAL EDGAR FACO",
+   "detalhe": "Sentido: CENTRO/BAIRRO Referência: AC A PONTE DO PIQUERI"
+  },
+  {
+   "local": "AV GAL EDGAR FACO",
+   "detalhe": "Sentido: AMBOS Referência: PTE DO PIQUERI JOELMIR BETING"
+  },
+  {
+   "local": "AV MARQ DE SAO VICENTE",
+   "detalhe": "Sentido: B FUNDA/LAPA Referência: PC PASCOAL MARTINS"
+  },
+  {
+   "local": "AV MARQ DE SAO VICENTE",
+   "detalhe": "Sentido: LAPA/B FUNDA Referência: PC JOSE VIEIRA DE C. MESQUITA"
+  }
+ ]
 }

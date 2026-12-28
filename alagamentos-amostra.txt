@@ -19,9 +19,40 @@ Dicas
 Sala de Imprensa
 Contato
 Alagamentos
-Não há registros de alagamentos para essa data.
+Zona Norte
+Casa Verde
+2 pts.
+De 19:50 a
+AV ORDEM E PROGRESSO
+Sentido: AMBOS
+Referência: PC DEL AMOROSO NETO
+De 20:24 a
+AV ENG CAETANO ALVARES
+Sentido: BAIRRO/CENTRO
+Referência: AV MANDAQUI (LIMAO)
+Pirituba/Jaraguá
+2 pts.
+De 20:02 a
+AV GAL EDGAR FACO
+Sentido: CENTRO/BAIRRO
+Referência: AC A PONTE DO PIQUERI
+De 20:17 a
+AV GAL EDGAR FACO
+Sentido: AMBOS
+Referência: PTE DO PIQUERI JOELMIR BETING
+Zona Oeste
+Lapa
+2 pts.
+De 19:54 a
+AV MARQ DE SAO VICENTE
+Sentido: B FUNDA/LAPA
+Referência: PC PASCOAL MARTINS
+De 20:04 a
+AV MARQ DE SAO VICENTE
+Sentido: LAPA/B FUNDA
+Referência: PC JOSE VIEIRA DE C. MESQUITA
 Transitáveis = 0 pts
-Intransitáveis = 0 pts
+Intransitáveis = 6 pts
 }
 Ativos
 Transitáveis = 0 pts
