@@ -1,15 +1,22 @@
 {
- "atualizado": "2026-12-28T00:43:57+00:00",
+ "atualizado": "2026-12-28T07:29:56+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
   {
    "d": "27/12/2026",
+   "c": "alerta",
+   "v": "Jovem Pan",
+   "t": "São Paulo entra em estado de alerta para alagamento em regiões da cidade",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeWZrNHhSNXR2NVBhVGdQWXd3ZGZGbGJVaS1zd1lEX19xTGdCUGYxcGFFUmJ1QWxPQkd3ZzFGZVU3aTc0dndvYno5NVhQLVVHSThtYjlxSi1SZTAzLU1KcWtwR0E5bzlrMFFpbHJYUXNnOEEwdW8zTy1oeU5MaVVad1hIbk8xS3ZkTmlfenVJSFFnRF81V1hqN2xURmZaVjEzVXRMNE1IUQ?oc=5"
+  },
+  {
+   "d": "27/12/2026",
    "c": "chuva",
-   "v": "Estadão",
-   "t": "Chuva e alagamentos: regiões de SP entram em estado de atenção neste domingo, 27 de dezembro",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTnlXX1NrUEhfVmdUVjdCV2hLaS1DV2lrVVI1bzBSWFpqZ2QzZHNSekJuWVZHZWlVQ0s3RnZPNnVlRVZ1cTRUdkhjTkdSVlk2RTdpaWxfWmVTRFB2OXVXMTFoR1dnNGg0dDVNZVNoTzVlZnMyMTFCWUY3QkpYRG5hejZKYU8xVnhUQzcxYUJHek5Ic2UxOFVXY1BIMWVoWktW?oc=5"
+   "v": "G1",
+   "t": "Chuva provoca pontos de alagamento intransitáveis em SP",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMkJuMnc1WU1jZTNCdGFqVmRWaDdFLW51Z3hnTE96bTFEZXF3YkY4bTQ5cnFwaHFIOEtZemNxd0lQeDkzNHRDYXV3ZGJsLWtQbXNlTXpnUTFGaXJpSFJzajE2X29IOU1Jc2JoREZlaWRwSmx6Sy1HclZhbkRvc2twSGNRbGM4RzF0ZGtCOFo0OUhzaWE5QVFpZUJrV080dFE0TTBackhmR29tc0NOVE9n0gG-AUFVX3lxTE44MmtPS3Q1bTNxMU95a0NnZFhUODdnZjBuSjhBa3Qzdkdvc2NNd042QzZGRWJScXdvZmgyczFOVlNJZXppNmFnY1R5UGlocl9NOUhpdjVhYXZjUTZUemJWZDdBclg1Z1RxYTExc0J3cnNoUlp5MFVnbmhoTGxlX0hNTWRWVVBmRkhTclRGdmVqdHRHYUdoRVh3QWpjenBVODFNdTJjeGFFLTRiaU80UldGNHlwbTdOVFFLX0NGWkE?oc=5"
   },
   {
    "d": "27/12/2026",
@@ -29,7 +36,7 @@
    "d": "27/12/2026",
    "c": "alerta",
    "v": "G1",
-   "t": "Defesa Civil emite alerta severo para chuva forte em SP; há risco de granizo, alagamentos e ventania",
+   "t": "Chuva provoca pontos de alagamento intransitáveis em SP; Defesa Civil emite alerta severo para Zona Norte",
    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNmlXUlliRzBwNVRORGJpWm41S29UVElPTVZtMHY2X3Q5WDdWOGhMcTFOeXpjQjdSSDdvRVNDMXdidlJ1dkpmcHVYeFNwNFFlUHlZSm5wUGtKMG1CdHdXUUlCMTk0MGRPOUFxVGpyZnpPSTRHWXdGRW01RFJ4SG4tb2RjWlBnRmlKaGlYWVFhNlEtS2tHeTU0TXM5UF94aUdDT2NQeVM5bkFVRHRoOUN2WjgydWhka05UMWpyWUpQbUNfMTk5RzNfdk9hS25Ta0tva3dHX1ptUGVPZmxfMlk0TksxTWFoODd2bDZoTjNB0gH8AUFVX3lxTFBDem1kY3Rka0hLMk5uTHhqYjF1endxeVBPWE1MdndzS1R2aElTY1NSTDZ3NmlwdTJ2ZWFRTGhXdXBhN18yOUpCZHJBOGUwdWRaTGdPcHRSNmdMTTNUNGR0eW5fTl9PT2NMcG1tZEhzQ1p4Y3BXREhxTGtnQzI4eXpXOGItQjRSU2xRd21HaWh6NWo5aHk4ZHBLajVpUXFBa1ptdmlMSUhkMWNGXzRhTXhFVS1PUTBFX05Ga2k3dEhZem5oN2tZYmJ3eHNmcURtamoxZDBBNmpFaGZkbXZ5R3hjSDJYb2hiZjFmZDk5SmgzM2QyR3Fseld4eW04Qw?oc=5"
   },
   {
@@ -52,13 +59,6 @@
    "v": "G1",
    "t": "Defesa Civil alerta para onda de calor de até 42°C e temporais com ventos de 75 km/h no estado de SP até a virada do ano",
    "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxONi0xQ2tCUWEwWlcxWVZseTIzU0FJVlRHR2ZBTDFNY2RzbHU5Y3VLZ0FwekN3a2tBR2tuaWZlWWZONHlKRWk1UENVUmdYa19HczNqUzY1cHJ0djVzbmEzUXpURWFyVmxFb1ZzRkYtZkJjdm9WY1pXcTVNOGZSam9ORjB5Q2ttNVVYQW5CaVlXVnNwbXRuUklQQXVxZGZ4M203RlVPVnVwWjBwZG9XVEVKOFFTMUZrVkRzS1FrN0RRMF9uUjNwcnhLX3hCTS14U2FqaHFWVUQwcWlLcjFFamt4a1pvQ3BiRTdVb3BRcllLZHpwRWk1dTdfbVlta2tsY0tlbUN3Z3dlWF_SAZcCQVVfeXFMTjl4U0l4RURuUEFuR0ZSU0NPLXFVS0wxaEdja0VERk1sVmYyUnBKYmRrWkYwWU5UM0FMbDc2LXg2aHRvUHQtaHE5bjZEZkkzTXZrSkZGb1VoVVhUTERFa1lYdHlGVmhjcXBCSVBmUEQyaHgwLTBMLXJDU2Zfd254cTVkYURZR2xFWlA4YjlnbWpLd203ZHlJUUpfaUk5NGMxV0hXbXRHNE9iUGZBRXd1dzFYYzlWVVFTQUtab3NBOElIZEZxWTgtZmJoNkFyMnlIZkZmNGw4T2xwT0kybFEtNUZtaVpPczVtdldRVktKdzhpWGlPbEdCZlY0Y0ZiSV9sSFQyd014M3R5YVB1MTB2MlZ0R2ZicGxZ?oc=5"
-  },
-  {
-   "d": "27/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "Chuva forte coloca regiões de SP em estado de atenção para alagamentos neste domingo; há risco de granizo e ventos fortes",
-   "u": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQam1na2phaDhPRGlNOTVtX3dxZldPVFpTUzR4TGg0WDVIVkxGbEdoZTlhOTY4c1hQczhiSGxMel9sV2VFMUhmVW9ybTF0M3FmRXMyVnJLdzFoODVHYzNTR1c1SDRBMHZCN2NDRUdnMTE3RUZjOGY2U2dUaExXelNDOXdVeGd0RFlZT09Ic3g4azNxYVI1a01pdGpMaURpU004b3RFZUhnYjVBTTYwRk5BZjdhaXlJTlhSMVpROWVPX0d3QnBFQTZJUkZPdTBjekROTnBGQjhxUDJrWW9sU0d6bVlqcjAtV1ZLNTFwUU80bWo1MEV2d1lBMG4wMGEzTDhYSDNWWUN0eUM0bGPSAZoCQVVfeXFMTnNUTDFZbzRLUk1zT25FQ1ktWFVhandOZFdCUk5FeUloN21UQ1c5NE5XYUp6MmZjT2JxZkM3OFk1QXdRVW5SWTJmNi1YbWoxWWp2V1hsVXJuY2lfZDZlTUs0SjYzRFEzWFZBaHIzbjkxREpMSU5XVi1DU1dvZjl4blhWRzliTEQwb05YTVhqemxXaUN2dHRfYnRqN1RGNm1nWUVxMjFaZUw2U0g1SDlTb0cxeFJlUGVmaHNfbmlzRTF2TGI0WE5EbUtaVERiYmg1WGVVU2lubTRqRGJrSjVHalpTeFV6N1ctSUVDRTN6LUVOVlJ1N2VmUjVFczlIOUd0bEdwcHRYeGh1SWVGeUxoWV8wbnRWTGc1cEdB?oc=5"
   }
  ]
 }
