@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-28T07:25:52Z</updated>
-  <dc:date>2026-12-28T07:25:52Z</dc:date>
+  <updated>2026-12-28T18:06:21Z</updated>
+  <dc:date>2026-12-28T18:06:21Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>206176/2026</id>
-    <updated>2026-12-27T19:26:57Z</updated>
+    <id>206272/2026</id>
+    <updated>2026-12-28T06:11:48Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206176/2026</identifier>
+        <identifier>206272/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-27T16:26:57-03:00</sent>
+        <sent>2026-12-28T03:11:48-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -25,15 +25,15 @@
           <category>Met</category>
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Future</urgency>
+          <urgency>Immediate</urgency>
           <severity>Moderate</severity>
-          <certainty>Observed</certainty>
-          <onset>2026-12-27T16:26:57-03:00</onset>
-          <expires>2026-12-27T20:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual De São Paulo</senderName>
-          <headline>Defesa Civil:16h25 Chuva forte se deslocando para Capao Bonito e Pilar do Sul. Tem raios, vento e chance de granizo. Atinge municipios vizinhos. Abrigue-se!</headline>
-          <description>16h25 Chuva forte se deslocando para Capão Bonito e Pilar do Sul. Tem raios, vento e chance de granizo. Atinge municipios vizinhos. Abrigue-se!</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <certainty>Possible</certainty>
+          <onset>2026-12-28T03:11:48-03:00</onset>
+          <expires>2026-12-28T07:10:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Amazonas</senderName>
+          <headline>Defesa Civil:ALERTA RISCO MODERADO: chuva intensa.  Evite transitar por areas de risco.   Siga as orientacoes da defesa civil local.</headline>
+          <description>A análise da imagem de satélite GOES, no canal infravermelho, disponível no portal do CIRA/NOAA, indica a presença de nuvens associadas a chuva intensa com possibilidade de pancadas de chuva de intensidade moderada a forte sobre o(s) referido(s) município(s). Também há chance de descargas elétricas e rajadas de vento, além do risco de alagamentos e enxurradas em áreas vulneráveis.</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Se houver vendaval ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,27 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>SÃO PAULO/SP</areaDesc>
-            <polygon>-23.853,-48.401 -23.949,-48.591 -24.09,-48.553 -24.206,-48.346 -24.243,-48.139 -24.197,-47.884 -24.099,-47.659 -23.953,-47.57 -23.835,-47.522 -23.698,-47.649 -23.716,-47.957 -23.853,-48.401</polygon>
-          </area>
-        </info>
-      </alert>
-    </content>
-  </entry>
-  <entry>
-    <title>CHUVAS INTENSAS</title>
-    <author>
-      <name />
-    </author>
-    <id>206177/2026</id>
-    <updated>2026-12-27T19:29:38Z</updated>
-    <content type="text/xml">
-      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206177/2026</identifier>
-        <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-27T16:29:38-03:00</sent>
-        <status>Actual</status>
-        <msgType>Alert</msgType>
-        <source>Defesa Civil</source>
-        <scope>Public</scope>
-        <
+            <areaDesc>AMAZONAS/AM</areaDesc>
+            <polygon>-6.029,-64.163 -5.938,-64.273 -5.936,-64.282 -5.916,-64.358 -5.915,-64.363 -5.915,-64.364 -5.926,-64.388 -5.927,-64.388 -5.928,-64.388 -5.945,-64.389 -6.096,-64.387 -6.098,-64.402 -6.097,-64.414 -6.1,-64.43 -6.107,-64.441 -6.13,-64.452 -6.138,-64.453 -6.159,-64.456 -6.17,-64.462 -6.179,-64.47 -6.185,-64.478 -6.19,-64.488 -6.194,-64.5 -6.2,-64.508 -6.207,-64.515
