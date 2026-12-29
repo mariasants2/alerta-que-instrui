@@ -1,9 +1,44 @@
 {
- "atualizado": "2026-12-28T18:06:48+00:00",
+ "atualizado": "2026-12-29T01:49:07+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "28/12/2026",
+   "c": "chuva",
+   "v": "CNN Brasil",
+   "t": "PM resgata família e animal de estimação ilhados em alagamento em SP",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT0ZDX2hXN21zd095YXdMNG55b1k4ZzJEVFhkbTI2Sm9GQ2plTS02Wmt6QmFNMGFsb1dDdVdYWERxSjBUNnpNVkJ5Y0pZcHlibmVIY1pQMGFxSEN5VjNfN2RWZGl1NVpJWDdCdVhfbXpNZUhxdE96RkVxT2VqTzNzeVI0RklOTW5ZYUMxcUZwUmxmZjBjc2xQaUdhcFlXZVgtb05MSnlJa0g5dV9BNV8xWm9HZ1k5R0xpb1E?oc=5"
+  },
+  {
+   "d": "28/12/2026",
+   "c": "chuva",
+   "v": "Poder360",
+   "t": "São Paulo soma 23 mortes por causa das chuvas desde setembro",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGt5cW1OTUpuZE1PeDhfR3oxNWlLN3hBNHEwOENCVWZrWlRWaWhQQ1AyTDJUeTdZbHBvbllKdG5iV0ZhTGhTYy0tR0ZPMGEwd1FYaks5a2ZBeU5uemJJY1NQa3U3bFpmOWkzd2RwTlY1YVdPdkhzazFOaDdUSnVtd05Qdi1McTJGbEFqUjhR?oc=5"
+  },
+  {
+   "d": "28/12/2026",
+   "c": "arvore",
+   "v": "band.com.br",
+   "t": "Temporal alaga Zona Norte de São Paulo e deixa um morto",
+   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXgwWHRfZUxCbU1HZlBrNTJNSkExUjRkUmswcjFHVk5wcDMzMGFMNV8wTERlVkFVYUY0QW1ZaE9CaDdUN3JkVHZNVWx0R3FtbUdzdG5HS1dnaWp5ZU42Sk9CYVlma0xXS0JQSm9HSlRxUkJTcTE5ZmEwT2otWXZjbVFYUXBkWG5JMXVCa3ZVeHFmd1l4WG9KVWo2WQ?oc=5"
+  },
+  {
+   "d": "28/12/2026",
+   "c": "arvore",
+   "v": "band.com.br",
+   "t": "Temporal causa morte de homem na Zona Norte de São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZ3X0xtMmhqR1NKVEV6Z0VjMW9JVUNPWnE1OUZtcEdULVVjVC1fTHM4WVBObnN1WmRLVE1FSlFFMmdtNndHcWVRci1CSk9Ndmk5YWl3di1ncWtHT2oxMWY2WHdMdXoycENUeWlRb3psd3BTQnQ2YW5YSFVRUk9nSGJ5aHU2Z3VFUEJKNjRUUXpMWllSX3ExMUoxSjc?oc=5"
+  },
+  {
+   "d": "28/12/2026",
+   "c": "calor",
+   "v": "G1",
+   "t": "Temperaturas vão voltar a subir em SP nesta terça, e Sul pode ter temporais; onda de calor segue até 2027",
+   "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYWxzcFJxbWRudDhRZU5tSi1GYmE2dmUxTDlmeXNRci1LSTJ6b25KNENfTzZtalM5WGt5SEUyNnJjMXFJbVQ4aEowVngyUmpWVFUyaDRvMGV2UDJKbm45T1FkVUVnMVI5YUVwVEVZTXRzYklLUlVyMXdMMjJwM0VjNkpTd1JtZC1STURoWmVYZk1UUWZSS0ZmSl80am9aOGFlUnQ5eUJfOHU3aTItZFVMMWtvaXBLeTgwNktOUVE5RTI3TGhxVlBlU1hJTHpLWko5X2k4enU0X25PVWdIckNtb0tnZXpnNHVubHNQVFdubmprUHJTdGfSAYQCQVVfeXFMT0JsZFdFSHgtZnJvVXZsZGszVDlDSGZyZTNxcFJFSnZieGdBVllhM1N6SmFJZHljRG5wdm9oeEhmbW9pOXNJYnl3WEVMVlJIMF9OZ0V3OVh2QkNZbXBvWk1JUGtZcWhlUHhKNFo5cExCbGZYUHQ2UEFnSEJ2TU9PWlEyWFc1VTUxUnMwVmd6eGJqUkd5aldiMk9xTmxHWlFBS2I3bXhZVjFyX2NQUXhSRGpubXc4cjBiZ3FqWUNDd1JOSUNWdXc3Sk9TS1N0S0U1dlFoWXc3ZnR1VlhGNl9Zay05X2NtSjlvc2tQdXJsN3pvaGFfdjlEMzF5VVhvam53X3NkT0s?oc=5"
+  },
   {
    "d": "28/12/2026",
    "c": "arvore",
@@ -24,41 +59,6 @@
    "v": "G1",
    "t": "Deslizamento de terra afeta circulação de trens da Linha 7-Rubi na Grande SP",
    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOHlKVEFqRDlIUlJsZlQ2YUwtU1VxUFFoeHhXVk1fSnFRelhIVXI0MnhoNVpkR1BHWTNoLUstVHhwbDVVLVNXUl9yMER6b2xTSXJUUndfcHV2TnAyeWVROW5mSnBpVHFmVnBSdG11Yy1KMDBDUF9BX2FpcENRWXlyX1Ryd0RDNTlidmY0amRSRmZDT0l1anltZkVQeEt3Z1g4ZWdkYmFDOXNfcXctMVYwaVFvQzlERmRKckdyeFo0bEUzNFZFTWtSVkx5V2_SAdsBQVVfeXFMUHVyakNFbkhpVjUxcFV4VW9HYzUweHlzUUhjS2xpSHdHRVRuVXBjTFRjWWZMR0FPdzI3NmIzWng5REJhS2FwWHZNeExHR2swQTJvYjhEbmEtbFJkdzJENW04NDcxZEo4VTRDd0VTRFl0SFo0VmdydG5qc0dGcEwzd3hJRy1yTlNuZU5jMG1lWXh5RkRKSk9kTXhWdkFXQjhkanlXdXk4bmdjd0p4MkFkeVVyQnVSdFdTNktKdUxyZVVBVlVwRFBGTVJwODQ1MXY4M1pGVERDbmhXeVJn?oc=5"
-  },
-  {
-   "d": "28/12/2026",
-   "c": "calor",
-   "v": "VEJA SÃO PAULO",
-   "t": "Onda de calor deve continuar em São Paulo na última semana do ano",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaTB4LUxlcmZGWW1FaGVwYi13bkZhZmRyRXNwdmVEUTEtLUZpcTdobXhyWFhYRGtyNEhYcWZUWGtmX3prS2dfbW5UWWlZTU5Vc3ROSFdzczUzc1ZFamhHRTh3Zk0zNmRiQ0ZCdGVWMDlPNEw1cVZjQ0xnbUl4Tzh6LXFpLTI3b1RHMmt1ckktbnRBMFQ1UHQtTE9GUzJRSzY5cDJLbA?oc=5"
-  },
-  {
-   "d": "28/12/2026",
-   "c": "alerta",
-   "v": "CNN Brasil",
-   "t": "Defesa Civil alerta para novos temporais em SP em meio a onda de calor",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdGZEbmZlWml4eWhobVU5YTVtVUE2T2xRMTVldXR0S0RJMXZSWTdaTmlTY1lFQVhyX0NSTUVhdjFyRmNzaHFvdVdWWDV6TGJxM01sVmZ1bWhkdDJiTGh5anZqTi1tSHptSTBVdHZjWi16cDlRYXlJZVdmSmRqblZaQmdRRFNpZUxMb3l0dmFwMnFqN2VOS3lpOENsNnkxdXVRQ3JrZThlUk1wLUtJdGUyWlQ2TW9ITW9fVldnMg?oc=5"
-  },
-  {
-   "d": "28/12/2026",
-   "c": "calor",
-   "v": "Exame",
-   "t": "Com onda de calor em São Paulo, São Silvestre pode ter largadas antecipadas",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbVFETHJBSEQ4cTkwRm9sc1ByTnFURkdqaTZBaFNSZlFJLXhXUnBTZndDQzRyWU5VTE5lVjBKeXpTMHB4WGtfS05JX1NpS182Y1lEUUM4c1Fxa2dJN3M5UmIwXzJoWnpXSlVuU2JOWkVnMXlEcDJzb1NHRUlmcHd1Tm03LWJrS2xWM0dueUh3ZUJJSXlrcHVDZXpHVmRGdw?oc=5"
-  },
-  {
-   "d": "28/12/2026",
-   "c": "chuva",
-   "v": "CNN Brasil",
-   "t": "Chuva em SP deixa um morto após enxurrada e provoca alagamentos em cidades do estado",
-   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRDMzS1poQ2Nkb2JSV1l0SXhFM21mSEhNVlRBd1R2YXZuX0ZUYlN6SXJwRzV2NXlmTG9obDd1aWRaQVQxYmdNamd1ZW1LeURYXzBWT3lwTjhxbHVNWjgzUnd6eGNZSUFFTy1JNWlFa2JYa0ktWjdzSm9RVHdHRGRvU0RxeEVrc0VHRmc5YTc1MkluNC1vRU9IUTRPSXlTWWhzdUp5bGlLZWVTTFBXemR6YTVsZzFYTW5HQ0NqZ1A4ZFh3dzhQMFVyUEZZNXdlMlk?oc=5"
-  },
-  {
-   "d": "28/12/2026",
-   "c": "calor",
-   "v": "G1",
-   "t": "Previsão do tempo: onda de calor extremo; São Paulo pode registrar temperatura recorde",
-   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0FEQjQycHl1dTh2emNTUVAtYS1MZ2hYdjIxZVZqeFZhdlRjaEl6a3MwUmNqczlCZEptLXExc3lQR2NxT25FdDkzdlZkNGFVMVlCWldoTFlRZEY1VWxSV29zcVdMYjRvdWx1VmNtZ2NTZjYtSHp4RWN5elF0WEtqMndCZl85Mk0xRTU0SF9xRXRKTVNiVl9pWXVnNVVNbjF2RkxkUWVOM2ZRaEo4d19EZTFMb0NsMEJDZmxOX0NkTGVnTDh3T1BkRWpvY0zSAdsBQVVfeXFMTUF2T1Z1c2s2N1hyamEtTUhfSmpEaXRwWllDRGI2ck9IRHRyb2ZJcFNHTWN4dm5MU2JGMl9lUUlmZ2NEeG5UNWlyOTJ0MzU2OXR5TUpDTXhLN2xKdmtUSzJHNkNkNDBkUFpOUEpNcjItSGNTVmJNejUzczZMUWZrTWdrYVdQU0JTbFo1NHpnMWpndjVPNXB6LWljYXJ0ZnVoazU4SGt2eHQ0SjNfQTFGUHBmMW9ZVGViQkZzS3RnUlRzQ0RLQ2hzcHpFMFp0dmIwc1RleW1fYlhPakFR?oc=5"
   }
  ]
 }

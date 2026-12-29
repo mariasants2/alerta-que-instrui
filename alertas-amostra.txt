@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-28T18:06:21Z</updated>
-  <dc:date>2026-12-28T18:06:21Z</dc:date>
+  <updated>2026-12-29T01:45:50Z</updated>
+  <dc:date>2026-12-29T01:45:50Z</dc:date>
   <entry>
-    <title>CHUVAS INTENSAS</title>
+    <title>ONDA DE CALOR</title>
     <author>
       <name />
     </author>
-    <id>206272/2026</id>
-    <updated>2026-12-28T06:11:48Z</updated>
+    <id>206281/2026</id>
+    <updated>2026-12-28T13:58:06Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206272/2026</identifier>
+        <identifier>206281/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-28T03:11:48-03:00</sent>
+        <sent>2026-12-28T10:58:06-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
+          <event>ONDA DE CALOR</event>
           <responseType>Execute</responseType>
-          <urgency>Immediate</urgency>
+          <urgency>Expected</urgency>
           <severity>Moderate</severity>
-          <certainty>Possible</certainty>
-          <onset>2026-12-28T03:11:48-03:00</onset>
-          <expires>2026-12-28T07:10:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Amazonas</senderName>
-          <headline>Defesa Civil:ALERTA RISCO MODERADO: chuva intensa.  Evite transitar por areas de risco.   Siga as orientacoes da defesa civil local.</headline>
-          <description>A análise da imagem de satélite GOES, no canal infravermelho, disponível no portal do CIRA/NOAA, indica a presença de nuvens associadas a chuva intensa com possibilidade de pancadas de chuva de intensidade moderada a forte sobre o(s) referido(s) município(s). Também há chance de descargas elétricas e rajadas de vento, além do risco de alagamentos e enxurradas em áreas vulneráveis.</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Se houver vendaval ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
+          <certainty>Likely</certainty>
+          <onset>2026-12-28T10:58:06-03:00</onset>
+          <expires>2026-12-28T19:00:00-03:00</expires>
+          <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
+          <headline>Defesa Civil:Alerta de onda de calor com riscos a saude. Hidrate-se, evite exposicao ao sol e esforcos fisicos. Redobre os cuidados com criancas, idosos e pets</headline>
+          <description>Alerta de onda de calor com riscos à saúde. Hidrate-se, evite exposição ao sol e esforços físicos. Redobre os cuidados com crianças, idosos e pets</description>
+          <instruction>Beba água frequentemente, mesmo sem sentir sede. Evite exposição prolongada ao sol e atividades físicas intensas nos horários mais quentes. Use roupas leves, chapéu e protetor solar. Mantenha os ambientes ventilados e frescos. Redobre os cuidados com crianças, idosos e animais, mantendo-os hidratados e protegidos do calor. Evite queimadas e qualquer fonte de ignição. Em caso de mal-estar, procure atendimento médico.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>AMAZONAS/AM</areaDesc>
-            <polygon>-6.029,-64.163 -5.938,-64.273 -5.936,-64.282 -5.916,-64.358 -5.915,-64.363 -5.915,-64.364 -5.926,-64.388 -5.927,-64.388 -5.928,-64.388 -5.945,-64.389 -6.096,-64.387 -6.098,-64.402 -6.097,-64.414 -6.1,-64.43 -6.107,-64.441 -6.13,-64.452 -6.138,-64.453 -6.159,-64.456 -6.17,-64.462 -6.179,-64.47 -6.185,-64.478 -6.19,-64.488 -6.194,-64.5 -6.2,-64.508 -6.207,-64.515
+            <areaDesc>Nova Lima/MG</areaDesc>
+            <polygon>-19.926,-43.838 -19.926,-43.838 -19.926,-43.838 -19.926,-43.839 -19.926,-43.839 -19.926,-43.839 -19.926,-43.839 -19.926,-43.84 -19.926,-43.84 -19.926,-43.84 -19.926,-43.84 -19.927,-43.84 -19.927,-43.84 -19.927,-43.841 -19.927,-43.841 -19.927,-43.841 -19.927,-43.841 -19.927,-43.841 -19.926,-43.842 -19.926,-43.842 -19.926,-43.842 -19.926,-43.842 -19.926,-43.842 -19.927,-43.843 -19.927,-43.843 -19.927,-43.843 -19.927,-43.843 -19.927,-43.843 -19.928,-43.843 -19.928,-43.843 -19.928,-43.843 -19.928,-43.843 -19
