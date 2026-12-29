@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-29T08:51:50Z</updated>
-  <dc:date>2026-12-29T08:51:50Z</dc:date>
+  <updated>2026-12-29T16:58:48Z</updated>
+  <dc:date>2026-12-29T16:58:48Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>206327/2026</id>
-    <updated>2026-12-28T20:54:14Z</updated>
+    <id>206353/2026</id>
+    <updated>2026-12-29T06:26:08Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206327/2026</identifier>
+        <identifier>206353/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-28T17:54:14-03:00</sent>
+        <sent>2026-12-29T03:26:08-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -26,14 +26,14 @@
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Extreme</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-12-28T17:54:14-03:00</onset>
-          <expires>2026-12-28T20:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual De São Paulo</senderName>
-          <headline>Defesa Civil:17h54  Chuva forte se deslocando para Sao Jose dos Campos . Tem raios, vento e condicoes para granizo. Atinge municipios vizinhos. Abrigue-se!</headline>
-          <description>17h54  Chuva forte se deslocando para São José dos Campos . Tem raios, vento e condições para granizo. Atinge municipios vizinhos. Abrigue-se!</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <severity>Moderate</severity>
+          <certainty>Possible</certainty>
+          <onset>2026-12-29T03:26:08-03:00</onset>
+          <expires>2026-12-29T08:00:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Amazonas</senderName>
+          <headline>Defesa Civil:ALERTA RISCO MODERADO: chuva intensa. Atencao para chuva intensa nas proximas horas. Siga as orientacoes da defesa civil local.</headline>
+          <description>Imagens de satélite indicam áreas de instabilidade próximas à região, com possibilidade de chuvas isoladas e trovoadas acompanhadas de descargas elétricas e rajadas de vento. As condições podem mudar rapidamente, por isso é importante acompanhar as atualizações meteorológicas.</description>
+          <instruction>Siga as orientações da defesa civil local. Se houver vendaval ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,27 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Jacareí/SP, São José dos Campos/SP</areaDesc>
-            <polygon>-23.143,-45.894 -23.189,-45.943 -23.222,-45.943 -23.261,-45.931 -23.28,-45.9 -23.28,-45.88 -23.272,-45.846 -23.232,-45.813 -23.203,-45.808 -23.152,-45.817 -23.143,-45.894</polygon>
-          </area>
-        </info>
-      </alert>
-    </content>
-  </entry>
-  <entry>
-    <title>CHUVAS INTENSAS</title>
-    <author>
-      <name />
-    </author>
-    <id>206328/2026</id>
-    <updated>2026-12-28T20:58:05Z</updated>
-    <content type="text/xml">
-      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206328/2026</identifier>
-        <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-28T17:58:05-03:00</sent>
-        <status>Actual</status>
-        <msgType>Alert</msgType>
-        <source>Defesa Civil</source>
-        <scope>Public</scope>
-        <
+            <areaDesc>AMAZONAS/AM</areaDesc>
+            <polygon>-3.077,-68.178 -3.077,-68.178 -3.077,-68.177 -3.076,-68.177 -3.076,-68.177 -3.076,-68.177 -3.075,-68.176 -3.075,-68.176 -3.075,-68.176 -3.074,-68.175 -3.074,-68.175 -3.074,-68.175 -3.074,-68.175 -3.073,-68.174 -3.073,-68.174 -3.073,-68.174 -3.072,-68.174 -3.072,-68.174 -3.072,-68.174 -3.071,-68.174 -3.071,-68.173 -3.071,-68.173 -3.07,-68.173 -3.07,-68.173 -3.07,-68.173 -3.069,-68.173 -3.069,-68.173 -3.069,-68.173 -3.069,-68.173 -3.068,-68.173 -3.068,-68.173 -3.068,-68.173 -3.067,-68.174 -3.067,

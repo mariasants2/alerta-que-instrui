@@ -1,9 +1,44 @@
 {
- "atualizado": "2026-12-29T08:52:30+00:00",
+ "atualizado": "2026-12-29T16:59:34+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "29/12/2026",
+   "c": "arvore",
+   "v": "G1",
+   "t": "Família espera três dias para enterrar idoso morto durante temporal na Zona Norte de SP",
+   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV0o2Vm01TVhCcF80amh4YzZvbFNsSURaeDF0SXh4NnNqWWNnQ1gtaVpkX3J4OW9GcXpmUFRjWEJCWnNZOV9jQUYycTZlMlItUHRjNTRWanptR3FzQnBUNENoaG9CaVowTjhiOEVxS0tQM2xWeHhPb2hmSWxaN3NORy1QeEx4c2ZwSDJxa2Itay1vRE9aYjZkUE1nSnNvTjFuaWU5NE16UkZQV0JpcFFRdU9OVkZJazU4cnNrYmJRS2RYRXBjVklWQldEZWFvWDBaV3J4TENvNDBRcVY5WGtN0gHuAUFVX3lxTE5od0s5ZDRSdkJvajFKS2M5RTEzcjJfU3NXeWxsSWlhRlNic1F6cWZ0Q3E3dG0wTE9pbDBoMlNmeWVUT1RGcTVhX0VyYW51NkhHbkRKVC1SeVNlVXJ0NTRrQnRYemljQzh2R2VSRTRNbC1sTFBYMmlxb2pDOGducUFDYWRsc2dqMWtCSGJCLTJhNkRrZzdlVGN3YUVwdUZVS19YN20tLXNLZzZzdi12S1ZaNElRTktlOWJIMVZPLThDVDZYcDZldXhlNnFBd2NrNmZPOUhrT0FCUTFJY3dybi11bUthRnhaREdSVC16dXc?oc=5"
+  },
+  {
+   "d": "29/12/2026",
+   "c": "alerta",
+   "v": "G1",
+   "t": "Onda de calor coloca noroeste de SP em alerta vermelho; saiba por que região é uma das mais quentes do estado",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2FVZnJXcXN6UW9BUnFNZUhoUk9JT21NNHdtRzBONEctT21PVGI5OE5Va3pvbmloU1ZXdVY4cXZFM1RpTzhDYzlDWTF0TWpzLTRPMHdnRmptTWtTTXNLdFBFTmVYUkNCQzIyZkdzQmZmTVdjaTRseEN3c184WHBJRU11Zm9nZ2ZtSzNmaDRYZDZ5VnhURW0zak1JYW4wSlhyeEU1RHcySDFGR1FNV0RVTWZVNlJvYWlyaEtTR05RVlRJUlZqYjV5ZnVJWEJCVlVs0gHfAUFVX3lxTE85MktMb2hYLU5DVjhodE5CZ2h1anFxcVhJcnNSU0pNWjhUSDJwX1ItN0JHWXYzVzBTdktidExDcDBUZmxGTzE2R1pqb3ZIN0RoaUItVDlnXzl4eWk2aDVBV21MOUJFSG5mVDcyVm80d1gxS1ZHaVZMRWpWSjJXNXF1VHpRZ2gwalhxMmF4UmkxX0pmYWQzcXRrbkt6WUNkSU9mMzR3WEF0ZS1VZXZIVjVRdjlHdVdnRlJtMEhiQnlmd05vTW5BWk1GamFyMWRPamNXclBpRVh2RFpsN3VRcUE?oc=5"
+  },
+  {
+   "d": "29/12/2026",
+   "c": "chuva",
+   "v": "Metrópoles",
+   "t": "Deslizamento de terra afeta circulação da Linha 7-Rubi em SP",
+   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVd3VVlTUTVvSzcweHR6QmMtd3pEbUpVdU5PeG1GYkRqNU9TQlE0eXpMVTRJUDByWm1Xb2tTQlkzVkdXZDRIT0hnMTNFeFNJdHFCMXhkVjluYTVmMUk3dHR5NTRiUmFDMzJIZnQ1TE9JSXBuVVh0QnYybEdSbDdKQ3NTX1RpdGlQc21yZ2VGR2oxR092RXBTLWg0Q2VMUQ?oc=5"
+  },
+  {
+   "d": "29/12/2026",
+   "c": "chuva",
+   "v": "G1",
+   "t": "Deslizamento de terra, furto de cabos e falha em equipamento afetam três linhas de trens e metrô de SP",
+   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYjZfdDBMaEdkUWRWc2I4Y1d0SERvd0hJVVhWaFdrVWZjRjZ4cFp1UTRURjNGcVlUc0dzUFFDLXUtQVFLWVhacFlKVFZvSGw1ckNRUmdpd21CTUNabW1GT1BZODllb3ZTQ1lBdG83QWJRcmdDbzRUaldCVXdkdS1EeUdTa09uemU4UXN0MHphZFVKWmtGdHNMaFhTSmJyUGdkVTNSWVJndENYR2F4cmZvRU9GYnF2NC1XUlhkcWRwS1NuRHRyWDRtTDFyc1lzMXVjbGxaNDE4VFlOODNITkHSAewBQVVfeXFMTjBhM0ktdTY0bGlHTVVzM0dlUGY4ODN0QldEQktucFdjeFA5VHloRTZ3emhXMEs4bmVHam82b1B2cUJ0TUZEREJCN1FHMDF6UVFISUdQWEktalRYWHpmU29EdHd2N0t2a0p4RlZWQWJnOUg2LWVzV1pqUFh4WTdGY3c5OXJQYVRWYUk2UWNySlc5dVljOS1sSGJhYjBtbm1lQmlyWjJFX1hVR3ZzYndzbWpRWWVwb3dOYVU1b1FCMTlsNTRaRE5oaGFhRkY4aVRWSmlfam1Ic1NYRm9TLWZBQm1WS0hiMGlzUGxQWkY?oc=5"
+  },
+  {
+   "d": "29/12/2026",
+   "c": "alerta",
+   "v": "Folha de S.Paulo",
+   "t": "Onda de calor ganha força em SP nesta terça (29); dez estados e DF estão sob alerta máximo",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeFJLWXJuT1JGbFNPbUR2dUZWRmFLOEVud0pwWmpqMjlPUnlnbFJFN3V2RXM3WVFwLTZTVmt5SHdyUnFHMXpSNGtGTHp4a1NBdHAzWEtpdl9FdkdjZkgySmhIZnVLUGlDOC1nbXpTVEdEOFIyWWUxYi1OYklwZWtqenIyZXl4c2pkTnljUEFNSTZHdjg1V0tJVGhRUHZCVFR6T0lqd3RRMEI5Z2c4cndId2FBSFRreFNoVkhYcVViaC1mUnNnM1ZIVnJKcGZ1aERjeDFyRmFlcFY?oc=5"
+  },
   {
    "d": "29/12/2026",
    "c": "calor",
@@ -24,41 +59,6 @@
    "v": "Poder360",
    "t": "São Paulo soma 23 mortes por causa das chuvas desde setembro",
    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGt5cW1OTUpuZE1PeDhfR3oxNWlLN3hBNHEwOENCVWZrWlRWaWhQQ1AyTDJUeTdZbHBvbllKdG5iV0ZhTGhTYy0tR0ZPMGEwd1FYaks5a2ZBeU5uemJJY1NQa3U3bFpmOWkzd2RwTlY1YVdPdkhzazFOaDdUSnVtd05Qdi1McTJGbEFqUjhR?oc=5"
-  },
-  {
-   "d": "28/12/2026",
-   "c": "arvore",
-   "v": "band.com.br",
-   "t": "Temporal alaga Zona Norte de São Paulo e deixa um morto",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXgwWHRfZUxCbU1HZlBrNTJNSkExUjRkUmswcjFHVk5wcDMzMGFMNV8wTERlVkFVYUY0QW1ZaE9CaDdUN3JkVHZNVWx0R3FtbUdzdG5HS1dnaWp5ZU42Sk9CYVlma0xXS0JQSm9HSlRxUkJTcTE5ZmEwT2otWXZjbVFYUXBkWG5JMXVCa3ZVeHFmd1l4WG9KVWo2WQ?oc=5"
-  },
-  {
-   "d": "28/12/2026",
-   "c": "arvore",
-   "v": "band.com.br",
-   "t": "Temporal causa morte de homem na Zona Norte de São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZ3X0xtMmhqR1NKVEV6Z0VjMW9JVUNPWnE1OUZtcEdULVVjVC1fTHM4WVBObnN1WmRLVE1FSlFFMmdtNndHcWVRci1CSk9Ndmk5YWl3di1ncWtHT2oxMWY2WHdMdXoycENUeWlRb3psd3BTQnQ2YW5YSFVRUk9nSGJ5aHU2Z3VFUEJKNjRUUXpMWllSX3ExMUoxSjc?oc=5"
-  },
-  {
-   "d": "28/12/2026",
-   "c": "calor",
-   "v": "G1",
-   "t": "Temperaturas vão voltar a subir em SP nesta terça, e Sul pode ter temporais; onda de calor segue até 2027",
-   "u": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPYWxzcFJxbWRudDhRZU5tSi1GYmE2dmUxTDlmeXNRci1LSTJ6b25KNENfTzZtalM5WGt5SEUyNnJjMXFJbVQ4aEowVngyUmpWVFUyaDRvMGV2UDJKbm45T1FkVUVnMVI5YUVwVEVZTXRzYklLUlVyMXdMMjJwM0VjNkpTd1JtZC1STURoWmVYZk1UUWZSS0ZmSl80am9aOGFlUnQ5eUJfOHU3aTItZFVMMWtvaXBLeTgwNktOUVE5RTI3TGhxVlBlU1hJTHpLWko5X2k4enU0X25PVWdIckNtb0tnZXpnNHVubHNQVFdubmprUHJTdGfSAYQCQVVfeXFMT0JsZFdFSHgtZnJvVXZsZGszVDlDSGZyZTNxcFJFSnZieGdBVllhM1N6SmFJZHljRG5wdm9oeEhmbW9pOXNJYnl3WEVMVlJIMF9OZ0V3OVh2QkNZbXBvWk1JUGtZcWhlUHhKNFo5cExCbGZYUHQ2UEFnSEJ2TU9PWlEyWFc1VTUxUnMwVmd6eGJqUkd5aldiMk9xTmxHWlFBS2I3bXhZVjFyX2NQUXhSRGpubXc4cjBiZ3FqWUNDd1JOSUNWdXc3Sk9TS1N0S0U1dlFoWXc3ZnR1VlhGNl9Zay05X2NtSjlvc2tQdXJsN3pvaGFfdjlEMzF5VVhvam53X3NkT0s?oc=5"
-  },
-  {
-   "d": "28/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "Temporal mata idoso na cidade de São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQS0RkZ1lQbkNMaFhFUkdLUXdad192QzJSaXNnRVFiekkzcjRwbFVHeEJMYjBYYVRiV19Pc2hZQnJCUkRaaXNPRTZVY3RsX1ZxdnRlVDRxZjBVZzlsc3RfaENkbV9hVlJJaEd5OUswRWpXaHhHeHdldy1rTUpaM3NnNWNDVGE2V1BUZ1A4SDVmbjE3NE9pdjFOU01qQTDSAasBQVVfeXFMTXFHU3BCUEJLMzhBcWp0OEFBRW9vQ0VXdHFHX0xkY2RFcE8xNmJ6aVFCTVJELWt2VmMwVnN1NHVySmU4ZTQtNTNjaFplZlFFb0taZ2RpMk45LW54UDVkLWdqVHVxNHg1TnNxUmdFeVg4N0htd0NMaFhMWnNUVW5nMHpYVkc2RE8tcHBDU0pZRDNJa3N1YzdYVldjUjUyN3NQTEI2eGhlWmNlTk9r?oc=5"
-  },
-  {
-   "d": "28/12/2026",
-   "c": "alerta",
-   "v": "Band",
-   "t": "Defesa Civil alerta para novos temporais e calor de até 42°C em SP",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbU80X3JoMUMtaWFOZTkyYUM3WU85VkRQX29yR2x1VjZaY2tJVGs3VEFmbk5TYm1WSERtQTlqWndIUVFCbzlUcUtpRkVqdFB2ZXV5b0hZangxNzZSbWNCVmEyZTdHWUYtbV9IcUU1YUpsajI5RmV5N2Izb2Nrazk2LTdvY1V1WFloc2U4eVVyRE9Lb2hyTW5KSlRVZlViSWVadDlZ?oc=5"
   }
  ]
 }
