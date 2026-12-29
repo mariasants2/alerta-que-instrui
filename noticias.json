@@ -1,9 +1,37 @@
 {
- "atualizado": "2026-12-29T16:59:34+00:00",
+ "atualizado": "2026-12-29T22:40:12+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "29/12/2026",
+   "c": "arvore",
+   "v": "SBT News",
+   "t": "Temporal deixa mais de 27 mil casas sem luz em São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVRZTFhjdUFQbjZpRjdsd2d0QVR1b1VhNXhpU29XcG0tc1dGd05OX2V0V1AwaGlxRldVT0tMT19pcGh3Z0RXNnczTktYcmxFNm4zZHg2RVhRWEpPdXRZbWZrMlJFdTVfRjRMVFVmUGlCSnlCWU1JWFJzWkszTTZrak1heXBYTDhjZElYakdGX2hrWm5CZ0Fsc3B1ZGI5WEE?oc=5"
+  },
+  {
+   "d": "29/12/2026",
+   "c": "calor",
+   "v": "G1",
+   "t": "Cidade de SP registra 37,2°C nesta terça e iguala recorde de calor para dezembro",
+   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNek9TTEJsV2N4R0J1NUlKOGpaM3lIYjVLTXBIMnJQZTYyUEZFZFc2T1F2TGV5OTJMS2tnS3ZiX3RlY2Jydm1xNnBfZFVGM0ZkdlByc1FnRDhrVVhfb0dPbGxjRDIxZ2xaMTJoNFhpazZkMDF4R3BHVUtKVzNtcEk5endvemhNNVB2Yk95VlB4aUpEU3pzaWJfMWpHS212ejNNWk9kdE00TGx5RXNUTGNPN1VMVGl3NEM0YldSTDdGN1ZWcDhHdXdrRW1lbTNKQVFtRzE00gHiAUFVX3lxTE1JZnlheHV4U09HSmJQckVxOVBjNE83eUxWdzRhQVlHRVR1OXFvNDdjblhYWjJZNVg0b1ZOb3l3ZFlnYXN1YUJXOEhzeWRtWFlQOE9RX0NMenU4X2E2S2tidnJSNWZMbE50dlFjSEVkT3VwZUJaREZvaWh5QVNneEZRQ2VoUncyOXFyWWxScGJNR2VwNGRLZkl3UjhLaVVyLU1sVnBPeTkxUTlhemdtZWJVbkd0Vkw2cWswU3RPQlJjU3pldmdLNmYyUmVYVU1xanVycU9qa0FKcEN6aUVweDUwdEE?oc=5"
+  },
+  {
+   "d": "29/12/2026",
+   "c": "alerta",
+   "v": "Folha de S.Paulo",
+   "t": "Defesa Civil emite alerta severo para chuva forte e persistente em São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR25LNzlnZWZmdUE5Qmp2R0VOZ3QtZ1JSc24tRk9YZ3lPTVJUT2Q5Z09mSUNMUnhmblBtMDkwdkdUbm1KNFFnUTJ1MXlNZVZianc3SERKM1hkWEdXSHdkOGxZY2QtaERrbWgzUTlsVmJYbmJHVHhCSlRtOEpmdDVtWG5RbXRzUXpnY0FBSUQ5ZW50a1VfZG9DaFlHbjlYWVY2Z3NFaE8zaWthR0dvX1h3VW5Td0pGMUZhRVpsc3pzLU82dU1fd0phckZn?oc=5"
+  },
+  {
+   "d": "29/12/2026",
+   "c": "alerta",
+   "v": "Metrópoles",
+   "t": "Defesa Civil emite alerta severo para zonas central, norte e leste de SP",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0pLZktIWlgwZ29URGQ3ZmFURERkVzdhb1I1SjE1RjR5cFY2V2I2NDhBbjJuSm50aW5UWk5MZGsxNm0yVzhQcE9LMDJzZnE3dVRvMTlJbWE2cUstNUlmX1IwMERPclZPTjV2UngtVzZVNV82OVk3cHp4eVVjRzNOQ3l6SjA1RDB5c0ZNcWpEMEpCU2Zucm5SVC1LVW93Ulo4bGczMFJ5R1hFT0ZX?oc=5"
+  },
   {
    "d": "29/12/2026",
    "c": "arvore",
@@ -13,52 +41,24 @@
   },
   {
    "d": "29/12/2026",
+   "c": "chuva",
+   "v": "G1",
+   "t": "Deslizamento de terra em Caieiras causa lentidão na Linha 7-Rubi entre Jundiaí e São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUmhXTng3dllWOXpFcWVfakNQLUlULVlKX3VYV1VOOTVEcXkzRjlMRFdDajhJWndsVnBPbzNQdnQ3VVRWcFQzT1M4Z2lfSWM3TlBOUTdYN1h5c1FDNHlzYzFFaGtWd0hPV04tOUtjQ1hVYUwyWEhLM2ZtVWZzLXZWVW1FaU5wNUpXempOLUFuQzA2V2tpVDJiS09IRUFhekllbWlFR3E0d2lqSUFZRk1YaDBnNWk5UUxaV1d6VlVweEIxamYzY1cyRlBHYVZ6d3R6QnVFcTlhNFFMa0lRcTFpdG1rNlJpMVA2bTJDMzFvQ0M3N0QwMFprTW5ReVNqZHZ6OXROSkhqLXJmZDFENVHSAZwCQVVfeXFMUGV0NkhyRUxzeGl4T0NtdTU2SVRpMG1ndFR4cnBzRnlZVWxweE1UNTJ3ZklVcHVxeV9YX0xvbGpOOFJMb3l2Vl93aWJBRmtUN2RmS2c5XzBRbnh3dGM1R0E3YTk1SlNqVEVTMVdLNU5faXFKN0lwWVU0RUw2aW9rQlBXRjhjdUxBOEVBYnNNUGtVY1RzTXRMb0ctOE9vZGNpLU9BaThuSUtaMTRaSGdNSDBWbzNISzNFbTM2X2FmYXN6ck5vWHlYMUZmamFrUHJXeFNJc2JialhUeXpsX3l2Vm1ielBfVGR2ZjZqM3ZYTzE3eF9qMF9fbVFpY0tEM1lSREh1NDZuM1owT3pXTWVTenJDV0UySW1HQ3Yzc3k?oc=5"
+  },
+  {
+   "d": "29/12/2026",
+   "c": "chuva",
+   "v": "R7",
+   "t": "Deslizamento de terra afeta linha 7-Rubi pelo segundo dia em SP",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNUoxZUdGbE1ITUNXUTJtU2t5WFpvNFdUaUdNUGxBUTgyeDQwMXVBSkJqLXJILVBIcHdSVXFzWnAwd3pUbFhYUDhKT2QwTjVEQlRWLXZERThKMDU2MGc0bUtFRy0wdG13VXZEQkV2aW5OZGRNWnE4dVNBUFpMNS1kM0hSWENnMXpvLVB1aWVwem5zeVVJV0dCby1icVdkaFNXUktMR1R6UEZYTnJXa2drT3c2SQ?oc=5"
+  },
+  {
+   "d": "29/12/2026",
    "c": "alerta",
    "v": "G1",
    "t": "Onda de calor coloca noroeste de SP em alerta vermelho; saiba por que região é uma das mais quentes do estado",
    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2FVZnJXcXN6UW9BUnFNZUhoUk9JT21NNHdtRzBONEctT21PVGI5OE5Va3pvbmloU1ZXdVY4cXZFM1RpTzhDYzlDWTF0TWpzLTRPMHdnRmptTWtTTXNLdFBFTmVYUkNCQzIyZkdzQmZmTVdjaTRseEN3c184WHBJRU11Zm9nZ2ZtSzNmaDRYZDZ5VnhURW0zak1JYW4wSlhyeEU1RHcySDFGR1FNV0RVTWZVNlJvYWlyaEtTR05RVlRJUlZqYjV5ZnVJWEJCVlVs0gHfAUFVX3lxTE85MktMb2hYLU5DVjhodE5CZ2h1anFxcVhJcnNSU0pNWjhUSDJwX1ItN0JHWXYzVzBTdktidExDcDBUZmxGTzE2R1pqb3ZIN0RoaUItVDlnXzl4eWk2aDVBV21MOUJFSG5mVDcyVm80d1gxS1ZHaVZMRWpWSjJXNXF1VHpRZ2gwalhxMmF4UmkxX0pmYWQzcXRrbkt6WUNkSU9mMzR3WEF0ZS1VZXZIVjVRdjlHdVdnRlJtMEhiQnlmd05vTW5BWk1GamFyMWRPamNXclBpRVh2RFpsN3VRcUE?oc=5"
-  },
-  {
-   "d": "29/12/2026",
-   "c": "chuva",
-   "v": "Metrópoles",
-   "t": "Deslizamento de terra afeta circulação da Linha 7-Rubi em SP",
-   "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVd3VVlTUTVvSzcweHR6QmMtd3pEbUpVdU5PeG1GYkRqNU9TQlE0eXpMVTRJUDByWm1Xb2tTQlkzVkdXZDRIT0hnMTNFeFNJdHFCMXhkVjluYTVmMUk3dHR5NTRiUmFDMzJIZnQ1TE9JSXBuVVh0QnYybEdSbDdKQ3NTX1RpdGlQc21yZ2VGR2oxR092RXBTLWg0Q2VMUQ?oc=5"
-  },
-  {
-   "d": "29/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "Deslizamento de terra, furto de cabos e falha em equipamento afetam três linhas de trens e metrô de SP",
-   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYjZfdDBMaEdkUWRWc2I4Y1d0SERvd0hJVVhWaFdrVWZjRjZ4cFp1UTRURjNGcVlUc0dzUFFDLXUtQVFLWVhacFlKVFZvSGw1ckNRUmdpd21CTUNabW1GT1BZODllb3ZTQ1lBdG83QWJRcmdDbzRUaldCVXdkdS1EeUdTa09uemU4UXN0MHphZFVKWmtGdHNMaFhTSmJyUGdkVTNSWVJndENYR2F4cmZvRU9GYnF2NC1XUlhkcWRwS1NuRHRyWDRtTDFyc1lzMXVjbGxaNDE4VFlOODNITkHSAewBQVVfeXFMTjBhM0ktdTY0bGlHTVVzM0dlUGY4ODN0QldEQktucFdjeFA5VHloRTZ3emhXMEs4bmVHam82b1B2cUJ0TUZEREJCN1FHMDF6UVFISUdQWEktalRYWHpmU29EdHd2N0t2a0p4RlZWQWJnOUg2LWVzV1pqUFh4WTdGY3c5OXJQYVRWYUk2UWNySlc5dVljOS1sSGJhYjBtbm1lQmlyWjJFX1hVR3ZzYndzbWpRWWVwb3dOYVU1b1FCMTlsNTRaRE5oaGFhRkY4aVRWSmlfam1Ic1NYRm9TLWZBQm1WS0hiMGlzUGxQWkY?oc=5"
-  },
-  {
-   "d": "29/12/2026",
-   "c": "alerta",
-   "v": "Folha de S.Paulo",
-   "t": "Onda de calor ganha força em SP nesta terça (29); dez estados e DF estão sob alerta máximo",
-   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeFJLWXJuT1JGbFNPbUR2dUZWRmFLOEVud0pwWmpqMjlPUnlnbFJFN3V2RXM3WVFwLTZTVmt5SHdyUnFHMXpSNGtGTHp4a1NBdHAzWEtpdl9FdkdjZkgySmhIZnVLUGlDOC1nbXpTVEdEOFIyWWUxYi1OYklwZWtqenIyZXl4c2pkTnljUEFNSTZHdjg1V0tJVGhRUHZCVFR6T0lqd3RRMEI5Z2c4cndId2FBSFRreFNoVkhYcVViaC1mUnNnM1ZIVnJKcGZ1aERjeDFyRmFlcFY?oc=5"
-  },
-  {
-   "d": "29/12/2026",
-   "c": "calor",
-   "v": "G1",
-   "t": "Onda de calor ganha força em SP nesta terça, e Sul tem risco de temporais; veja a previsão",
-   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY1dsLU9PSXU0cVV1RC15ZGhXaUZfcWFpei1tX3k5a0xKSHpFeDE5alpXQzNtX21rZ21nWG5hZ0Y0WUhpeHh6TDZ1cU91YnhjdXcwdkNubjdwN3h3bWFVSHBfN00tLUhxWERHdFZUTHE5UHBkWHd1TmtSOWZVUkt0akxzMVBkZzN4VHBLYUxPR2VhMXZzRmI2dFJpaFJCRWRGeVRNdjZUWnQwNEFIWkNMUExKX2YwMy1FSVpJQk5zZGtyeFNRNmhYSkR2elYxT045WFlzQ3lpZllHZEgxUFJUWUxB0gHwAUFVX3lxTE9mWmdiMVN2bmowY0dkakFVTUpETHk3TmFGNDJ4RF9TUUs2eXdGd3hlZW1KY0lxdGlhYWFITF95RFZYdi1OeHhIMmlNc3lNVUJBeXhQaXZYZE1SbEMyS3NBSHVZV0JiMlRkcWNDZElwY2RacGxFMnRsSHBEOElaUjYzV3hORzJiMWRzNk8xeWNFcHJIWS1lMVJqVUZXdHQ4eTJhV1QwWkoxZ09ITVEySXdQOWwxYTNlR1pqemhZZl9WRlVpUjdpSzduQXVqR3pySG5GVDc4TE4xbmtvcERlN1NLeDUwNzFjQnZuRzBLdFQwYQ?oc=5"
-  },
-  {
-   "d": "28/12/2026",
-   "c": "chuva",
-   "v": "CNN Brasil",
-   "t": "PM resgata família e animal de estimação ilhados em alagamento em SP",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQT0ZDX2hXN21zd095YXdMNG55b1k4ZzJEVFhkbTI2Sm9GQ2plTS02Wmt6QmFNMGFsb1dDdVdYWERxSjBUNnpNVkJ5Y0pZcHlibmVIY1pQMGFxSEN5VjNfN2RWZGl1NVpJWDdCdVhfbXpNZUhxdE96RkVxT2VqTzNzeVI0RklOTW5ZYUMxcUZwUmxmZjBjc2xQaUdhcFlXZVgtb05MSnlJa0g5dV9BNV8xWm9HZ1k5R0xpb1E?oc=5"
-  },
-  {
-   "d": "28/12/2026",
-   "c": "chuva",
-   "v": "Poder360",
-   "t": "São Paulo soma 23 mortes por causa das chuvas desde setembro",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMGt5cW1OTUpuZE1PeDhfR3oxNWlLN3hBNHEwOENCVWZrWlRWaWhQQ1AyTDJUeTdZbHBvbllKdG5iV0ZhTGhTYy0tR0ZPMGEwd1FYaks5a2ZBeU5uemJJY1NQa3U3bFpmOWkzd2RwTlY1YVdPdkhzazFOaDdUSnVtd05Qdi1McTJGbEFqUjhR?oc=5"
   }
  ]
 }

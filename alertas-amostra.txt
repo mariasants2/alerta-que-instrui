@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-29T16:58:48Z</updated>
-  <dc:date>2026-12-29T16:58:48Z</dc:date>
+  <updated>2026-12-29T22:39:43Z</updated>
+  <dc:date>2026-12-29T22:39:43Z</dc:date>
   <entry>
-    <title>CHUVAS INTENSAS</title>
+    <title>ONDA DE CALOR</title>
     <author>
       <name />
     </author>
-    <id>206353/2026</id>
-    <updated>2026-12-29T06:26:08Z</updated>
+    <id>206355/2026</id>
+    <updated>2026-12-29T11:02:03Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206353/2026</identifier>
+        <identifier>206355/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-29T03:26:08-03:00</sent>
+        <sent>2026-12-29T08:02:03-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
+          <event>ONDA DE CALOR</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Moderate</severity>
-          <certainty>Possible</certainty>
-          <onset>2026-12-29T03:26:08-03:00</onset>
-          <expires>2026-12-29T08:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Amazonas</senderName>
-          <headline>Defesa Civil:ALERTA RISCO MODERADO: chuva intensa. Atencao para chuva intensa nas proximas horas. Siga as orientacoes da defesa civil local.</headline>
-          <description>Imagens de satélite indicam áreas de instabilidade próximas à região, com possibilidade de chuvas isoladas e trovoadas acompanhadas de descargas elétricas e rajadas de vento. As condições podem mudar rapidamente, por isso é importante acompanhar as atualizações meteorológicas.</description>
-          <instruction>Siga as orientações da defesa civil local. Se houver vendaval ou descargas elétricas, fique atento às recomendações para estes tipos de ameaças; Auxilie crianças, idosos e pessoas com dificuldade de locomoção próximas a você; Evite contato com a água de alagamentos, pois podem estar contaminadas e provocar doenças.</instruction>
+          <severity>Extreme</severity>
+          <certainty>Likely</certainty>
+          <onset>2026-12-29T08:02:03-03:00</onset>
+          <expires>2026-12-30T00:00:00-03:00</expires>
+          <senderName>Defesa Civil Estadual de Goiás</senderName>
+          <headline>Defesa Civil:Evite sol entre 10h e 16h. Hidrate-se, use roupas leves e protecao solar. Ambiente refrigerado.Evite exercicio pesado ao ar livre. Emergencia:193.</headline>
+          <description>INMET publica aviso iniciando em: 29/12/2026 08:45. Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias.</description>
+          <instruction>Evite exposição ao sol entre 10h e 16h; Hidrate-se constantemente; Use roupas leves e proteção solar; Mantenha ambientes refrigerados; Evite atividades físicas ao ar livre; Fique atento a sinais de insolação (tontura, náusea, pele quente e seca); Em caso de emergência, ligue para o Corpo de Bombeiros (193).</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>AMAZONAS/AM</areaDesc>
-            <polygon>-3.077,-68.178 -3.077,-68.178 -3.077,-68.177 -3.076,-68.177 -3.076,-68.177 -3.076,-68.177 -3.075,-68.176 -3.075,-68.176 -3.075,-68.176 -3.074,-68.175 -3.074,-68.175 -3.074,-68.175 -3.074,-68.175 -3.073,-68.174 -3.073,-68.174 -3.073,-68.174 -3.072,-68.174 -3.072,-68.174 -3.072,-68.174 -3.071,-68.174 -3.071,-68.173 -3.071,-68.173 -3.07,-68.173 -3.07,-68.173 -3.07,-68.173 -3.069,-68.173 -3.069,-68.173 -3.069,-68.173 -3.069,-68.173 -3.068,-68.173 -3.068,-68.173 -3.068,-68.173 -3.067,-68.174 -3.067,
+            <areaDesc>/GO</areaDesc>
+            <polygon>-12.42,-50.16 -12.416,-50.159 -12.412,-50.158 -12.409,-50.156 -12.402,-50.151 -12.398,-50.146 -12.396,-50.143 -12.395,-50.142 -12.395,-50.144 -12.395,-50.144 -12.395,-50.146 -12.395,-50.146 -12.396,-50.148 -12.397,-50.149 -12.398,-50.15 -12.4,-50.154 -12.4,-50.155 -12.401,-50.157 -12.402,-50.158 -12.404,-50.159 -12.404,-50.161 -12.405,-50.161 -12.406,-50.169 -12.406,-50.171 -12.408,-50.172 -12.408,-50.172 -12.412,-50.171 -12.414,-50.171 -12.418,-50.171 -12.42,-50.171 -12.421,-50.172 -12.423,-50.175 -12.424,-50.179 -12.423,-50.183 -12.422,-50.185 -12.42,-50.188 -12.418,-50.189 -12.416,-50.188 -12.413,-50.189 -12.412,-50.191 -12.412,-50.194 -12.41

@@ -19,13 +19,32 @@ Dicas
 Sala de Imprensa
 Contato
 Alagamentos
-Não há registros de alagamentos para essa data.
+Centro
+Sé
+1 pts.
+De 17:52 a 18:55
+R PRES BATISTA PEREIRA
+Sentido: CENTRO/BAIRRO
+Referência: R PRES COSTA PINTO
+Zona Leste
+Aricanduva/ Vila Formosa
+1 pts.
+De 17:44 a 18:35
+AV DR EDUARDO COTCHING
+Sentido: CENTRO/BAIRRO
+Referência: R APIO CLAUDIO
+Mooca
+1 pts.
+De 17:00 a 18:00
+AV ALCANTARA MACHADO
+Sentido: AMBOS
+Referência: RUA SILVA JARDIM / VIADUTO GUADALAJARA
 Transitáveis = 0 pts
 Intransitáveis = 0 pts
 }
 Ativos
 Transitáveis = 0 pts
-Intransitáveis = 0 pts
+Intransitáveis = 3 pts
 }
 Inativos
 Entenda a classificação dos pontos de alagamento.
