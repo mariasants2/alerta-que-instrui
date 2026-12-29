@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-29T01:45:50Z</updated>
-  <dc:date>2026-12-29T01:45:50Z</dc:date>
+  <updated>2026-12-29T08:51:50Z</updated>
+  <dc:date>2026-12-29T08:51:50Z</dc:date>
   <entry>
-    <title>ONDA DE CALOR</title>
+    <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>206281/2026</id>
-    <updated>2026-12-28T13:58:06Z</updated>
+    <id>206327/2026</id>
+    <updated>2026-12-28T20:54:14Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206281/2026</identifier>
+        <identifier>206327/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-28T10:58:06-03:00</sent>
+        <sent>2026-12-28T17:54:14-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>ONDA DE CALOR</event>
+          <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Moderate</severity>
+          <severity>Extreme</severity>
           <certainty>Likely</certainty>
-          <onset>2026-12-28T10:58:06-03:00</onset>
-          <expires>2026-12-28T19:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual de Minas Gerais</senderName>
-          <headline>Defesa Civil:Alerta de onda de calor com riscos a saude. Hidrate-se, evite exposicao ao sol e esforcos fisicos. Redobre os cuidados com criancas, idosos e pets</headline>
-          <description>Alerta de onda de calor com riscos à saúde. Hidrate-se, evite exposição ao sol e esforços físicos. Redobre os cuidados com crianças, idosos e pets</description>
-          <instruction>Beba água frequentemente, mesmo sem sentir sede. Evite exposição prolongada ao sol e atividades físicas intensas nos horários mais quentes. Use roupas leves, chapéu e protetor solar. Mantenha os ambientes ventilados e frescos. Redobre os cuidados com crianças, idosos e animais, mantendo-os hidratados e protegidos do calor. Evite queimadas e qualquer fonte de ignição. Em caso de mal-estar, procure atendimento médico.</instruction>
+          <onset>2026-12-28T17:54:14-03:00</onset>
+          <expires>2026-12-28T20:00:00-03:00</expires>
+          <senderName>Defesa Civil Estadual De São Paulo</senderName>
+          <headline>Defesa Civil:17h54  Chuva forte se deslocando para Sao Jose dos Campos . Tem raios, vento e condicoes para granizo. Atinge municipios vizinhos. Abrigue-se!</headline>
+          <description>17h54  Chuva forte se deslocando para São José dos Campos . Tem raios, vento e condições para granizo. Atinge municipios vizinhos. Abrigue-se!</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,27 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>Nova Lima/MG</areaDesc>
-            <polygon>-19.926,-43.838 -19.926,-43.838 -19.926,-43.838 -19.926,-43.839 -19.926,-43.839 -19.926,-43.839 -19.926,-43.839 -19.926,-43.84 -19.926,-43.84 -19.926,-43.84 -19.926,-43.84 -19.927,-43.84 -19.927,-43.84 -19.927,-43.841 -19.927,-43.841 -19.927,-43.841 -19.927,-43.841 -19.927,-43.841 -19.926,-43.842 -19.926,-43.842 -19.926,-43.842 -19.926,-43.842 -19.926,-43.842 -19.927,-43.843 -19.927,-43.843 -19.927,-43.843 -19.927,-43.843 -19.927,-43.843 -19.928,-43.843 -19.928,-43.843 -19.928,-43.843 -19.928,-43.843 -19
+            <areaDesc>Jacareí/SP, São José dos Campos/SP</areaDesc>
+            <polygon>-23.143,-45.894 -23.189,-45.943 -23.222,-45.943 -23.261,-45.931 -23.28,-45.9 -23.28,-45.88 -23.272,-45.846 -23.232,-45.813 -23.203,-45.808 -23.152,-45.817 -23.143,-45.894</polygon>
+          </area>
+        </info>
+      </alert>
+    </content>
+  </entry>
+  <entry>
+    <title>CHUVAS INTENSAS</title>
+    <author>
+      <name />
+    </author>
+    <id>206328/2026</id>
+    <updated>2026-12-28T20:58:05Z</updated>
+    <content type="text/xml">
+      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>206328/2026</identifier>
+        <sender>CENAD-SEDEC</sender>
+        <sent>2026-12-28T17:58:05-03:00</sent>
+        <status>Actual</status>
+        <msgType>Alert</msgType>
+        <source>Defesa Civil</source>
+        <scope>Public</scope>
+        <

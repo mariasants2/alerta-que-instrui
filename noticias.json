@@ -1,9 +1,16 @@
 {
- "atualizado": "2026-12-29T01:49:07+00:00",
+ "atualizado": "2026-12-29T08:52:30+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "29/12/2026",
+   "c": "calor",
+   "v": "G1",
+   "t": "Onda de calor ganha força em SP nesta terça, e Sul tem risco de temporais; veja a previsão",
+   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY1dsLU9PSXU0cVV1RC15ZGhXaUZfcWFpei1tX3k5a0xKSHpFeDE5alpXQzNtX21rZ21nWG5hZ0Y0WUhpeHh6TDZ1cU91YnhjdXcwdkNubjdwN3h3bWFVSHBfN00tLUhxWERHdFZUTHE5UHBkWHd1TmtSOWZVUkt0akxzMVBkZzN4VHBLYUxPR2VhMXZzRmI2dFJpaFJCRWRGeVRNdjZUWnQwNEFIWkNMUExKX2YwMy1FSVpJQk5zZGtyeFNRNmhYSkR2elYxT045WFlzQ3lpZllHZEgxUFJUWUxB0gHwAUFVX3lxTE9mWmdiMVN2bmowY0dkakFVTUpETHk3TmFGNDJ4RF9TUUs2eXdGd3hlZW1KY0lxdGlhYWFITF95RFZYdi1OeHhIMmlNc3lNVUJBeXhQaXZYZE1SbEMyS3NBSHVZV0JiMlRkcWNDZElwY2RacGxFMnRsSHBEOElaUjYzV3hORzJiMWRzNk8xeWNFcHJIWS1lMVJqVUZXdHQ4eTJhV1QwWkoxZ09ITVEySXdQOWwxYTNlR1pqemhZZl9WRlVpUjdpSzduQXVqR3pySG5GVDc4TE4xbmtvcERlN1NLeDUwNzFjQnZuRzBLdFQwYQ?oc=5"
+  },
   {
    "d": "28/12/2026",
    "c": "chuva",
@@ -52,13 +59,6 @@
    "v": "Band",
    "t": "Defesa Civil alerta para novos temporais e calor de até 42°C em SP",
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbU80X3JoMUMtaWFOZTkyYUM3WU85VkRQX29yR2x1VjZaY2tJVGs3VEFmbk5TYm1WSERtQTlqWndIUVFCbzlUcUtpRkVqdFB2ZXV5b0hZangxNzZSbWNCVmEyZTdHWUYtbV9IcUU1YUpsajI5RmV5N2Izb2Nrazk2LTdvY1V1WFloc2U4eVVyRE9Lb2hyTW5KSlRVZlViSWVadDlZ?oc=5"
-  },
-  {
-   "d": "28/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "Deslizamento de terra afeta circulação de trens da Linha 7-Rubi na Grande SP",
-   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOHlKVEFqRDlIUlJsZlQ2YUwtU1VxUFFoeHhXVk1fSnFRelhIVXI0MnhoNVpkR1BHWTNoLUstVHhwbDVVLVNXUl9yMER6b2xTSXJUUndfcHV2TnAyeWVROW5mSnBpVHFmVnBSdG11Yy1KMDBDUF9BX2FpcENRWXlyX1Ryd0RDNTlidmY0amRSRmZDT0l1anltZkVQeEt3Z1g4ZWdkYmFDOXNfcXctMVYwaVFvQzlERmRKckdyeFo0bEUzNFZFTWtSVkx5V2_SAdsBQVVfeXFMUHVyakNFbkhpVjUxcFV4VW9HYzUweHlzUUhjS2xpSHdHRVRuVXBjTFRjWWZMR0FPdzI3NmIzWng5REJhS2FwWHZNeExHR2swQTJvYjhEbmEtbFJkdzJENW04NDcxZEo4VTRDd0VTRFl0SFo0VmdydG5qc0dGcEwzd3hJRy1yTlNuZU5jMG1lWXh5RkRKSk9kTXhWdkFXQjhkanlXdXk4bmdjd0p4MkFkeVVyQnVSdFdTNktKdUxyZVVBVlVwRFBGTVJwODQ1MXY4M1pGVERDbmhXeVJn?oc=5"
   }
  ]
 }
