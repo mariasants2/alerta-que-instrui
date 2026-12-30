@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-30T10:33:44Z</updated>
-  <dc:date>2026-12-30T10:33:44Z</dc:date>
+  <updated>2026-12-30T17:59:02Z</updated>
+  <dc:date>2026-12-30T17:59:02Z</dc:date>
   <entry>
-    <title>CHUVAS INTENSAS</title>
+    <title>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>206467/2026</id>
-    <updated>2026-12-29T22:36:50Z</updated>
+    <id>206528/2026</id>
+    <updated>2026-12-30T06:24:39Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206467/2026</identifier>
+        <identifier>206528/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-29T19:36:50-03:00</sent>
+        <sent>2026-12-30T03:24:39-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,16 +23,16 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>CHUVAS INTENSAS</event>
+          <event>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Extreme</severity>
+          <severity>Severe</severity>
           <certainty>Likely</certainty>
-          <onset>2026-12-29T19:36:50-03:00</onset>
-          <expires>2026-12-29T21:35:00-03:00</expires>
-          <senderName>Defesa Civil Estadual De São Paulo</senderName>
-          <headline>Defesa Civil:19h36 Chuva forte em Presidente Bernardes e Regente Feijo. Tem raios, vento e granizo. Atinge cidades vizinhas. Abrigue-se!</headline>
-          <description>19h36 Chuva forte em Presidente Bernardes e Regente Feijó. Tem raios, vento e granizo. Atinge cidades vizinhas. Abrigue-se!</description>
+          <onset>2026-12-30T03:24:39-03:00</onset>
+          <expires>2026-12-30T04:20:00-03:00</expires>
+          <senderName>Defesa Civil Estadual de Santa Catarina</senderName>
+          <headline>Defesa Civil:ATENCAO - 30/12 03:22 - TEMPORAL com RAIOS, RAJADAS DE VENTO, GRANIZO e ALAGAMENTOS na proxima hora. Ocorrencias ligue 199 ou 193.</headline>
+          <description>ATENÇÃO - 30/12 03:22 - TEMPORAL com RAIOS, RAJADAS DE VENTO, GRANIZO e ALAGAMENTOS para os municípios de Campo Belo do Sul, Capão Alto, Correia Pinto, Lages, São José do Cerrito na próxima hora. Ocorrências ligue 199 ou 193.</description>
           <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
@@ -41,29 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>SÃO PAULO/SP</areaDesc>
-            <polygon>-21.847,-51.572 -22.111,-51.742 -22.316,-51.762 -22.455,-51.657 -22.469,-51.409 -22.34,-51.208 -22.059,-51.21 -22.065,-51.311 -21.995,-51.388 -21.847,-51.572</polygon>
-          </area>
-        </info>
-      </alert>
-    </content>
-  </entry>
-  <entry>
-    <title>CHUVAS INTENSAS</title>
-    <author>
-      <name />
-    </author>
-    <id>206468/2026</id>
-    <updated>2026-12-29T22:36:56Z</updated>
-    <content type="text/xml">
-      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206468/2026</identifier>
-        <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-29T19:36:56-03:00</sent>
-        <status>Actual</status>
-        <msgType>Alert</msgType>
-        <source>Defesa Civil</source>
-        <scope>Public</scope>
-        <info>
-          <language>pt-BR</language>
-          <category>Met</cat
+            <areaDesc>SANTA CATARINA/SC</areaDesc>
+            <polygon>-28.433,-50.42 -28.007,-50.291 -27.901,-50.309 -27.714,-50.372 -27.575,-50.497 -27.496,-50.648 -27.479,-50.855 -27.598,-50.791 -27.662,-50.758 -27.858,-50.774 -27.937,-50.86 -27.955,-50.972 -27.955,-50.971 -27.956,-50.968 -27.956,-50.968 -27.957,-50.965 -27.958,-50.961 -27.96,-50.958 -27.961,-50.956 -27.962,-50.954 -27.962,-50.953 -27.963,-50.952 -27.964,-50.95 -27.964,-50.95 -27.964,-50.95 -27.966,-50.949 -27.966,-50.948 -27.967,-50.947 -27.967,-50.944 -27.968,-50.942 -27.968,-50.94 -27.968,-50.94 -27.968,-50.937 -27.967,-50.935 -27.967,-50.934 -27.967,-50.933 -27.967,-50.932 -27.967,-50.93 -27.968,-50.927 -27.969,-50.926 -27.969,-50.925 -27.97,-50.924 -27.971,-50.92

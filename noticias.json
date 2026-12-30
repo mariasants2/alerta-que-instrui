@@ -1,15 +1,43 @@
 {
- "atualizado": "2026-12-30T10:37:31+00:00",
+ "atualizado": "2026-12-30T18:02:58+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
   {
    "d": "30/12/2026",
+   "c": "calor",
+   "v": "CNN Brasil",
+   "t": "São Silvestre e Réveillon em SP serão marcados por calorão; veja a previsão do tempo para a virada do ano",
+   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWldnaEVfNWlINzNaSjlKZ1NUeVlueFoxWTIxQlFJR2lxNk55ai1vdVVpWUtBTk9RdHpDa0NSOVIwVWJiTEgySFBRUnRoN2FIQ2dvVFZiTjhOSGFhWDQxZ0Q3OVZLU1FJSzR5WVVObHdUTUh0YzdsWTlmRUhzMjkzTEF4bHduUUtON2g1aFRhdEZGeWRvbTlFYmR5SkZKeTVHdFk5c1hHd2JlTnRsckJBT2FDS3VFbnRlSE1PZnI3RUF0STVGLXpYZUNianJUaUJZU3JETlIyWkRfdGw4akl4X05mTUpnaU1fUUE?oc=5"
+  },
+  {
+   "d": "30/12/2026",
+   "c": "calor",
+   "v": "G1",
+   "t": "Onda de calor pode levar SP a recorde histórico de 38°C na tarde desta quarta; virada terá calor e risco de temporais no país",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObXFjQXh4UmFDcnRqMXpuR0V5RXpkT2hPbTVDZnFIRGtKQ1ZpdmdGUktPQUkzS3piQjcxZzNuTWhtajlzMmxVZHJtVUNtaHdYOE1VdXBTazFyM2hPdzEyM3lpVXM5R2taSXpadVcxc2tuYno1SDAyT1NxX0diX1RFczJBTmgya1M2S2RPU0xscWFyRWxJQUFfRTBEWnduRnNfMjk1VE5PVkJxQ3NfRlhWSXpjWmhGYWlS0gHHAUFVX3lxTE80SnZVWjQ4LVUzY0xyZWo4NjBIaWFaUE1mNHJxV2JseXdBVUlMbDFhWmJiUjV2SUZiTDVoMzByVk1abEl4V3hyb01YZXNrdjhQSENnQWgxNFhQalBBZFVHdlJZd3BMTTFZMDJYY3dqemdLLWJXNFpobUpycEF3cWxDTXZDdUhBWlNmTWZTcjAtS1ExQjh6SnBvSUhpVTQ0MGM0MUdMMVhEZFpoR2VGXzVTcVdoWkpxX2ZEZG5fSkFYTF9kaXI0a2c?oc=5"
+  },
+  {
+   "d": "30/12/2026",
+   "c": "calor",
+   "v": "O GLOBO",
+   "t": "Com previsão de 38 graus, São Paulo pode ter recorde de calor em 83 anos nesta quarta-feira",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc0xfbFJWNlZHRVljRHFzUXQ0R19ESXMzRUNzVkJ4VmZBN3JUM25MZTAyaFNPaDBVYS04SHlpLTNFNElEUnBEMXFEenhZV296X0JPdTBUdHlldktwNVcwVFBNTVlhbER1Y1JjRGc0LWtpUWNSX2NycF8tSVNZUVBsZFc0cU5GZVJfQjRPemhYQTlBMllDUWxHaEM1NzQyTlJnUHRCSllnY2FKWHhKSUtfMjJac18teTBGZ0ExOG43WGFmYS1wNl96WDdmdkNnTnNSUUk0NEtCTnBqR2cwS3JUUNIB7wFBVV95cUxPRTBibXZmRGI4cUlFTXZKSkRBYlJ1X1U5cWwxQ0RkYnhzdnBCU0tUTUZTNU5wd0JieTA1WVdVOUg2cTVKMzNKakdiaXRHZHo3WFR6Sl9FQTdSWjhrYnJnVkJWQlRvdjQ5aVY1SWREUFRnMjNvdHBpN3c2SG5fUFZyY3BkWV9DRGFaN0JwdnNBbzBUN2w3djZWMVhoMDBhVWJ1ZFNqMm5ZaFFVMTk3cV9TdVlwaHZpanhlWnl4Sl9qaXUzNUNBS3l4TG1kcjhzZW1TWjNCZ2NuVjBYemF6UWFjVHNCNWxUWWRpanpLNzNxNA?oc=5"
+  },
+  {
+   "d": "30/12/2026",
    "c": "chuva",
    "v": "G1",
    "t": "Três linhas de trem apresentam problemas em SP nesta quarta; Linha 7-Rubi tem terceiro dia de restrições após deslizamento",
    "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQVAyUXVKdEx5RUJVdFdFbTIzRkxPWmp4UjZaWmZId3dRQ19aT1dHMVRDdmo3anVERGgtUFZEOTE4UmRDczlPNVZjVlZUM0JkVDRYMXNCa2p5LVhYQjlHTWROaGxWLWREcU1TN25GRnRDWjlIZlpLeGJYb1p3Sk95cVJodlFpb0ZFNDQzZTBkQ1F0OWxkMWhUb0JtWU1CRXQxR2w5SXA3dncyLVpaejFRWlctMExDYlhtd3Q3M25vN244RW9TMWstdHUwWXliRlhRc1kwQmllQjhrZ3kxR3BBMW94aFZWelFBSHhnT0t4bkJMajk1dTFoR2MweV80bXptXzVIYXlZWkRpcUhB0gGbAkFVX3lxTE9uMWR3TkN5OU5CV1VITmRnd2dzNFFtS01VbFFIQ2RNZVg0TmIzQWlfVTI5aW5KYThsLVVKY0lwa3R0RXhZanJLN3dWV1ZwYm5mWldaSnM0SVJVLVZ4bVloclJlU0dtNV9USmpPRjd5ZVZqTmMyWVZUaXZzYnhXZFpJUmltc2hJQmUzWFk2UnJwR2FwQm5VZjJVSy13OW0zd05ZeEJONmtGN0tHcFpLUWVzdXJmUzlHSVk4VUM1bzkzQ0RjYzB4T1FIYW83cDd6UjBmS053UWpZN3psWGZnSnRGSmU3aU53RHMzNklQUFFYN201WlFWZWM2RjBCX0daN2lpYWE0SjQ1VTRzYnRYYmFELUxIMVhLbXlIQ2s?oc=5"
+  },
+  {
+   "d": "30/12/2026",
+   "c": "calor",
+   "v": "G1",
+   "t": "São Paulo pode registrar 38°C nesta quarta-feira e bater recorde histórico de calor em dezembro",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOEFHb1lxUjNpN1pKdEhSZzlKaVZ0T1dMd3hwN2ZQQVBtZEFGQXQwZlZyWTgxZHR6XzdyVFl0NTI3UnFSdnd0ZGx5a0I3ZUg1S2xiZzktWGYxdld4YzVGQmhpLUtPV3FjRFFwN0JBX1I4eC1LeElSSFpYMndtOWlBSmI3eUNDbkt1VlRETzIwQkFUdnVrNGU4SXlMOG8tOFNHRllUVmZiV2xoS1Z0eGotZFphUWZNNDNDdk1GSVFOMi1TMndvZURPLXZydERaRWl5QVBUWTlnRjJMVTEwdTEyQV95VUE0bDlS0gH3AUFVX3lxTE9SOHFDSkdkbTQyRHFUaXVfWmlFak9TYjE4MmFNQTFHUEFyT2VWaGhPZDJxLUtwT1pDNGZFWEYyRFM2UmdMcGZYbnJUZ3p6aWRFdFhPZDBFelRjcjFpOFRzRkdtd0kxNVB6TENZVGtQUzlKT2ZRNFprTm9IQ3llTlVUbzJzNTIxcG1JSzA2NW9VQ3JmSnVTMEZUYmdOTG1vamx4ZWRnTm1DeXUtdlpsaDVnMWlvTUg4RzNrUXV3NmNGUHVIYlBkYi1yMl9wZU9LeGFPWVRQeWtNZFZ6UUxqazc2cC16eXVFX1ZOVjFKWHNFd3ZKV0pWZVU?oc=5"
   },
   {
    "d": "29/12/2026",
@@ -28,37 +56,9 @@
   {
    "d": "29/12/2026",
    "c": "calor",
-   "v": "G1",
-   "t": "Cidade de SP registra 37,2°C nesta terça e iguala recorde de calor para dezembro",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNek9TTEJsV2N4R0J1NUlKOGpaM3lIYjVLTXBIMnJQZTYyUEZFZFc2T1F2TGV5OTJMS2tnS3ZiX3RlY2Jydm1xNnBfZFVGM0ZkdlByc1FnRDhrVVhfb0dPbGxjRDIxZ2xaMTJoNFhpazZkMDF4R3BHVUtKVzNtcEk5endvemhNNVB2Yk95VlB4aUpEU3pzaWJfMWpHS212ejNNWk9kdE00TGx5RXNUTGNPN1VMVGl3NEM0YldSTDdGN1ZWcDhHdXdrRW1lbTNKQVFtRzE00gHiAUFVX3lxTE1JZnlheHV4U09HSmJQckVxOVBjNE83eUxWdzRhQVlHRVR1OXFvNDdjblhYWjJZNVg0b1ZOb3l3ZFlnYXN1YUJXOEhzeWRtWFlQOE9RX0NMenU4X2E2S2tidnJSNWZMbE50dlFjSEVkT3VwZUJaREZvaWh5QVNneEZRQ2VoUncyOXFyWWxScGJNR2VwNGRLZkl3UjhLaVVyLU1sVnBPeTkxUTlhemdtZWJVbkd0Vkw2cWswU3RPQlJjU3pldmdLNmYyUmVYVU1xanVycU9qa0FKcEN6aUVweDUwdEE?oc=5"
-  },
-  {
-   "d": "29/12/2026",
-   "c": "arvore",
-   "v": "band.com.br",
-   "t": "Chuva forte e granizo causam transtornos na Zona Leste de SP",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDNUUDlCM18tUHlxb1RhVld0UTRWajZjcFpWZ08xZFhJZVJtdzRwNmFHUUxLbHFzUHNmbVZOdWZxanFjalpucENhSjFhQmRyb3djWWtsVjVOZzlGTEZvaFQwMHJlUGVGS0t5NE9wZGdMcmNrT2dSS0NkLUQ4M1VWZDY3LXZhSGs1U1kwZG82VXFMaS1RSUhXMm5fR0tld3lQV2c?oc=5"
-  },
-  {
-   "d": "29/12/2026",
-   "c": "alerta",
-   "v": "Folha de S.Paulo",
-   "t": "Defesa Civil emite alerta severo para chuva forte e persistente em São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR25LNzlnZWZmdUE5Qmp2R0VOZ3QtZ1JSc24tRk9YZ3lPTVJUT2Q5Z09mSUNMUnhmblBtMDkwdkdUbm1KNFFnUTJ1MXlNZVZianc3SERKM1hkWEdXSHdkOGxZY2QtaERrbWgzUTlsVmJYbmJHVHhCSlRtOEpmdDVtWG5RbXRzUXpnY0FBSUQ5ZW50a1VfZG9DaFlHbjlYWVY2Z3NFaE8zaWthR0dvX1h3VW5Td0pGMUZhRVpsc3pzLU82dU1fd0phckZn?oc=5"
-  },
-  {
-   "d": "29/12/2026",
-   "c": "alerta",
-   "v": "Metrópoles",
-   "t": "Defesa Civil emite alerta severo para zonas central, norte e leste de SP",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb0pLZktIWlgwZ29URGQ3ZmFURERkVzdhb1I1SjE1RjR5cFY2V2I2NDhBbjJuSm50aW5UWk5MZGsxNm0yVzhQcE9LMDJzZnE3dVRvMTlJbWE2cUstNUlmX1IwMERPclZPTjV2UngtVzZVNV82OVk3cHp4eVVjRzNOQ3l6SjA1RDB5c0ZNcWpEMEpCU2Zucm5SVC1LVW93Ulo4bGczMFJ5R1hFT0ZX?oc=5"
-  },
-  {
-   "d": "29/12/2026",
-   "c": "arvore",
-   "v": "G1",
-   "t": "Família espera três dias para enterrar idoso morto durante temporal na Zona Norte de SP",
-   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV0o2Vm01TVhCcF80amh4YzZvbFNsSURaeDF0SXh4NnNqWWNnQ1gtaVpkX3J4OW9GcXpmUFRjWEJCWnNZOV9jQUYycTZlMlItUHRjNTRWanptR3FzQnBUNENoaG9CaVowTjhiOEVxS0tQM2xWeHhPb2hmSWxaN3NORy1QeEx4c2ZwSDJxa2Itay1vRE9aYjZkUE1nSnNvTjFuaWU5NE16UkZQV0JpcFFRdU9OVkZJazU4cnNrYmJRS2RYRXBjVklWQldEZWFvWDBaV3J4TENvNDBRcVY5WGtN0gHuAUFVX3lxTE5od0s5ZDRSdkJvajFKS2M5RTEzcjJfU3NXeWxsSWlhRlNic1F6cWZ0Q3E3dG0wTE9pbDBoMlNmeWVUT1RGcTVhX0VyYW51NkhHbkRKVC1SeVNlVXJ0NTRrQnRYemljQzh2R2VSRTRNbC1sTFBYMmlxb2pDOGducUFDYWRsc2dqMWtCSGJCLTJhNkRrZzdlVGN3YUVwdUZVS19YN20tLXNLZzZzdi12S1ZaNElRTktlOWJIMVZPLThDVDZYcDZldXhlNnFBd2NrNmZPOUhrT0FCUTFJY3dybi11bUthRnhaREdSVC16dXc?oc=5"
+   "v": "Climatempo",
+   "t": "Com previsão de 38°C nesta quarta, São Paulo pode ter recorde histórico de calor em 83 anos",
+   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVjhpYkF5NDI2bm1pemJuV0s1NFpMMlFiQlZwQlktQUxHSk1raFk3T2kzV3pjNXF6NTRyelh4dEpOZVhaMWxIMndQM21DaDJVTWl6M0RLTER0QjNBSHgwa0RrcGREbVBKSzFNOFZIaG5oR2lWZWVEM1A4R3lBZkdkaU5SVm5HOEhzcVkydVdRM3Rwb3IyRlJRSzVGYllaeThLS1pwTDR0MzNabmtyRWhZRDVQVWp5TTRjSmRucmwyLUo1eFlocHlxZFRHeVNLb2Vvb0pyUlFDb29KVlM1?oc=5"
   }
  ]
 }
