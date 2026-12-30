@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-30T03:03:37Z</updated>
-  <dc:date>2026-12-30T03:03:37Z</dc:date>
+  <updated>2026-12-30T10:33:44Z</updated>
+  <dc:date>2026-12-30T10:33:44Z</dc:date>
   <entry>
-    <title>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</title>
+    <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>206380/2026</id>
-    <updated>2026-12-29T15:03:47Z</updated>
+    <id>206467/2026</id>
+    <updated>2026-12-29T22:36:50Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206380/2026</identifier>
+        <identifier>206467/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-29T12:03:47-03:00</sent>
+        <sent>2026-12-29T19:36:50-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,16 +23,16 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</event>
+          <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Future</urgency>
-          <severity>Severe</severity>
+          <urgency>Expected</urgency>
+          <severity>Extreme</severity>
           <certainty>Likely</certainty>
-          <onset>2026-12-30T12:00:00-03:00</onset>
-          <expires>2026-12-31T03:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual de Santa Catarina</senderName>
-          <headline>Defesa Civil:Atencao Meteorologica SDC/SC  - Temporais e chuva intensa entre a tarde de quarta (30) e a madrugada de quinta (31).  Emergencia, ligue 193/199.</headline>
-          <description>Atenção Meteorológica SDC/SC 12:05 - Temporais e chuva pontualmente intensa entre a tarde de quarta (30) e a madrugada de quinta-feira (31). O risco é ALTO para ocorrências associadas a destelhamentos, danos na rede elétrica, queda de galhos e árvores, alagamentos e enxurradas. Em caso de emergência, ligue 199 ou 193.</description>
+          <onset>2026-12-29T19:36:50-03:00</onset>
+          <expires>2026-12-29T21:35:00-03:00</expires>
+          <senderName>Defesa Civil Estadual De São Paulo</senderName>
+          <headline>Defesa Civil:19h36 Chuva forte em Presidente Bernardes e Regente Feijo. Tem raios, vento e granizo. Atinge cidades vizinhas. Abrigue-se!</headline>
+          <description>19h36 Chuva forte em Presidente Bernardes e Regente Feijó. Tem raios, vento e granizo. Atinge cidades vizinhas. Abrigue-se!</description>
           <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
@@ -41,5 +41,29 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>SANTA CATARINA/SC</areaDesc>
-            <polygon>-29.204,-49.616 -29.208,-49.62 -29.209,-49.621 -29.21,-49.621 -29.211,-49.622 -29.217,-49.627 -29.22,-49.629 -29.221,-49.631 -29.23,-49.638 -29.231,-49.639 -29.232,-49.64 -29.238,-49.645 -29.239,-49.645 -29.24,-49.645 -29.241,-49.646 -29.241,-49.646 -29.242,-49.646 -29.242,-49.647 -29.243,-49.647 -29.243,-49.648 -29.244,-49.648 -29.244,-49.648 -29.245,-49.649 -29.245,-49.649 -29.245,-49.649 -29.247,-49.65 -29.247,-49.651 -29.247,-49.651 -29.247,-49.651 -29.248,-49.651 -29.248,-49.652 -29.249,-49.652 -29.249,-49.653 -29.249,-49.653 -29.25,-49.653 -29.25,-49.653 -29
+            <areaDesc>SÃO PAULO/SP</areaDesc>
+            <polygon>-21.847,-51.572 -22.111,-51.742 -22.316,-51.762 -22.455,-51.657 -22.469,-51.409 -22.34,-51.208 -22.059,-51.21 -22.065,-51.311 -21.995,-51.388 -21.847,-51.572</polygon>
+          </area>
+        </info>
+      </alert>
+    </content>
+  </entry>
+  <entry>
+    <title>CHUVAS INTENSAS</title>
+    <author>
+      <name />
+    </author>
+    <id>206468/2026</id>
+    <updated>2026-12-29T22:36:56Z</updated>
+    <content type="text/xml">
+      <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+        <identifier>206468/2026</identifier>
+        <sender>CENAD-SEDEC</sender>
+        <sent>2026-12-29T19:36:56-03:00</sent>
+        <status>Actual</status>
+        <msgType>Alert</msgType>
+        <source>Defesa Civil</source>
+        <scope>Public</scope>
+        <info>
+          <language>pt-BR</language>
+          <category>Met</cat
