@@ -1,9 +1,16 @@
 {
- "atualizado": "2026-12-29T22:40:12+00:00",
+ "atualizado": "2026-12-30T03:04:16+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "29/12/2026",
+   "c": "calor",
+   "v": "Poder360",
+   "t": "Com 37,2°C, São Paulo iguala recorde de calor para dezembro",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOWhJV2p1aGZIN1pvOXhnWXQ5UGVYcDZvOUozLW5oYzRIa1hIbmQta0VYcWNSM293aDYzbmcxR0RfR1dmMUhhb2x2eVowbGNLX2JINi03NG1mcGsydE5MRmlFcXZwLWQzTmtSaUJGa2JYYURaZTA5QWJ3MjdRZ3h3VHFaWTRLNHZyMDd6b0xDcDl4TE50MWZxNUEzVmhHX1U?oc=5"
+  },
   {
    "d": "29/12/2026",
    "c": "arvore",
@@ -14,9 +21,23 @@
   {
    "d": "29/12/2026",
    "c": "calor",
+   "v": "Climatempo",
+   "t": "Com previsão de 38°C nesta quarta, São Paulo pode ter recorde histórico de calor em 83 anos",
+   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVjhpYkF5NDI2bm1pemJuV0s1NFpMMlFiQlZwQlktQUxHSk1raFk3T2kzV3pjNXF6NTRyelh4dEpOZVhaMWxIMndQM21DaDJVTWl6M0RLTER0QjNBSHgwa0RrcGREbVBKSzFNOFZIaG5oR2lWZWVEM1A4R3lBZkdkaU5SVm5HOEhzcVkydVdRM3Rwb3IyRlJRSzVGYllaeThLS1pwTDR0MzNabmtyRWhZRDVQVWp5TTRjSmRucmwyLUo1eFlocHlxZFRHeVNLb2Vvb0pyUlFDb29KVlM1?oc=5"
+  },
+  {
+   "d": "29/12/2026",
+   "c": "calor",
    "v": "G1",
    "t": "Cidade de SP registra 37,2°C nesta terça e iguala recorde de calor para dezembro",
    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNek9TTEJsV2N4R0J1NUlKOGpaM3lIYjVLTXBIMnJQZTYyUEZFZFc2T1F2TGV5OTJMS2tnS3ZiX3RlY2Jydm1xNnBfZFVGM0ZkdlByc1FnRDhrVVhfb0dPbGxjRDIxZ2xaMTJoNFhpazZkMDF4R3BHVUtKVzNtcEk5endvemhNNVB2Yk95VlB4aUpEU3pzaWJfMWpHS212ejNNWk9kdE00TGx5RXNUTGNPN1VMVGl3NEM0YldSTDdGN1ZWcDhHdXdrRW1lbTNKQVFtRzE00gHiAUFVX3lxTE1JZnlheHV4U09HSmJQckVxOVBjNE83eUxWdzRhQVlHRVR1OXFvNDdjblhYWjJZNVg0b1ZOb3l3ZFlnYXN1YUJXOEhzeWRtWFlQOE9RX0NMenU4X2E2S2tidnJSNWZMbE50dlFjSEVkT3VwZUJaREZvaWh5QVNneEZRQ2VoUncyOXFyWWxScGJNR2VwNGRLZkl3UjhLaVVyLU1sVnBPeTkxUTlhemdtZWJVbkd0Vkw2cWswU3RPQlJjU3pldmdLNmYyUmVYVU1xanVycU9qa0FKcEN6aUVweDUwdEE?oc=5"
+  },
+  {
+   "d": "29/12/2026",
+   "c": "arvore",
+   "v": "band.com.br",
+   "t": "Chuva forte e granizo causam transtornos na Zona Leste de SP",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSDNUUDlCM18tUHlxb1RhVld0UTRWajZjcFpWZ08xZFhJZVJtdzRwNmFHUUxLbHFzUHNmbVZOdWZxanFjalpucENhSjFhQmRyb3djWWtsVjVOZzlGTEZvaFQwMHJlUGVGS0t5NE9wZGdMcmNrT2dSS0NkLUQ4M1VWZDY3LXZhSGs1U1kwZG82VXFMaS1RSUhXMm5fR0tld3lQV2c?oc=5"
   },
   {
    "d": "29/12/2026",
@@ -38,27 +59,6 @@
    "v": "G1",
    "t": "Família espera três dias para enterrar idoso morto durante temporal na Zona Norte de SP",
    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV0o2Vm01TVhCcF80amh4YzZvbFNsSURaeDF0SXh4NnNqWWNnQ1gtaVpkX3J4OW9GcXpmUFRjWEJCWnNZOV9jQUYycTZlMlItUHRjNTRWanptR3FzQnBUNENoaG9CaVowTjhiOEVxS0tQM2xWeHhPb2hmSWxaN3NORy1QeEx4c2ZwSDJxa2Itay1vRE9aYjZkUE1nSnNvTjFuaWU5NE16UkZQV0JpcFFRdU9OVkZJazU4cnNrYmJRS2RYRXBjVklWQldEZWFvWDBaV3J4TENvNDBRcVY5WGtN0gHuAUFVX3lxTE5od0s5ZDRSdkJvajFKS2M5RTEzcjJfU3NXeWxsSWlhRlNic1F6cWZ0Q3E3dG0wTE9pbDBoMlNmeWVUT1RGcTVhX0VyYW51NkhHbkRKVC1SeVNlVXJ0NTRrQnRYemljQzh2R2VSRTRNbC1sTFBYMmlxb2pDOGducUFDYWRsc2dqMWtCSGJCLTJhNkRrZzdlVGN3YUVwdUZVS19YN20tLXNLZzZzdi12S1ZaNElRTktlOWJIMVZPLThDVDZYcDZldXhlNnFBd2NrNmZPOUhrT0FCUTFJY3dybi11bUthRnhaREdSVC16dXc?oc=5"
-  },
-  {
-   "d": "29/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "Deslizamento de terra em Caieiras causa lentidão na Linha 7-Rubi entre Jundiaí e São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUmhXTng3dllWOXpFcWVfakNQLUlULVlKX3VYV1VOOTVEcXkzRjlMRFdDajhJWndsVnBPbzNQdnQ3VVRWcFQzT1M4Z2lfSWM3TlBOUTdYN1h5c1FDNHlzYzFFaGtWd0hPV04tOUtjQ1hVYUwyWEhLM2ZtVWZzLXZWVW1FaU5wNUpXempOLUFuQzA2V2tpVDJiS09IRUFhekllbWlFR3E0d2lqSUFZRk1YaDBnNWk5UUxaV1d6VlVweEIxamYzY1cyRlBHYVZ6d3R6QnVFcTlhNFFMa0lRcTFpdG1rNlJpMVA2bTJDMzFvQ0M3N0QwMFprTW5ReVNqZHZ6OXROSkhqLXJmZDFENVHSAZwCQVVfeXFMUGV0NkhyRUxzeGl4T0NtdTU2SVRpMG1ndFR4cnBzRnlZVWxweE1UNTJ3ZklVcHVxeV9YX0xvbGpOOFJMb3l2Vl93aWJBRmtUN2RmS2c5XzBRbnh3dGM1R0E3YTk1SlNqVEVTMVdLNU5faXFKN0lwWVU0RUw2aW9rQlBXRjhjdUxBOEVBYnNNUGtVY1RzTXRMb0ctOE9vZGNpLU9BaThuSUtaMTRaSGdNSDBWbzNISzNFbTM2X2FmYXN6ck5vWHlYMUZmamFrUHJXeFNJc2JialhUeXpsX3l2Vm1ielBfVGR2ZjZqM3ZYTzE3eF9qMF9fbVFpY0tEM1lSREh1NDZuM1owT3pXTWVTenJDV0UySW1HQ3Yzc3k?oc=5"
-  },
-  {
-   "d": "29/12/2026",
-   "c": "chuva",
-   "v": "R7",
-   "t": "Deslizamento de terra afeta linha 7-Rubi pelo segundo dia em SP",
-   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNUoxZUdGbE1ITUNXUTJtU2t5WFpvNFdUaUdNUGxBUTgyeDQwMXVBSkJqLXJILVBIcHdSVXFzWnAwd3pUbFhYUDhKT2QwTjVEQlRWLXZERThKMDU2MGc0bUtFRy0wdG13VXZEQkV2aW5OZGRNWnE4dVNBUFpMNS1kM0hSWENnMXpvLVB1aWVwem5zeVVJV0dCby1icVdkaFNXUktMR1R6UEZYTnJXa2drT3c2SQ?oc=5"
-  },
-  {
-   "d": "29/12/2026",
-   "c": "alerta",
-   "v": "G1",
-   "t": "Onda de calor coloca noroeste de SP em alerta vermelho; saiba por que região é uma das mais quentes do estado",
-   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQa2FVZnJXcXN6UW9BUnFNZUhoUk9JT21NNHdtRzBONEctT21PVGI5OE5Va3pvbmloU1ZXdVY4cXZFM1RpTzhDYzlDWTF0TWpzLTRPMHdnRmptTWtTTXNLdFBFTmVYUkNCQzIyZkdzQmZmTVdjaTRseEN3c184WHBJRU11Zm9nZ2ZtSzNmaDRYZDZ5VnhURW0zak1JYW4wSlhyeEU1RHcySDFGR1FNV0RVTWZVNlJvYWlyaEtTR05RVlRJUlZqYjV5ZnVJWEJCVlVs0gHfAUFVX3lxTE85MktMb2hYLU5DVjhodE5CZ2h1anFxcVhJcnNSU0pNWjhUSDJwX1ItN0JHWXYzVzBTdktidExDcDBUZmxGTzE2R1pqb3ZIN0RoaUItVDlnXzl4eWk2aDVBV21MOUJFSG5mVDcyVm80d1gxS1ZHaVZMRWpWSjJXNXF1VHpRZ2gwalhxMmF4UmkxX0pmYWQzcXRrbkt6WUNkSU9mMzR3WEF0ZS1VZXZIVjVRdjlHdVdnRlJtMEhiQnlmd05vTW5BWk1GamFyMWRPamNXclBpRVh2RFpsN3VRcUE?oc=5"
   }
  ]
 }

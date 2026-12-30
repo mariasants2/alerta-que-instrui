@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-29T22:39:43Z</updated>
-  <dc:date>2026-12-29T22:39:43Z</dc:date>
+  <updated>2026-12-30T03:03:37Z</updated>
+  <dc:date>2026-12-30T03:03:37Z</dc:date>
   <entry>
-    <title>ONDA DE CALOR</title>
+    <title>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>206355/2026</id>
-    <updated>2026-12-29T11:02:03Z</updated>
+    <id>206380/2026</id>
+    <updated>2026-12-29T15:03:47Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206355/2026</identifier>
+        <identifier>206380/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-29T08:02:03-03:00</sent>
+        <sent>2026-12-29T12:03:47-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,17 +23,17 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>ONDA DE CALOR</event>
+          <event>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Expected</urgency>
-          <severity>Extreme</severity>
+          <urgency>Future</urgency>
+          <severity>Severe</severity>
           <certainty>Likely</certainty>
-          <onset>2026-12-29T08:02:03-03:00</onset>
-          <expires>2026-12-30T00:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual de Goiás</senderName>
-          <headline>Defesa Civil:Evite sol entre 10h e 16h. Hidrate-se, use roupas leves e protecao solar. Ambiente refrigerado.Evite exercicio pesado ao ar livre. Emergencia:193.</headline>
-          <description>INMET publica aviso iniciando em: 29/12/2026 08:45. Risco à saúde. Temperatura 5ºC acima da média por período maior do que 5 dias.</description>
-          <instruction>Evite exposição ao sol entre 10h e 16h; Hidrate-se constantemente; Use roupas leves e proteção solar; Mantenha ambientes refrigerados; Evite atividades físicas ao ar livre; Fique atento a sinais de insolação (tontura, náusea, pele quente e seca); Em caso de emergência, ligue para o Corpo de Bombeiros (193).</instruction>
+          <onset>2026-12-30T12:00:00-03:00</onset>
+          <expires>2026-12-31T03:00:00-03:00</expires>
+          <senderName>Defesa Civil Estadual de Santa Catarina</senderName>
+          <headline>Defesa Civil:Atencao Meteorologica SDC/SC  - Temporais e chuva intensa entre a tarde de quarta (30) e a madrugada de quinta (31).  Emergencia, ligue 193/199.</headline>
+          <description>Atenção Meteorológica SDC/SC 12:05 - Temporais e chuva pontualmente intensa entre a tarde de quarta (30) e a madrugada de quinta-feira (31). O risco é ALTO para ocorrências associadas a destelhamentos, danos na rede elétrica, queda de galhos e árvores, alagamentos e enxurradas. Em caso de emergência, ligue 199 ou 193.</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>/GO</areaDesc>
-            <polygon>-12.42,-50.16 -12.416,-50.159 -12.412,-50.158 -12.409,-50.156 -12.402,-50.151 -12.398,-50.146 -12.396,-50.143 -12.395,-50.142 -12.395,-50.144 -12.395,-50.144 -12.395,-50.146 -12.395,-50.146 -12.396,-50.148 -12.397,-50.149 -12.398,-50.15 -12.4,-50.154 -12.4,-50.155 -12.401,-50.157 -12.402,-50.158 -12.404,-50.159 -12.404,-50.161 -12.405,-50.161 -12.406,-50.169 -12.406,-50.171 -12.408,-50.172 -12.408,-50.172 -12.412,-50.171 -12.414,-50.171 -12.418,-50.171 -12.42,-50.171 -12.421,-50.172 -12.423,-50.175 -12.424,-50.179 -12.423,-50.183 -12.422,-50.185 -12.42,-50.188 -12.418,-50.189 -12.416,-50.188 -12.413,-50.189 -12.412,-50.191 -12.412,-50.194 -12.41
+            <areaDesc>SANTA CATARINA/SC</areaDesc>
+            <polygon>-29.204,-49.616 -29.208,-49.62 -29.209,-49.621 -29.21,-49.621 -29.211,-49.622 -29.217,-49.627 -29.22,-49.629 -29.221,-49.631 -29.23,-49.638 -29.231,-49.639 -29.232,-49.64 -29.238,-49.645 -29.239,-49.645 -29.24,-49.645 -29.241,-49.646 -29.241,-49.646 -29.242,-49.646 -29.242,-49.647 -29.243,-49.647 -29.243,-49.648 -29.244,-49.648 -29.244,-49.648 -29.245,-49.649 -29.245,-49.649 -29.245,-49.649 -29.247,-49.65 -29.247,-49.651 -29.247,-49.651 -29.247,-49.651 -29.248,-49.651 -29.248,-49.652 -29.249,-49.652 -29.249,-49.653 -29.249,-49.653 -29.25,-49.653 -29.25,-49.653 -29
