@@ -1,9 +1,16 @@
 {
- "atualizado": "2026-12-31T11:58:55+00:00",
+ "atualizado": "2026-12-31T19:45:13+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "31/12/2026",
+   "c": "alerta",
+   "v": "Jovem Pan",
+   "t": "Defesa Civil emite alerta extremo de chuvas intensas em São Paulo; veja as cidades",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3dQVTJtN3FuMHVzU0txR1NnQjlhRzdNSDhHU19ycXhsU2VZUmlQWFJ1bURMVkJCN0d4c1Rvc1FxNFpIamxaY2o0VlRXa085MGJkWmdOOTVIcFpLSld5bnl6bzhYdGhxODlocU10UmlqblM5ZXY3RWZrdnFpYWxmNXBfR0V5Sko0TFdlR1FmdGdldw?oc=5"
+  },
   {
    "d": "31/12/2026",
    "c": "calor",
@@ -52,13 +59,6 @@
    "v": "R7",
    "t": "Onda de calor atinge 15 estados e Distrito Federal; São Paulo pode bater recorde histórico",
    "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRTkxaVpfdTZPd1QzU0k1YVpOa0xFS3IzWFNlVmd0aHBMSFAyRVo3QldIOTNQbllVMmVlZkJ0cGloZHFxQkIxR2hUNEZza0NRNndyZFBoX3VVWVNCRDlJS2R0WGZxZmJQZG4xNzlzU21xN3R5eDVaMHo4T2FfZ3BZNEtkanFKdGd0Z185VkVvbk14YkdNM2NtU1o2WlNmNTJYbFdaTF93VXdZTE9CZUxTU1k4ZnpyRzBuQ0hqQWdzNGsxcEFpaWh1d2JKblQ4RU8xRkpsUnh3?oc=5"
-  },
-  {
-   "d": "30/12/2026",
-   "c": "calor",
-   "v": "O GLOBO",
-   "t": "Com previsão de 38 graus, São Paulo pode ter recorde de calor em 83 anos nesta quarta-feira",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc0xfbFJWNlZHRVljRHFzUXQ0R19ESXMzRUNzVkJ4VmZBN3JUM25MZTAyaFNPaDBVYS04SHlpLTNFNElEUnBEMXFEenhZV296X0JPdTBUdHlldktwNVcwVFBNTVlhbER1Y1JjRGc0LWtpUWNSX2NycF8tSVNZUVBsZFc0cU5GZVJfQjRPemhYQTlBMllDUWxHaEM1NzQyTlJnUHRCSllnY2FKWHhKSUtfMjJac18teTBGZ0ExOG43WGFmYS1wNl96WDdmdkNnTnNSUUk0NEtCTnBqR2cwS3JUUNIB7wFBVV95cUxPRTBibXZmRGI4cUlFTXZKSkRBYlJ1X1U5cWwxQ0RkYnhzdnBCU0tUTUZTNU5wd0JieTA1WVdVOUg2cTVKMzNKakdiaXRHZHo3WFR6Sl9FQTdSWjhrYnJnVkJWQlRvdjQ5aVY1SWREUFRnMjNvdHBpN3c2SG5fUFZyY3BkWV9DRGFaN0JwdnNBbzBUN2w3djZWMVhoMDBhVWJ1ZFNqMm5ZaFFVMTk3cV9TdVlwaHZpanhlWnl4Sl9qaXUzNUNBS3l4TG1kcjhzZW1TWjNCZ2NuVjBYemF6UWFjVHNCNWxUWWRpanpLNzNxNA?oc=5"
   }
  ]
 }

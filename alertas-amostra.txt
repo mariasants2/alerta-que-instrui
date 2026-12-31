@@ -2,43 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-31T11:56:15Z</updated>
-  <dc:date>2026-12-31T11:56:15Z</dc:date>
+  <updated>2026-12-31T19:44:18Z</updated>
+  <dc:date>2026-12-31T19:44:18Z</dc:date>
   <entry>
-    <title>VENDAVAL</title>
+    <title>CORRIDAS DE MASSA - SOLO/LAMA</title>
     <author>
       <name />
     </author>
-    <id>206658/2026</id>
-    <updated>2026-12-30T23:57:29Z</updated>
+    <id>206667/2026</id>
+    <updated>2026-12-31T09:38:34Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206658/2026</identifier>
+        <identifier>206667/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-30T20:57:29-03:00</sent>
+        <sent>2026-12-31T06:38:34-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
         <scope>Public</scope>
         <info>
           <language>pt-BR</language>
-          <category>Met</category>
-          <event>VENDAVAL</event>
+          <category>Geo</category>
+          <event>CORRIDAS DE MASSA - SOLO/LAMA</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Extreme</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-12-30T20:57:29-03:00</onset>
-          <expires>2026-12-30T21:55:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Paraná</senderName>
-          <headline>Defesa Civil:PR VERMELHO: TEMPORAIS c INTENSAS RAJADAS DE VENTO, CHUVA INTENSA e GRANIZO na prox. 1h na sua regiao. Busque abrigo. Ocorrencias, 199 ou 193.</headline>
-          <description>Tempestade potencialmente intensa com chuva forte de maneira rápida, rajadas de vento e eventual queda de granizo. Evite o risco e busque abrigo! Emergências 199 ou 193.</description>
-          <instruction>Veja como proceder em casos de desastres. -
-- https://bit.ly/2W1BZxy -
-- Entenda o significado das cores do alerta:
-- http://www.defesacivil.pr.gov.br/Pagina/Significado-das-cores-dos-alertas -
-- Veja a área do alerta: -
-- https://www.defesacivil.pr.gov.br/alertas-vigentes -</instruction>
+          <severity>Severe</severity>
+          <certainty>Possible</certainty>
+          <onset>2026-12-31T06:38:34-03:00</onset>
+          <expires>2026-12-31T15:20:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Amazonas</senderName>
+          <headline>Defesa Civil:ALERTA RISCO ALTO: Deslizamento.  Evite encostas e areas de risco. Fique em local seguro.  Siga as orientacoes da defesa civil local.</headline>
+          <description>Os acumulados de chuva registrados nas últimas 24 horas foram superiores a 30 mm. Esse volume, associado ao histórico de ocorrência de Movimentos de massa nos referidos municípios, indica elevada probabilidade de deslizamentos em áreas vulneráveis. Além disso, a previsão meteorológica aponta para a continuidade das chuvas, mantendo condições favoráveis à ocorrência desses eventos.</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Observe os sinais de movimentação do terreno, como rachaduras no chão; árvores, postes ou cercas inclinadas ou embarrigadas; desníveis ou fendas no terreno; levantamento do piso da residência; barulhos vindos do chão como se fossem pequenos terremoto. Se observar algum desses sinais de movimentação do terreno, saia imediatamente da sua casa. Auxilie crianças, idosos e pessoas com dificuldade de locomoção.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -46,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>PARANÁ/PR</areaDesc>
-            <polygon>-26.417,-51.298 -26.417,-51.298 -26.417,-51.298 -26.417,-51.298 -26.417,-51.299 -26.417,-51.299 -26.417,-51.3 -26.417,-51.3 -26.417,-51.3 -26.418,-51.3 -26.418,-51.3 -26.418,-51.299 -26.418,-51.299 -26.418,-51.299 -26.418,-51.299 -26.419,-51.299 -26.419,-51.299 -26.419,-51.299 -26.419,-51.298 -26.419,-51.298 -26.419,-51.298 -26.419,-51.298 -26.421,-51.299 -26.491,-51.268 -26.491,-51.268 -26.491,-51.268 -26.492,-51.268 -26.492,-51.268 -26.492,-51.268 -26.492,-51.268 -26.493,-51.268 -26.493,-51.269 -26.494,-51.269 -26.494,-51.269 -26.494,-51.27 -26.494,-51.27 -26.494,-51.27 -26.494,-51.27 -26.494,-51.27 -26.494,-51.271 -26.494,-51.271 -26.494,
+            <areaDesc>Atalaia do Norte/AM, Benjamin Constant/AM</areaDesc>
+            <polygon>-4.126,-70.631 -4.127,-70.64 -4.127,-70.653 -4.137,-70.655 -4.148,-70.654 -4.166,-70.655 -4.158,-70.663 -4.146,-70.665 -4.145,-70.675 -4.167,-70.672 -4.178,-70

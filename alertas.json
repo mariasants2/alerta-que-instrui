@@ -1,8 +1,190 @@
 {
- "atualizado": "2026-12-31T11:58:55+00:00",
+ "atualizado": "2026-12-31T19:45:13+00:00",
  "fonte": "Defesa Civil (IDAP, Ministério da Integração)",
  "fonte_ok": true,
  "erro": null,
- "total_no_feed": 17,
- "alertas": []
+ "total_no_feed": 79,
+ "alertas": [
+  {
+   "id": "206716/2026",
+   "enviado": "2026-12-31T14:38:54-03:00",
+   "expira": "2026-12-31T19:30:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Moderate",
+   "titulo": "Defesa Civil:14:33 - Chuva se espalhando pelo municipio de Sao Paulo. Tem vento e condicao para raios. Atinge municipios vizinhos. Tenha cuidado!",
+   "descricao": "14:33 - Chuva se espalhando pelo município de São Paulo. Tem vento e condição para raios. Atinge municípios vizinhos. Tenha cuidado nas próximas horas.",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -23.423,
+      -46.392
+     ],
+     [
+      -23.367,
+      -46.558
+     ],
+     [
+      -23.398,
+      -46.805
+     ],
+     [
+      -24.004,
+      -46.802
+     ],
+     [
+      -23.998,
+      -46.531
+     ],
+     [
+      -23.62,
+      -46.556
+     ],
+     [
+      -23.649,
+      -46.427
+     ],
+     [
+      -23.506,
+      -46.348
+     ],
+     [
+      -23.423,
+      -46.392
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "206717/2026",
+   "enviado": "2026-12-31T14:44:11-03:00",
+   "expira": "2026-12-31T23:30:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Extreme",
+   "titulo": "Defesa Civil:14:43 - Chuva forte em Paranapanema, se deslocando para Angatuba. Tem raios e vento. Atinge municipios vizinhos. Busque abrigo.",
+   "descricao": "14:43 - Chuva forte em Paranapanema, se deslocando para Angatuba. Tem raios e vento. Atinge municípios vizinhos. Busque abrigo.",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -23.374,
+      -49.002
+     ],
+     [
+      -23.441,
+      -48.946
+     ],
+     [
+      -23.622,
+      -48.766
+     ],
+     [
+      -23.562,
+      -48.605
+     ],
+     [
+      -23.611,
+      -48.356
+     ],
+     [
+      -23.515,
+      -48.172
+     ],
+     [
+      -23.383,
+      -48.338
+     ],
+     [
+      -23.282,
+      -48.395
+     ],
+     [
+      -23.248,
+      -48.502
+     ],
+     [
+      -23.331,
+      -48.646
+     ],
+     [
+      -23.291,
+      -48.815
+     ],
+     [
+      -23.298,
+      -48.988
+     ],
+     [
+      -23.374,
+      -49.002
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "206720/2026",
+   "enviado": "2026-12-31T14:58:14-03:00",
+   "expira": "2026-12-31T22:30:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Extreme",
+   "titulo": "Defesa Civil:14:57 - Chuva forte se deslocando para Ipaussu. Tem raios, vento e condicao para granizo. Atinge municipios vizinhos. Busque abrigo.",
+   "descricao": "14:57 - Chuva forte se deslocando para Ipaussu. Tem raios, vento e condição para granizo. Atinge municípios vizinhos. Busque abrigo.",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -23.005,
+      -49.679
+     ],
+     [
+      -23.065,
+      -49.687
+     ],
+     [
+      -23.122,
+      -49.665
+     ],
+     [
+      -23.149,
+      -49.58
+     ],
+     [
+      -23.117,
+      -49.538
+     ],
+     [
+      -23.077,
+      -49.535
+     ],
+     [
+      -22.997,
+      -49.551
+     ],
+     [
+      -22.959,
+      -49.556
+     ],
+     [
+      -22.963,
+      -49.684
+     ],
+     [
+      -23.014,
+      -49.676
+     ],
+     [
+      -22.999,
+      -49.679
+     ],
+     [
+      -23.005,
+      -49.679
+     ]
+    ]
+   ]
+  }
+ ]
 }
