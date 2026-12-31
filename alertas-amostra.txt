@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2026-12-31T03:51:06Z</updated>
-  <dc:date>2026-12-31T03:51:06Z</dc:date>
+  <updated>2026-12-31T11:56:15Z</updated>
+  <dc:date>2026-12-31T11:56:15Z</dc:date>
   <entry>
     <title>VENDAVAL</title>
     <author>
       <name />
     </author>
-    <id>206579/2026</id>
-    <updated>2026-12-30T15:52:15Z</updated>
+    <id>206658/2026</id>
+    <updated>2026-12-30T23:57:29Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206579/2026</identifier>
+        <identifier>206658/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-30T12:52:15-03:00</sent>
+        <sent>2026-12-30T20:57:29-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -26,20 +26,19 @@
           <event>VENDAVAL</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Moderate</severity>
-          <certainty>Observed</certainty>
-          <onset>2026-12-30T12:52:15-03:00</onset>
-          <expires>2026-12-31T00:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Rio de Janeiro</senderName>
-          <headline>Defesa Civil:Rajadas de vento moderado a forte durante HOJE (30/12). Emergencia, ligue 193 ou 199.</headline>
-          <description>ERRATA: A data correta é hoje, dia 30/12. A posição de um sistema de alta pressão causará rajadas de vento moderado a forte hoje (30/12).</description>
-          <instruction>* Evitar áreas próximas a árvores, postes, placas, coberturas, andaimes e estruturas metálicas;
-* Não estacionar veículos debaixo de árvores;
-* Manter portas e janelas fechadas;
-* Evitar deslocamentos desnecessários durante os períodos de vento mais intenso;
-* Não tocar em cabos elétricos caídos;
-* Acompanhar os alertas e as orientações dos órgãos oficiais;
-* Ligar para o Corpo de Bombeiros pelo número 193 em situações de emergência.</instruction>
+          <severity>Extreme</severity>
+          <certainty>Likely</certainty>
+          <onset>2026-12-30T20:57:29-03:00</onset>
+          <expires>2026-12-30T21:55:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Paraná</senderName>
+          <headline>Defesa Civil:PR VERMELHO: TEMPORAIS c INTENSAS RAJADAS DE VENTO, CHUVA INTENSA e GRANIZO na prox. 1h na sua regiao. Busque abrigo. Ocorrencias, 199 ou 193.</headline>
+          <description>Tempestade potencialmente intensa com chuva forte de maneira rápida, rajadas de vento e eventual queda de granizo. Evite o risco e busque abrigo! Emergências 199 ou 193.</description>
+          <instruction>Veja como proceder em casos de desastres. -
+- https://bit.ly/2W1BZxy -
+- Entenda o significado das cores do alerta:
+- http://www.defesacivil.pr.gov.br/Pagina/Significado-das-cores-dos-alertas -
+- Veja a área do alerta: -
+- https://www.defesacivil.pr.gov.br/alertas-vigentes -</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -47,5 +46,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>RIO DE JANEIRO/RJ</areaDesc>
-            <polygon>-22.551,-42.183 -22.551,-42.184 -22.55,-42.184 -22.55,-42.185 -22.55,-42.185 -22.55,-42.185 -22.55,-42.185 -22.55,-42.186 -22.551,-42.186 -22.551,-42.186 -22.551,-42.186 -22.551,-42.186 -22.551,-42.186 -22.551,-42.185 -22.551,-42.185 -22.551,-42.185 -22.551,-42.185 -22.551,-42.185 -22.551,-42.185 -22.552,-42.185 -22.552,-42.185 -22.552,-42.186 -22.552,-42.186 -22.552,-42.186 -22.552,-42.186 -22.552,-42.186 -22.552,-42.186 -22.553,-42.186 -22.553,-42.186 -22.553,-42.186 -22.553,-42.185 -22.553,-42.185 -22.553,-42.185 -22.553,-42.185 -22.554,-42.185 -2
+            <areaDesc>PARANÁ/PR</areaDesc>
+            <polygon>-26.417,-51.298 -26.417,-51.298 -26.417,-51.298 -26.417,-51.298 -26.417,-51.299 -26.417,-51.299 -26.417,-51.3 -26.417,-51.3 -26.417,-51.3 -26.418,-51.3 -26.418,-51.3 -26.418,-51.299 -26.418,-51.299 -26.418,-51.299 -26.418,-51.299 -26.419,-51.299 -26.419,-51.299 -26.419,-51.299 -26.419,-51.298 -26.419,-51.298 -26.419,-51.298 -26.419,-51.298 -26.421,-51.299 -26.491,-51.268 -26.491,-51.268 -26.491,-51.268 -26.492,-51.268 -26.492,-51.268 -26.492,-51.268 -26.492,-51.268 -26.493,-51.268 -26.493,-51.269 -26.494,-51.269 -26.494,-51.269 -26.494,-51.27 -26.494,-51.27 -26.494,-51.27 -26.494,-51.27 -26.494,-51.27 -26.494,-51.271 -26.494,-51.271 -26.494,

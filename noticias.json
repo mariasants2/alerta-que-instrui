@@ -1,9 +1,30 @@
 {
- "atualizado": "2026-12-31T03:52:06+00:00",
+ "atualizado": "2026-12-31T11:58:55+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "31/12/2026",
+   "c": "calor",
+   "v": "Metrópoles",
+   "t": "Dia mais quente do ano em São Paulo tem 10 cidades com calor acima dos 41ºC",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHl3TEl0d1V6VzVibEp4MVBFaElKM05DMGM5QXlTcHNCSjVZM0tsMF9tcmZNbGF0TG9uaVBzTlFVVUhHdXByd2l6aUdLblJMQVNEOUg4V0Y3OVl0NjAxSE1ieElWU09ycmdpMHpwU0FVV0NiVjFSR0ppZE1yNTE2b0FGMFhUNGEtaldEX2Q5dkNnNnlGQzRwM3lyajBFckNXTVdacER0dzUtZHdXOGJFRC1R?oc=5"
+  },
+  {
+   "d": "31/12/2026",
+   "c": "calor",
+   "v": "G1",
+   "t": "Refresco em SP: conheça 16 lugares para fugir do calor extremo na capital",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONXJSbzVjNHZPNjR1UVR5V2hIclRzckZ6QVlTMXlfRmN2T0NYc0wtRi1YejBYUFBSTk5wVkRqTk96NFZXZG9LTG5DbjljVURWd0J2bFdNNlFCdHViTmVnd09rMnlveHBodjFIU19RUndsUzVSa3VweVZJMXNFQW03TUZxdzlqUHlKaW9mU0dBaUhQUjFWVXBDZW5vOHVvSi1DaWZxd2p5ZmJKQkFaaGtzU25GZmZiYjlRcUhNS0NfUnRnMzREb3JIcW1Pd9IB2gFBVV95cUxNcU9iSjhObFMzMmN3TlpueHJ2a3JzWUlIVTlIc1NtQUtrVFM3SER3dUQ4aXRUWWxmRGh3X29scmI3cjYxd2l5d2o4UkhmbFdsT05iTDVLQ1lFRGZucU0ydW1icGo3UVpKaDhIMkh1alprSUNEVjRmYzJkQTd0U01sVHdzQ2E3dzU0R05UTERzT19qRGgtZTFJS0xpTGU4VDBFQ3hicjhqWEM2eXBuRmRnNkRaem5WYk1PblBZSXBXb0F2d203cUtPMkF2WTR5UFl0NjIwZVFnWTZpQQ?oc=5"
+  },
+  {
+   "d": "30/12/2026",
+   "c": "calor",
+   "v": "Climatempo",
+   "t": "Cidade de São Paulo bate recorde histórico de calor para dezembro",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFh2NGVkS0NOWXd2VlRPXzFUS2I2b3ZJeUx3ZWE3NUdiT2pXbUxGNUE0VXFpY3Z6bnB0Y2s2ZXVWMG1JZ3lCaXNxNUhISHVKLTBfazB4ZEtrWFJXU0c3Tzc2UTBZaS1fQVdQbTFRNzR6cXVpQlBRQ3c5aVVORlZBZXNhbEsxYW1vRF9vN3BIUjlwRjYzOUNUbFF3WEo4dmNRc0p1Mmc0YzVhakxjWmc?oc=5"
+  },
   {
    "d": "30/12/2026",
    "c": "calor",
@@ -28,37 +49,16 @@
   {
    "d": "30/12/2026",
    "c": "calor",
+   "v": "R7",
+   "t": "Onda de calor atinge 15 estados e Distrito Federal; São Paulo pode bater recorde histórico",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRTkxaVpfdTZPd1QzU0k1YVpOa0xFS3IzWFNlVmd0aHBMSFAyRVo3QldIOTNQbllVMmVlZkJ0cGloZHFxQkIxR2hUNEZza0NRNndyZFBoX3VVWVNCRDlJS2R0WGZxZmJQZG4xNzlzU21xN3R5eDVaMHo4T2FfZ3BZNEtkanFKdGd0Z185VkVvbk14YkdNM2NtU1o2WlNmNTJYbFdaTF93VXdZTE9CZUxTU1k4ZnpyRzBuQ0hqQWdzNGsxcEFpaWh1d2JKblQ4RU8xRkpsUnh3?oc=5"
+  },
+  {
+   "d": "30/12/2026",
+   "c": "calor",
    "v": "O GLOBO",
    "t": "Com previsão de 38 graus, São Paulo pode ter recorde de calor em 83 anos nesta quarta-feira",
    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNc0xfbFJWNlZHRVljRHFzUXQ0R19ESXMzRUNzVkJ4VmZBN3JUM25MZTAyaFNPaDBVYS04SHlpLTNFNElEUnBEMXFEenhZV296X0JPdTBUdHlldktwNVcwVFBNTVlhbER1Y1JjRGc0LWtpUWNSX2NycF8tSVNZUVBsZFc0cU5GZVJfQjRPemhYQTlBMllDUWxHaEM1NzQyTlJnUHRCSllnY2FKWHhKSUtfMjJac18teTBGZ0ExOG43WGFmYS1wNl96WDdmdkNnTnNSUUk0NEtCTnBqR2cwS3JUUNIB7wFBVV95cUxPRTBibXZmRGI4cUlFTXZKSkRBYlJ1X1U5cWwxQ0RkYnhzdnBCU0tUTUZTNU5wd0JieTA1WVdVOUg2cTVKMzNKakdiaXRHZHo3WFR6Sl9FQTdSWjhrYnJnVkJWQlRvdjQ5aVY1SWREUFRnMjNvdHBpN3c2SG5fUFZyY3BkWV9DRGFaN0JwdnNBbzBUN2w3djZWMVhoMDBhVWJ1ZFNqMm5ZaFFVMTk3cV9TdVlwaHZpanhlWnl4Sl9qaXUzNUNBS3l4TG1kcjhzZW1TWjNCZ2NuVjBYemF6UWFjVHNCNWxUWWRpanpLNzNxNA?oc=5"
-  },
-  {
-   "d": "30/12/2026",
-   "c": "chuva",
-   "v": "G1",
-   "t": "Três linhas de trem apresentam problemas em SP nesta quarta; Linha 7-Rubi tem terceiro dia de restrições após deslizamento",
-   "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPQVAyUXVKdEx5RUJVdFdFbTIzRkxPWmp4UjZaWmZId3dRQ19aT1dHMVRDdmo3anVERGgtUFZEOTE4UmRDczlPNVZjVlZUM0JkVDRYMXNCa2p5LVhYQjlHTWROaGxWLWREcU1TN25GRnRDWjlIZlpLeGJYb1p3Sk95cVJodlFpb0ZFNDQzZTBkQ1F0OWxkMWhUb0JtWU1CRXQxR2w5SXA3dncyLVpaejFRWlctMExDYlhtd3Q3M25vN244RW9TMWstdHUwWXliRlhRc1kwQmllQjhrZ3kxR3BBMW94aFZWelFBSHhnT0t4bkJMajk1dTFoR2MweV80bXptXzVIYXlZWkRpcUhB0gGbAkFVX3lxTE9uMWR3TkN5OU5CV1VITmRnd2dzNFFtS01VbFFIQ2RNZVg0TmIzQWlfVTI5aW5KYThsLVVKY0lwa3R0RXhZanJLN3dWV1ZwYm5mWldaSnM0SVJVLVZ4bVloclJlU0dtNV9USmpPRjd5ZVZqTmMyWVZUaXZzYnhXZFpJUmltc2hJQmUzWFk2UnJwR2FwQm5VZjJVSy13OW0zd05ZeEJONmtGN0tHcFpLUWVzdXJmUzlHSVk4VUM1bzkzQ0RjYzB4T1FIYW83cDd6UjBmS053UWpZN3psWGZnSnRGSmU3aU53RHMzNklQUFFYN201WlFWZWM2RjBCX0daN2lpYWE0SjQ1VTRzYnRYYmFELUxIMVhLbXlIQ2s?oc=5"
-  },
-  {
-   "d": "30/12/2026",
-   "c": "calor",
-   "v": "G1",
-   "t": "São Paulo pode registrar 38°C nesta quarta-feira e bater recorde histórico de calor em dezembro",
-   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOEFHb1lxUjNpN1pKdEhSZzlKaVZ0T1dMd3hwN2ZQQVBtZEFGQXQwZlZyWTgxZHR6XzdyVFl0NTI3UnFSdnd0ZGx5a0I3ZUg1S2xiZzktWGYxdld4YzVGQmhpLUtPV3FjRFFwN0JBX1I4eC1LeElSSFpYMndtOWlBSmI3eUNDbkt1VlRETzIwQkFUdnVrNGU4SXlMOG8tOFNHRllUVmZiV2xoS1Z0eGotZFphUWZNNDNDdk1GSVFOMi1TMndvZURPLXZydERaRWl5QVBUWTlnRjJMVTEwdTEyQV95VUE0bDlS0gH3AUFVX3lxTE9SOHFDSkdkbTQyRHFUaXVfWmlFak9TYjE4MmFNQTFHUEFyT2VWaGhPZDJxLUtwT1pDNGZFWEYyRFM2UmdMcGZYbnJUZ3p6aWRFdFhPZDBFelRjcjFpOFRzRkdtd0kxNVB6TENZVGtQUzlKT2ZRNFprTm9IQ3llTlVUbzJzNTIxcG1JSzA2NW9VQ3JmSnVTMEZUYmdOTG1vamx4ZWRnTm1DeXUtdlpsaDVnMWlvTUg4RzNrUXV3NmNGUHVIYlBkYi1yMl9wZU9LeGFPWVRQeWtNZFZ6UUxqazc2cC16eXVFX1ZOVjFKWHNFd3ZKV0pWZVU?oc=5"
-  },
-  {
-   "d": "29/12/2026",
-   "c": "calor",
-   "v": "Poder360",
-   "t": "Com 37,2°C, São Paulo iguala recorde de calor para dezembro",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOWhJV2p1aGZIN1pvOXhnWXQ5UGVYcDZvOUozLW5oYzRIa1hIbmQta0VYcWNSM293aDYzbmcxR0RfR1dmMUhhb2x2eVowbGNLX2JINi03NG1mcGsydE5MRmlFcXZwLWQzTmtSaUJGa2JYYURaZTA5QWJ3MjdRZ3h3VHFaWTRLNHZyMDd6b0xDcDl4TE50MWZxNUEzVmhHX1U?oc=5"
-  },
-  {
-   "d": "29/12/2026",
-   "c": "arvore",
-   "v": "SBT News",
-   "t": "Temporal deixa mais de 27 mil casas sem luz em São Paulo",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVRZTFhjdUFQbjZpRjdsd2d0QVR1b1VhNXhpU29XcG0tc1dGd05OX2V0V1AwaGlxRldVT0tMT19pcGh3Z0RXNnczTktYcmxFNm4zZHg2RVhRWEpPdXRZbWZrMlJFdTVfRjRMVFVmUGlCSnlCWU1JWFJzWkszTTZrak1heXBYTDhjZElYakdGX2hrWm5CZ0Fsc3B1ZGI5WEE?oc=5"
   }
  ]
 }
