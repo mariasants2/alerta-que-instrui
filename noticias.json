@@ -1,9 +1,16 @@
 {
- "atualizado": "2026-12-30T18:02:58+00:00",
+ "atualizado": "2026-12-31T03:52:06+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "30/12/2026",
+   "c": "calor",
+   "v": "G1",
+   "t": "Cidade de SP registra 37,4°C e bate recorde histórico de calor em dezembro nesta quarta",
+   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMTFPUmFSMzRmcUFzNk90UU16ODVZbHBpS1JUT3oyRjFwZWxSNmpaNVNhX2lrWnR5ZXFRXzNPMjZFLTJTSVBRLVVQVm13LWd0ajBwMm9BX3B0RkwtdmhLdjk4YzIzd1d0eE1SMHFsRzhpWE16Q0pTS2hSX1NmRkFZc2RRU2ZEeUVlR2QyS3J6dGFyc1VoRXNRcnhYUlRRT2R3cE1idnU1MHFEOVIzd0lGaHk0QjdpbUpORHd2WXZ1Q0VFQ2owZ1FGNEE3eElvS1FqV2JGcC0yWllibzl00gHrAUFVX3lxTE1LWXdRUTM4eWZ0NE5FQXdjZldhdjdpbUJmRGZLUHFsYkJZV1JxWk5mellSSXhQOHZBenR0WnlEb0RYRXRKV2JEYjlzTFEtV19jbmRoVmMzbVRYNFcxZ2JDcWU1cllhLUwyWExEYkhLdUk0Z3YyZVhBUjdvU0RxbGxMRW1SdXM4TzlYQzN5Y3lZVFUyVjVfWUxnejNRSEJrMldFQVQ0RUtlOVRZY0EwbDR1T2FjdTh3TGx2YXZwdTJ5OF9BOXRVeUFrR3pFSVNsM2lQRkZzaXlqeWZzRV9XZUg1ZFRKNXhCcWpHZDg?oc=5"
+  },
   {
    "d": "30/12/2026",
    "c": "calor",
@@ -52,14 +59,6 @@
    "v": "SBT News",
    "t": "Temporal deixa mais de 27 mil casas sem luz em São Paulo",
    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVRZTFhjdUFQbjZpRjdsd2d0QVR1b1VhNXhpU29XcG0tc1dGd05OX2V0V1AwaGlxRldVT0tMT19pcGh3Z0RXNnczTktYcmxFNm4zZHg2RVhRWEpPdXRZbWZrMlJFdTVfRjRMVFVmUGlCSnlCWU1JWFJzWkszTTZrak1heXBYTDhjZElYakdGX2hrWm5CZ0Fsc3B1ZGI5WEE?oc=5"
-  },
-  {
-   "d": "29/12/2026",
-   "c": "calor",
-   "v": "Climatempo",
-   "t": "Com previsão de 38°C nesta quarta, São Paulo pode ter recorde histórico de calor em 83 anos",
-   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVjhpYkF5NDI2bm1pemJuV0s1NFpMMlFiQlZwQlktQUxHSk1raFk3T2kzV3pjNXF6NTRyelh4dEpOZVhaMWxIMndQM21DaDJVTWl6M0RLTER0QjNBSHgwa0RrcGREbVBKSzFNOFZIaG5oR2lWZWVEM1A4R3lBZkdkaU5SVm5HOEhzcVkydVdRM3Rwb3IyRlJRSzVGYllaeThLS1pwTDR0MzNabmtyRWhZRDVQVWp5TTRjSmRucmwyLUo1eFlocHlxZFRHeVNLb2Vvb0pyUlFDb29KVlM1?oc=5"
   }
- ],
- "erro_ultima_tentativa": "HTTPError: HTTP Error 429: Too Many Requests"
+ ]
 }
