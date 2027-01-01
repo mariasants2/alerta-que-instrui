@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2027-01-01T16:32:01Z</updated>
-  <dc:date>2027-01-01T16:32:01Z</dc:date>
+  <updated>2027-01-01T22:27:01Z</updated>
+  <dc:date>2027-01-01T22:27:01Z</dc:date>
   <entry>
-    <title>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</title>
+    <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>206784/2027</id>
-    <updated>2027-01-01T05:14:24Z</updated>
+    <id>206796/2027</id>
+    <updated>2027-01-01T11:30:37Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206784/2027</identifier>
+        <identifier>206796/2027</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2027-01-01T02:14:24-03:00</sent>
+        <sent>2027-01-01T08:30:37-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -23,15 +23,15 @@
         <info>
           <language>pt-BR</language>
           <category>Met</category>
-          <event>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</event>
+          <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
-          <urgency>Future</urgency>
+          <urgency>Expected</urgency>
           <severity>Moderate</severity>
-          <certainty>Possible</certainty>
-          <onset>2027-01-01T02:14:24-03:00</onset>
-          <expires>2027-01-01T05:10:00-03:00</expires>
+          <certainty>Observed</certainty>
+          <onset>2027-01-01T08:30:37-03:00</onset>
+          <expires>2027-01-01T11:35:00-03:00</expires>
           <senderName>Defesa Civil Estadual de Santa Catarina</senderName>
-          <description>OBSERVAÇÃO - 01/01 02:11 - TEMPORAIS ISOLADOS com RAIOS, RAJADAS DE VENTO e GRANIZO para os municípios de Abdon Batista, Anita Garibaldi, Bom Jardim da Serra, Campo Belo do Sul, Capão Alto, Celso Ramos, Cerro Negro, Lages, Painel, São Joaquim, São José do Cerrito e Urupema nas próximas 3 horas. Ocorrências ligue 199 ou 193.</description>
+          <description>OBSERVAÇÃO - 01/01 08:25 - CHUVA de intensidade moderada a forte com RAIOS, ALAGAMENTOS pontuais e risco de ENXURRADAS para os municípios de Bela Vista do Toldo, Canoinhas, Irineópolis, Itaiópolis, Mafra, Major Vieira, Monte Castelo, Papanduva, Rio Negrinho, Santa Terezinha e Três Barras nas próximas 3 horas. Ocorrências ligue 199 ou 193.</description>
           <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
@@ -41,5 +41,4 @@
           </parameter>
           <area>
             <areaDesc>SANTA CATARINA/SC</areaDesc>
-            <polygon>-28.507,-49.745 -28.503,-49.745 -28.503,-49.745 -28.503,-49.745 -28.504,-49.745 -28.504,-49.746 -28.504,-49.746 -28.505,-49.746 -28.505,-49.746 -28.505,-49.746 -28.505,-49.746 -28.506,-49.746 -28.506,-49.746 -28.506,-49.746 -28.507,-49.746 -28.507,-49.746 -28.507,-49.746 -28.507,-49.745</polygon>
-            <polygon>-28.495,-49.743 -28.495,-49.743 -28.494,-49.743 -28.494,-49.744 -28.494,-49.744 -28.494,-49.745 -28.494,-49.745 -28.494,-49.746 -28.493,-49.746 -28.493,-49.747 -28.493,-49.747 -28.493,-49.748 -28.494,-49.748 -28.494,-49.748 -28.494,-49.749 -28.495,-49.749 -28.495,-49.75 -28.495,-49.75 -28.495,-49.75 -28.495,-49.75 -28.496,-49.751 -28.496,-49.751 -28.496,-49.751 -28.497,-49.752 -28.497,-49.752 -28.497,-49.752 -28.497,-49.753 -2
+            <polygon>-26.24,-50.816 -26.353,-50.786 -26.691,-50.033 -26.696,-49.763 -26.237,-49.603 -26.222,-49.594 -26.222,-49.594 -26.222,-49.594 -26.222,-49.594 -26.222,-49.594 -26.222,-49.595 -26.221,-49.595 -26.221,-49.595 -26.221,-49.595 -26.221,-49.596 -26.221,-49.596 -26.221,-49.596 -26.221,-49.596 -26.221,-49.596 -26.221,-49.596 -26.221,-49.597 -26.22,-49.597 -26.22,-49.597 -26.22,-49.597 -26.22,-49.597 -26.22,-49.598 -26.22,-49.598 -26.22,-49.598 -26.221,-49.598 -26.221,-49.598 -26.221,-49.598 -26.221,-49.598 -26.221,-49.598 -26.221,-49.598 -26.221,-49.598 -26.221,-49.599 -26.221,-49.599 -26.222,-49.599 -26.222,-49.599 -26.222,-49.599 -26.222,-49.599 -26.222,-49.599 -26.223,-49.599 -26.223,-49.599 -26.223,-49.599 -26.223,-49.599 -26.223,-49.6 -26.223,-49.6 -26.224,-49.6 -26.224,-49.6 -26.224,-

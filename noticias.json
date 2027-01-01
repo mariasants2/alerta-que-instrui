@@ -1,9 +1,44 @@
 {
- "atualizado": "2027-01-01T16:36:30+00:00",
+ "atualizado": "2027-01-01T22:27:06+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "01/01/2027",
+   "c": "chuva",
+   "v": "Metrópoles",
+   "t": "Chuva foi 46% a mais do que o esperado para dezembro em São Paulo, diz CGE",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkU5RTduQmRKTVozWjlLN2FrODh1OGtSZlRRU3ZfSUx5aWhWcWZzaEJqWXdWRjFuREoyN2lZZnRpaFdTRm5PN0x6czJDdXFmSTZPY0JqWnI4WUpKX1JIRWZsRzlwWTFQRkMxeEZITHd0czNraXMzMDVuN1Z2RGxvMk1fV0Z5TFFoTWJ0Tlg2S1YwNkFnb2ZPOVpFbkIwSWVqN3VVaGpGclRzR1hIYVE?oc=5"
+  },
+  {
+   "d": "01/01/2027",
+   "c": "arvore",
+   "v": "Band",
+   "t": "Temporal derruba árvores, destelha imóveis e provoca deslizamento em Campinas",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNXRVZW5ielJzT3AzRmR2MEd3M2FKTlRhNG9tSE9qY1IzczZ4NXl2aWpKWl81ZzVjTEN0NFJnUk9aMnRKOURnY0Fod09yaGtBZWpILVhtZHk1dHZrU1gyZjIzMEt6Z1l2OXloM3RQR09sVXZ2VEdrdnJLTDJicEpVejh2SWJvU1UtdVBacjl3UzBwd0VhTHNfSFYxdG9aY212UmU4MW44dGJqMjFVNDloUTNn?oc=5"
+  },
+  {
+   "d": "01/01/2027",
+   "c": "alerta",
+   "v": "Band",
+   "t": "Defesa Civil alerta para tempestade e granizo na região de Campinas",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTElnNHRLUHdDVExWcENIdXlvaVJQYkVsQVRQbzY3azV4dVBtSUwtMU90SWF1a1QwMVFvblgzWHlfUUdsM1BVa2R3c1ZqZGlDZW5OTXdYVkhoTllENzBfcWE5UkZCTm80NDJTLU9MM3dlbVlHZE5SV1NXaFlNdVBHM3FaeFhZRldZbXo3Ymc2MXU0R29nM0RQVFRzRWZYM25xcld1YzBn?oc=5"
+  },
+  {
+   "d": "01/01/2027",
+   "c": "calor",
+   "v": "Climatempo",
+   "t": "São Paulo sai da onda de calor e temperatura baixa dos 30°C",
+   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPY2p2aEVHaW1TeE1zZ04wTHYxY184MWFDTk83TlFSYXIxZTQ0ZTFFT2dESEZGbG5rSlhVN2trYzVzNGM3RTh4Y2FUSW8xS1NfYTVZdUF3aDlOX3JXMjM2Ri1JUjJWMW9LYXI0MWJ2b2cyYTVoR1hNQkwycEM5QlpDZklXaERrODVjaTBma1VyOHBNS0k4eHJrd2g4NnlmYy1qVDdiVzhFVQ?oc=5"
+  },
+  {
+   "d": "01/01/2027",
+   "c": "chuva",
+   "v": "G1",
+   "t": "Linha 7-Rubi volta a operar normalmente após quatro dias de restrições provocadas por deslizamento na Grande SP",
+   "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPZEJvNVhzd25QbzNvRThhY21pMkljcExTanB4bkhZNnhfRVRUZk83MHAxVk9pbUcyZkw2dHBzT3lwWGF1N3VyYVRnLXBsSnJybnlrSzFVTHdGdFJzSGotUjBTbFdGYk1tNHYtbkd0NjZqQ3RPVXI4SE5meDVQdkppV2dWSlZzWm5LN1lhR2dRbTRRMy10MEtOT2lsQld4cjlsampfeXI1SVNTbkRKbDhnVHg4MTlNYUlCS2FJQWRpc3RyeTdLd01xRmJGUE1EeERLdVdlOWtkRkxoM2Yxc0pQbTMwX0paRzYtTFVIZkdESVJnNXhSclBRSEpidEdTZUnSAY4CQVVfeXFMT1dFYXE2d3BRTUN5c3BzMHVTR2lTamFSVTZRd1BWUno3cnhCelg5dndfM0g5MFdEclJPZ0dvRklrY2Z4Z1VJVmxUeUx6SzdtSjlYYjZjRnY1S3QwOUFBdG5ZTm8wQ0FZQWJmdmxFRE5hUjlKOXJjeVFpSlFCRF9RZkptczB4bE1qYTUtX0poZ2V2TnZ5U0lDc3pGNjJPTGl6N1MzRHQwaEREeUQyWXNIWWlSSFZLTUJoMlRMT2MwNE1PUHIwVkJSWGZIRmNxZW5jYUNhemxkOE5NeUZ0b0tLMDN3RWM1QnhhNGpFd0dxMGcwTzZKd1JpaTVkd01NUUtvbjJCNVhmNmJHOVplR3dn?oc=5"
+  },
   {
    "d": "01/01/2027",
    "c": "alerta",
@@ -24,41 +59,6 @@
    "v": "Metrópoles",
    "t": "Dia mais quente do ano em São Paulo tem 10 cidades com calor acima dos 41ºC",
    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHl3TEl0d1V6VzVibEp4MVBFaElKM05DMGM5QXlTcHNCSjVZM0tsMF9tcmZNbGF0TG9uaVBzTlFVVUhHdXByd2l6aUdLblJMQVNEOUg4V0Y3OVl0NjAxSE1ieElWU09ycmdpMHpwU0FVV0NiVjFSR0ppZE1yNTE2b0FGMFhUNGEtaldEX2Q5dkNnNnlGQzRwM3lyajBFckNXTVdacER0dzUtZHdXOGJFRC1R?oc=5"
-  },
-  {
-   "d": "31/12/2026",
-   "c": "calor",
-   "v": "G1",
-   "t": "Refresco em SP: conheça 16 lugares para fugir do calor extremo na capital",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONXJSbzVjNHZPNjR1UVR5V2hIclRzckZ6QVlTMXlfRmN2T0NYc0wtRi1YejBYUFBSTk5wVkRqTk96NFZXZG9LTG5DbjljVURWd0J2bFdNNlFCdHViTmVnd09rMnlveHBodjFIU19RUndsUzVSa3VweVZJMXNFQW03TUZxdzlqUHlKaW9mU0dBaUhQUjFWVXBDZW5vOHVvSi1DaWZxd2p5ZmJKQkFaaGtzU25GZmZiYjlRcUhNS0NfUnRnMzREb3JIcW1Pd9IB2gFBVV95cUxNcU9iSjhObFMzMmN3TlpueHJ2a3JzWUlIVTlIc1NtQUtrVFM3SER3dUQ4aXRUWWxmRGh3X29scmI3cjYxd2l5d2o4UkhmbFdsT05iTDVLQ1lFRGZucU0ydW1icGo3UVpKaDhIMkh1alprSUNEVjRmYzJkQTd0U01sVHdzQ2E3dzU0R05UTERzT19qRGgtZTFJS0xpTGU4VDBFQ3hicjhqWEM2eXBuRmRnNkRaem5WYk1PblBZSXBXb0F2d203cUtPMkF2WTR5UFl0NjIwZVFnWTZpQQ?oc=5"
-  },
-  {
-   "d": "30/12/2026",
-   "c": "calor",
-   "v": "Climatempo",
-   "t": "Cidade de São Paulo bate recorde histórico de calor para dezembro",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFh2NGVkS0NOWXd2VlRPXzFUS2I2b3ZJeUx3ZWE3NUdiT2pXbUxGNUE0VXFpY3Z6bnB0Y2s2ZXVWMG1JZ3lCaXNxNUhISHVKLTBfazB4ZEtrWFJXU0c3Tzc2UTBZaS1fQVdQbTFRNzR6cXVpQlBRQ3c5aVVORlZBZXNhbEsxYW1vRF9vN3BIUjlwRjYzOUNUbFF3WEo4dmNRc0p1Mmc0YzVhakxjWmc?oc=5"
-  },
-  {
-   "d": "30/12/2026",
-   "c": "calor",
-   "v": "G1",
-   "t": "Cidade de SP registra 37,4°C e bate recorde histórico de calor em dezembro nesta quarta",
-   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMTFPUmFSMzRmcUFzNk90UU16ODVZbHBpS1JUT3oyRjFwZWxSNmpaNVNhX2lrWnR5ZXFRXzNPMjZFLTJTSVBRLVVQVm13LWd0ajBwMm9BX3B0RkwtdmhLdjk4YzIzd1d0eE1SMHFsRzhpWE16Q0pTS2hSX1NmRkFZc2RRU2ZEeUVlR2QyS3J6dGFyc1VoRXNRcnhYUlRRT2R3cE1idnU1MHFEOVIzd0lGaHk0QjdpbUpORHd2WXZ1Q0VFQ2owZ1FGNEE3eElvS1FqV2JGcC0yWllibzl00gHrAUFVX3lxTE1LWXdRUTM4eWZ0NE5FQXdjZldhdjdpbUJmRGZLUHFsYkJZV1JxWk5mellSSXhQOHZBenR0WnlEb0RYRXRKV2JEYjlzTFEtV19jbmRoVmMzbVRYNFcxZ2JDcWU1cllhLUwyWExEYkhLdUk0Z3YyZVhBUjdvU0RxbGxMRW1SdXM4TzlYQzN5Y3lZVFUyVjVfWUxnejNRSEJrMldFQVQ0RUtlOVRZY0EwbDR1T2FjdTh3TGx2YXZwdTJ5OF9BOXRVeUFrR3pFSVNsM2lQRkZzaXlqeWZzRV9XZUg1ZFRKNXhCcWpHZDg?oc=5"
-  },
-  {
-   "d": "30/12/2026",
-   "c": "calor",
-   "v": "band.com.br",
-   "t": "Onda de calor em São Paulo quase bate recorde de temperatura",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSEdVMkNqX1U3bUwwM0ZOZ05ZTU5iV0o0LVJKR2s3VzlJaE9ITTFTN0lBVXh3OGVtaUlwQ21oMTNnZWZJSFpsVjh2a1hCbGRGSW5jdmlPRE0taDBmYXp0NkpWaUVVM0JWOGJxY0FlN1NrTmw1OUNIR2I5b1AzVXp4b09KSTVicXlqS0hXcTM3RHYxRDlFLXBOS1lKWHNMMllORVE?oc=5"
-  },
-  {
-   "d": "30/12/2026",
-   "c": "alerta",
-   "v": "UOL Notícias",
-   "t": "Inmet estende alerta de onda de calor em SP, RJ e MG até sábado",
-   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR1hmWGtvUnl3UW1lSl8wZnBlenN5eG8xbFJWM1Q5TXNmcFJVUTk0azFZd2wwMUtLam5CbGFRclNJMldzaFM1X3dhWUpBY041UXA1TUxQT1NfZGFwanF6d1hfR0NUc01ZVGlJaXFvaE4zeUY0OU5ONUZjS3FrLXVjSVNzZjJTb21YMHVGenZWYklGbGxDaWItQTlGa0dCdmJSbEhVcm9YQllXbmRUWkZqckpRVjkxcExLRkhvU3JSbWpSNC1RZVVsbUZrNTZFMVFYUzVFMl9RXzlESy0wVWc3dmdJOA?oc=5"
   }
  ]
 }
