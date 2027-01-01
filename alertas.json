@@ -1,61 +1,10 @@
 {
- "atualizado": "2026-12-31T19:45:13+00:00",
+ "atualizado": "2027-01-01T00:57:47+00:00",
  "fonte": "Defesa Civil (IDAP, Ministério da Integração)",
  "fonte_ok": true,
  "erro": null,
- "total_no_feed": 79,
+ "total_no_feed": 101,
  "alertas": [
-  {
-   "id": "206716/2026",
-   "enviado": "2026-12-31T14:38:54-03:00",
-   "expira": "2026-12-31T19:30:00-03:00",
-   "evento": "CHUVAS INTENSAS",
-   "gravidade": "Moderate",
-   "titulo": "Defesa Civil:14:33 - Chuva se espalhando pelo municipio de Sao Paulo. Tem vento e condicao para raios. Atinge municipios vizinhos. Tenha cuidado!",
-   "descricao": "14:33 - Chuva se espalhando pelo município de São Paulo. Tem vento e condição para raios. Atinge municípios vizinhos. Tenha cuidado nas próximas horas.",
-   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
-   "area": "SÃO PAULO/SP",
-   "poligonos": [
-    [
-     [
-      -23.423,
-      -46.392
-     ],
-     [
-      -23.367,
-      -46.558
-     ],
-     [
-      -23.398,
-      -46.805
-     ],
-     [
-      -24.004,
-      -46.802
-     ],
-     [
-      -23.998,
-      -46.531
-     ],
-     [
-      -23.62,
-      -46.556
-     ],
-     [
-      -23.649,
-      -46.427
-     ],
-     [
-      -23.506,
-      -46.348
-     ],
-     [
-      -23.423,
-      -46.392
-     ]
-    ]
-   ]
-  },
   {
    "id": "206717/2026",
    "enviado": "2026-12-31T14:44:11-03:00",
@@ -182,6 +131,57 @@
      [
       -23.005,
       -49.679
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "206748/2026",
+   "enviado": "2026-12-31T16:53:30-03:00",
+   "expira": "2026-12-31T23:50:00-03:00",
+   "evento": "CHUVAS INTENSAS",
+   "gravidade": "Moderate",
+   "titulo": "Defesa Civil:16:50 - Chuva na regiao de Andradina. Tem raios e vento. Atinge municipios vizinhos. Tenha cuidado nas proximas horas.",
+   "descricao": "16:50 - Chuva na região de Andradina. Tem raios e vento. Atinge municípios vizinhos. Tenha cuidado nas próximas horas.",
+   "instrucao": "Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.",
+   "area": "SÃO PAULO/SP",
+   "poligonos": [
+    [
+     [
+      -20.674,
+      -51.413
+     ],
+     [
+      -21.142,
+      -51.564
+     ],
+     [
+      -21.417,
+      -51.486
+     ],
+     [
+      -21.46,
+      -51.367
+     ],
+     [
+      -21.403,
+      -51.166
+     ],
+     [
+      -21.199,
+      -50.971
+     ],
+     [
+      -20.93,
+      -50.937
+     ],
+     [
+      -20.658,
+      -51.188
+     ],
+     [
+      -20.674,
+      -51.413
      ]
     ]
    ]
