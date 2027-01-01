@@ -1,9 +1,16 @@
 {
- "atualizado": "2027-01-01T00:57:47+00:00",
+ "atualizado": "2027-01-01T16:36:30+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "01/01/2027",
+   "c": "alerta",
+   "v": "Jovem Pan",
+   "t": "Defesa Civil emite alerta severo de chuvas intensas em São Paulo",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWhkcGprMmszVWNmZV9La1o1R1Zld2tPT1NGOTRneWVnalhqaEJzd09teEd4b3pyZTh6ZUlNaGd0V0hfeWNPcWtkajFsWmx5NUZkelRBVENDbkRQY1EybW1qU1JGS0lsc3hacFc0eXFaMU44NDRMdzVLNTJGU3RuZlFlNDdHQUF3eXp4aHMwTmc2UQ?oc=5"
+  },
   {
    "d": "31/12/2026",
    "c": "alerta",
@@ -41,25 +48,17 @@
   },
   {
    "d": "30/12/2026",
+   "c": "calor",
+   "v": "band.com.br",
+   "t": "Onda de calor em São Paulo quase bate recorde de temperatura",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSEdVMkNqX1U3bUwwM0ZOZ05ZTU5iV0o0LVJKR2s3VzlJaE9ITTFTN0lBVXh3OGVtaUlwQ21oMTNnZWZJSFpsVjh2a1hCbGRGSW5jdmlPRE0taDBmYXp0NkpWaUVVM0JWOGJxY0FlN1NrTmw1OUNIR2I5b1AzVXp4b09KSTVicXlqS0hXcTM3RHYxRDlFLXBOS1lKWHNMMllORVE?oc=5"
+  },
+  {
+   "d": "30/12/2026",
    "c": "alerta",
    "v": "UOL Notícias",
    "t": "Inmet estende alerta de onda de calor em SP, RJ e MG até sábado",
    "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOR1hmWGtvUnl3UW1lSl8wZnBlenN5eG8xbFJWM1Q5TXNmcFJVUTk0azFZd2wwMUtLam5CbGFRclNJMldzaFM1X3dhWUpBY041UXA1TUxQT1NfZGFwanF6d1hfR0NUc01ZVGlJaXFvaE4zeUY0OU5ONUZjS3FrLXVjSVNzZjJTb21YMHVGenZWYklGbGxDaWItQTlGa0dCdmJSbEhVcm9YQllXbmRUWkZqckpRVjkxcExLRkhvU3JSbWpSNC1RZVVsbUZrNTZFMVFYUzVFMl9RXzlESy0wVWc3dmdJOA?oc=5"
-  },
-  {
-   "d": "30/12/2026",
-   "c": "calor",
-   "v": "CNN Brasil",
-   "t": "São Silvestre e Réveillon em SP serão marcados por calorão; veja a previsão do tempo para a virada do ano",
-   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWldnaEVfNWlINzNaSjlKZ1NUeVlueFoxWTIxQlFJR2lxNk55ai1vdVVpWUtBTk9RdHpDa0NSOVIwVWJiTEgySFBRUnRoN2FIQ2dvVFZiTjhOSGFhWDQxZ0Q3OVZLU1FJSzR5WVVObHdUTUh0YzdsWTlmRUhzMjkzTEF4bHduUUtON2g1aFRhdEZGeWRvbTlFYmR5SkZKeTVHdFk5c1hHd2JlTnRsckJBT2FDS3VFbnRlSE1PZnI3RUF0STVGLXpYZUNianJUaUJZU3JETlIyWkRfdGw4akl4X05mTUpnaU1fUUE?oc=5"
-  },
-  {
-   "d": "30/12/2026",
-   "c": "calor",
-   "v": "G1",
-   "t": "Onda de calor pode levar SP a recorde histórico de 38°C na tarde desta quarta; virada terá calor e risco de temporais no país",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObXFjQXh4UmFDcnRqMXpuR0V5RXpkT2hPbTVDZnFIRGtKQ1ZpdmdGUktPQUkzS3piQjcxZzNuTWhtajlzMmxVZHJtVUNtaHdYOE1VdXBTazFyM2hPdzEyM3lpVXM5R2taSXpadVcxc2tuYno1SDAyT1NxX0diX1RFczJBTmgya1M2S2RPU0xscWFyRWxJQUFfRTBEWnduRnNfMjk1VE5PVkJxQ3NfRlhWSXpjWmhGYWlS0gHHAUFVX3lxTE80SnZVWjQ4LVUzY0xyZWo4NjBIaWFaUE1mNHJxV2JseXdBVUlMbDFhWmJiUjV2SUZiTDVoMzByVk1abEl4V3hyb01YZXNrdjhQSENnQWgxNFhQalBBZFVHdlJZd3BMTTFZMDJYY3dqemdLLWJXNFpobUpycEF3cWxDTXZDdUhBWlNmTWZTcjAtS1ExQjh6SnBvSUhpVTQ0MGM0MUdMMVhEZFpoR2VGXzVTcVdoWkpxX2ZEZG5fSkFYTF9kaXI0a2c?oc=5"
   }
- ],
- "erro_ultima_tentativa": "HTTPError: HTTP Error 429: Too Many Requests"
+ ]
 }
