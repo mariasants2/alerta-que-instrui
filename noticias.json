@@ -60,5 +60,6 @@
    "t": "Onda de calor pode levar SP a recorde histórico de 38°C na tarde desta quarta; virada terá calor e risco de temporais no país",
    "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObXFjQXh4UmFDcnRqMXpuR0V5RXpkT2hPbTVDZnFIRGtKQ1ZpdmdGUktPQUkzS3piQjcxZzNuTWhtajlzMmxVZHJtVUNtaHdYOE1VdXBTazFyM2hPdzEyM3lpVXM5R2taSXpadVcxc2tuYno1SDAyT1NxX0diX1RFczJBTmgya1M2S2RPU0xscWFyRWxJQUFfRTBEWnduRnNfMjk1VE5PVkJxQ3NfRlhWSXpjWmhGYWlS0gHHAUFVX3lxTE80SnZVWjQ4LVUzY0xyZWo4NjBIaWFaUE1mNHJxV2JseXdBVUlMbDFhWmJiUjV2SUZiTDVoMzByVk1abEl4V3hyb01YZXNrdjhQSENnQWgxNFhQalBBZFVHdlJZd3BMTTFZMDJYY3dqemdLLWJXNFpobUpycEF3cWxDTXZDdUhBWlNmTWZTcjAtS1ExQjh6SnBvSUhpVTQ0MGM0MUdMMVhEZFpoR2VGXzVTcVdoWkpxX2ZEZG5fSkFYTF9kaXI0a2c?oc=5"
   }
- ]
+ ],
+ "erro_ultima_tentativa": "HTTPError: HTTP Error 429: Too Many Requests"
 }

@@ -2,38 +2,38 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2027-01-01T00:55:03Z</updated>
-  <dc:date>2027-01-01T00:55:03Z</dc:date>
+  <updated>2027-01-01T07:57:12Z</updated>
+  <dc:date>2027-01-01T07:57:12Z</dc:date>
   <entry>
-    <title>INCÊNDIO FLORESTAL - INCÊNDIOS EM ÁREAS NÃO PROTEGIDAS, COM REFLEXOS NA QUALIDADE DO AR</title>
+    <title>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>206682/2026</id>
-    <updated>2026-12-31T13:09:40Z</updated>
+    <id>206750/2026</id>
+    <updated>2026-12-31T20:00:18Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206682/2026</identifier>
+        <identifier>206750/2026</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2026-12-31T10:09:40-03:00</sent>
+        <sent>2026-12-31T17:00:18-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
         <scope>Public</scope>
         <info>
           <language>pt-BR</language>
-          <category>Fire</category>
-          <event>INCÊNDIO FLORESTAL - INCÊNDIOS EM ÁREAS NÃO PROTEGIDAS, COM REFLEXOS NA QUALIDADE DO AR</event>
+          <category>Met</category>
+          <event>TEMPESTADE LOCAL/CONVECTIVA - CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
           <severity>Severe</severity>
-          <certainty>Likely</certainty>
-          <onset>2026-12-31T10:09:40-03:00</onset>
-          <expires>2027-01-01T10:00:00-03:00</expires>
-          <senderName>Defesa Civil Estadual do Amazonas</senderName>
-          <headline>Defesa Civil:ALERTA RISCO SEVERO: Qualidade do Ar. Aumentar a ingestao de agua e liquidos. Siga as orientacoes da defesa civil local.</headline>
-          <description>Na manhã de 31/12/2026, sensores registraram MP2,5 entre 50 e 125 ¿g/m³ em 24h, classificando o ar como RUIM a MUITO RUIM. Toda a população pode ter tosse seca, cansaço, ardor nos olhos e garganta, podendo evoluir para falta de ar. Grupos sensíveis (crianças, idosos e pessoas com doenças respiratórias ou cardíacas) podem sofrer efeitos mais graves.</description>
-          <instruction>Beba líquidos para proteger as vias aéreas. Evite trabalho pesado, atividades e exercícios ao ar livre. Umidifique o ambiente com umidificadores, bacias de água ou toalhas úmidas próximos à cama. O uso de máscaras do tipo ¿cirúrgica¿, pano, lenços ou bandanas podem reduzir a exposição às partículas grossas. Pessoas vulneráveis e doentes crônicos devem evitar exposição. Procure uma unidade médica ao notar dificuldade para respirar.</instruction>
+          <certainty>Observed</certainty>
+          <onset>2026-12-31T17:00:18-03:00</onset>
+          <expires>2026-12-31T19:00:00-03:00</expires>
+          <senderName>Defesa Civil Estadual de Santa Catarina</senderName>
+          <headline>Defesa Civil:ATENCAO - 31/12 16:58 - TEMPORAIS com RAIOS, RAJADAS DE VENTO, GRANIZO e ALAGAMENTOS nas proximas 2 horas. Ocorrencias ligue 199 ou 193.</headline>
+          <description>ATENÇÃO - 31/12 16:58 - TEMPORAIS com RAIOS, RAJADAS DE VENTO, GRANIZO e ALAGAMENTOS para os municípios de Itaiópolis, Mafra, Papanduva, Rio Negrinho e Três Barras nas próximas 2 horas. Ocorrências ligue 199 ou 193.</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -41,5 +41,5 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>AMAZONAS/AM</areaDesc>
-            <polygon>-3.283,-59.138 -3.279,-59.152 -3.276,-59.159 -3.272,-59.17 -3.265,-59.183 -3.255,-59.201 -3.247,-59.217 -3.242,-59.228 -3.239,-59.234 -3.293,-59.233 -3.293,-59.233 -3.347,-59
+            <areaDesc>SANTA CATARINA/SC</areaDesc>
+            <polygon>-26.056,-50.3 -26.056,-50.3 -26.235,-50.237 -26.276,-50.144 -26.36,-49.997 -26.407,-49.788 -26.474,-49.702 -26.493,-49.65 -26.419,-49.57 -26.361,-49.521 -26.303,-49.515 -26.219,-49.501 -26.219,-49.501 -26.219,-49.501 -26.219,-49.502 -26.22,-49.502 -26.22,-49.502 -26.22,-49.502 -26.22,-49.502 -26.22,-49.503 -26.22,-49.503 -26.221,-49.503 -26.221,-49.503 -26.221,-49.503 -26.221,-49.503 -26.221,-49.503 -26.222,-49.503 -26.222,-49.503 -26.222,-49.503 -26.222,-49.503 -26.222,-49.503 -26.222,-49.503 -26.222,-49.503 -26.222,-49.503 -26.223,-49.503 -26.223,-49.503 -26.223,-49.503 -26.223,-49.503 -26.224,-49.503 -26.224,-49.503 -26.224,-49.503 -26.224,-49.503 -26.224,-49.503 -26
