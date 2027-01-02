@@ -1,9 +1,16 @@
 {
- "atualizado": "2027-01-02T02:51:52+00:00",
+ "atualizado": "2027-01-02T09:59:17+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "02/01/2027",
+   "c": "calor",
+   "v": "Folha de S.Paulo",
+   "t": "Após recordes de calor, São Paulo deve ter temperatura abaixo de 30°C nos próximos dias",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeXc3aWdkSk96OTNsZEdfMy02NFdndmVIZVN2TXgyWHFSczZ0ckgwS0tndzBLQ1RKRndRRGw0bDkxdDY5eFNjdkdybmFYYUxkZG9nUnNjTVdjRnJ1VmYwWDFURGhZVEE4Zjhwc1FraWZEaVM0NzQzWWN1VGIxWlYxeGZXbTlNd05HTUwySzFxcjJCY0EtYkZWQjdaWGlYMk1HZkZ3RmNRbVktN3lCVTJVWHpDS0l1VG5PcTkySlA2dWFuck92Q0dQcUVnVEhyRVE1OFBleG5n?oc=5"
+  },
   {
    "d": "01/01/2027",
    "c": "calor",
@@ -13,10 +20,10 @@
   },
   {
    "d": "01/01/2027",
-   "c": "chuva",
-   "v": "Metrópoles",
-   "t": "Chuva foi 46% a mais do que o esperado para dezembro em São Paulo, diz CGE",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUkU5RTduQmRKTVozWjlLN2FrODh1OGtSZlRRU3ZfSUx5aWhWcWZzaEJqWXdWRjFuREoyN2lZZnRpaFdTRm5PN0x6czJDdXFmSTZPY0JqWnI4WUpKX1JIRWZsRzlwWTFQRkMxeEZITHd0czNraXMzMDVuN1Z2RGxvMk1fV0Z5TFFoTWJ0Tlg2S1YwNkFnb2ZPOVpFbkIwSWVqN3VVaGpGclRzR1hIYVE?oc=5"
+   "c": "arvore",
+   "v": "G1",
+   "t": "Ventos fortes derrubam árvores e causam danos à rede elétrica em cidades do oeste paulista",
+   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNy1NMXNQSFo3cW9JT3dEZXNMY3BFbjdxc0d5MGhWMGszOVhwSmhKVUZzWkdVSDJmVy1nREpPVy1TRkVZcEpYTGJBR0FxUkxSUUx2TWdtMGRDaEd1WWltcG9FSnZfT0p6YjhrVC1oQ3o3UmdmNXhaWFVtUHRBbndDdUZVSVVka3lQQm9EbDBvNm5SVUVEWWpjMDFMeGh6NC1GMWpzS1Ftb1owTjZ4cXlEMUxFX0hxMUM4Y3luN0dIb1ZMdk9qaDFTMWpGRlZVd2s5WV9IQzBLY0tSOG5PUjluTWJuZTE1Y1hESXdzdVBVbDRhdGdjSFJrb2hMSnLSAYsCQVVfeXFMUFNycVlxOWFpeTNVWVJobmdidjNUZDgxbVIzU25TbmQ0cWZYMC1ZNm1yekNxNzJlU0p6UW5idks3UGxrc1RGYmN1NmcyS01TNEl4bnpqQkhmSGZfLTdCWHV6Uk93aFNjbEQ1RmFlb0hnSWxJZWVjZEFkOUdZVnpVZEVCeXd0NC05SnVWZlV5ZnZYNF9WSUlfT2NfaTB4Qy15WUNYVnlSSkc5N0dPUXV3eGhXbXI5V08tWHlpMUFNRnE2ZkViTjlOb1lZSGJqNnA4SW8wTnpqQ1J0UU5jUU94WHlfT2M3bTdPaVFybXd2RHpSeXcxU1gyLXhzZDE1VEthaUJGUzVQRENxWXhj?oc=5"
   },
   {
    "d": "01/01/2027",
@@ -52,13 +59,6 @@
    "v": "Jovem Pan",
    "t": "Defesa Civil emite alerta severo de chuvas intensas em São Paulo",
    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOWhkcGprMmszVWNmZV9La1o1R1Zld2tPT1NGOTRneWVnalhqaEJzd09teEd4b3pyZTh6ZUlNaGd0V0hfeWNPcWtkajFsWmx5NUZkelRBVENDbkRQY1EybW1qU1JGS0lsc3hacFc0eXFaMU44NDRMdzVLNTJGU3RuZlFlNDdHQUF3eXp4aHMwTmc2UQ?oc=5"
-  },
-  {
-   "d": "31/12/2026",
-   "c": "alerta",
-   "v": "Jovem Pan",
-   "t": "Defesa Civil emite alerta extremo de chuvas intensas em São Paulo; veja as cidades",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3dQVTJtN3FuMHVzU0txR1NnQjlhRzdNSDhHU19ycXhsU2VZUmlQWFJ1bURMVkJCN0d4c1Rvc1FxNFpIamxaY2o0VlRXa085MGJkWmdOOTVIcFpLSld5bnl6bzhYdGhxODlocU10UmlqblM5ZXY3RWZrdnFpYWxmNXBfR0V5Sko0TFdlR1FmdGdldw?oc=5"
   }
  ]
 }
