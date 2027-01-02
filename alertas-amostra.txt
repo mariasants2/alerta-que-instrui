@@ -2,20 +2,20 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <title>Rss Idap</title>
   <id>http://idapapi.mi.gov.br/api/rss/cap</id>
-  <updated>2027-01-01T22:27:01Z</updated>
-  <dc:date>2027-01-01T22:27:01Z</dc:date>
+  <updated>2027-01-02T02:50:35Z</updated>
+  <dc:date>2027-01-02T02:50:35Z</dc:date>
   <entry>
     <title>CHUVAS INTENSAS</title>
     <author>
       <name />
     </author>
-    <id>206796/2027</id>
-    <updated>2027-01-01T11:30:37Z</updated>
+    <id>206811/2027</id>
+    <updated>2027-01-01T15:02:23Z</updated>
     <content type="text/xml">
       <alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
-        <identifier>206796/2027</identifier>
+        <identifier>206811/2027</identifier>
         <sender>CENAD-SEDEC</sender>
-        <sent>2027-01-01T08:30:37-03:00</sent>
+        <sent>2027-01-01T12:02:23-03:00</sent>
         <status>Actual</status>
         <msgType>Alert</msgType>
         <source>Defesa Civil</source>
@@ -26,13 +26,20 @@
           <event>CHUVAS INTENSAS</event>
           <responseType>Execute</responseType>
           <urgency>Expected</urgency>
-          <severity>Moderate</severity>
-          <certainty>Observed</certainty>
-          <onset>2027-01-01T08:30:37-03:00</onset>
-          <expires>2027-01-01T11:35:00-03:00</expires>
-          <senderName>Defesa Civil Estadual de Santa Catarina</senderName>
-          <description>OBSERVAÇÃO - 01/01 08:25 - CHUVA de intensidade moderada a forte com RAIOS, ALAGAMENTOS pontuais e risco de ENXURRADAS para os municípios de Bela Vista do Toldo, Canoinhas, Irineópolis, Itaiópolis, Mafra, Major Vieira, Monte Castelo, Papanduva, Rio Negrinho, Santa Terezinha e Três Barras nas próximas 3 horas. Ocorrências ligue 199 ou 193.</description>
-          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.</instruction>
+          <severity>Severe</severity>
+          <certainty>Likely</certainty>
+          <onset>2027-01-01T12:02:23-03:00</onset>
+          <expires>2027-01-01T15:00:00-03:00</expires>
+          <senderName>Defesa Civil Estadual do Paraná</senderName>
+          <headline>Defesa Civil:PR LARANJA: Chuva c trovoadas e risco para fortes temporais nas prox. 3h na sua regiao. Fique atento. Ocorrencias, ligue 199 ou 193.</headline>
+          <description>Tempestade com chuva forte e descargas elétricas avança sobre a região. Evite áreas de risco e busque abrigo! Emergências 199 ou 193.</description>
+          <instruction>Siga as orientações da defesa civil local e do plano de contingência municipal. Em caso de emergência, ligue 199 ou 193.
+Veja como proceder em casos de desastres. -
+- https://bit.ly/2W1BZxy -
+- Entenda o significado das cores do alerta:
+- http://www.defesacivil.pr.gov.br/Pagina/Significado-das-cores-dos-alertas -
+- Veja a área do alerta: -
+- https://www.defesacivil.pr.gov.br/alertas-vigentes -</instruction>
           <web>https://www.gov.br/mdr/pt-br/assuntos/protecao-e-defesa-civil/saiba-como-agir</web>
           <contact>+55 61 2034-4660</contact>
           <parameter>
@@ -40,5 +47,6 @@
             <value>Google</value>
           </parameter>
           <area>
-            <areaDesc>SANTA CATARINA/SC</areaDesc>
-            <polygon>-26.24,-50.816 -26.353,-50.786 -26.691,-50.033 -26.696,-49.763 -26.237,-49.603 -26.222,-49.594 -26.222,-49.594 -26.222,-49.594 -26.222,-49.594 -26.222,-49.594 -26.222,-49.595 -26.221,-49.595 -26.221,-49.595 -26.221,-49.595 -26.221,-49.596 -26.221,-49.596 -26.221,-49.596 -26.221,-49.596 -26.221,-49.596 -26.221,-49.596 -26.221,-49.597 -26.22,-49.597 -26.22,-49.597 -26.22,-49.597 -26.22,-49.597 -26.22,-49.598 -26.22,-49.598 -26.22,-49.598 -26.221,-49.598 -26.221,-49.598 -26.221,-49.598 -26.221,-49.598 -26.221,-49.598 -26.221,-49.598 -26.221,-49.598 -26.221,-49.599 -26.221,-49.599 -26.222,-49.599 -26.222,-49.599 -26.222,-49.599 -26.222,-49.599 -26.222,-49.599 -26.223,-49.599 -26.223,-49.599 -26.223,-49.599 -26.223,-49.599 -26.223,-49.6 -26.223,-49.6 -26.224,-49.6 -26.224,-49.6 -26.224,-
+            <areaDesc>PARANÁ/PR</areaDesc>
+            <polygon>-25.305,-50.135 -25.382,-50.081 -25.406,-49.924 -25.136,-49.759 -25.032,-49.986 -25.305,-50.135</polygon>
+            <polygon>-26.013,-49.979 -26.013,-49.979 -26.013,-49.98 -26.013,-49.98 -26.013,-49.98 -26.013,-49.981 -26.013,-49.981 -26.013,-49.981 -26.013,-49.982 -26.014,-49.982 -26.014,-49.982 -26.014,-49.982 -26.014,-49.983 -26.014,-49.983 -26.014,-49.983 -26.014,-49.983 -26.014,-49.984 -26.014,-49.984 -26.013,-49.985 -26.013,-49.985 -26.013,-49.985 -26.013,-49.986 -26.013,-49.986 -26.013,-49.986 -26.013,-49.987 -26.013,-49.987 -26.012,-49.987 -26

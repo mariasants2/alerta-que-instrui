@@ -1,9 +1,16 @@
 {
- "atualizado": "2027-01-01T22:27:06+00:00",
+ "atualizado": "2027-01-02T02:51:52+00:00",
  "fonte": "Google Notícias (manchetes de veículos confiáveis)",
  "fonte_ok": true,
  "erro": null,
  "noticias": [
+  {
+   "d": "01/01/2027",
+   "c": "calor",
+   "v": "VEJA",
+   "t": "São Paulo terá mudança no tempo neste sábado, 2, após onda de calor; veja a previsão",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRlNKaGFJRHpvQUJORkcwSHgyRF9iMHEtdy1lbnI2Q2lqd05Sc0NTLTlwNUdTWHdOLTJiX3hIU252ek1TMEZFbXpNUWFUb0tmckpsZ1FHd0FIdDBycXRtV0Y3TjNfb3Uwck5mUXN4RU5ZMk5JdjNTT0lDUVByZTN2aWd5MFJ3NmhOSW1WanB3bzdRTDMyUlZKWXlOM0s5VUZWOWZuTFh1WVduMDdmUHpPVl81dmRfTXdRMW1mQU1B?oc=5"
+  },
   {
    "d": "01/01/2027",
    "c": "chuva",
@@ -52,13 +59,6 @@
    "v": "Jovem Pan",
    "t": "Defesa Civil emite alerta extremo de chuvas intensas em São Paulo; veja as cidades",
    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3dQVTJtN3FuMHVzU0txR1NnQjlhRzdNSDhHU19ycXhsU2VZUmlQWFJ1bURMVkJCN0d4c1Rvc1FxNFpIamxaY2o0VlRXa085MGJkWmdOOTVIcFpLSld5bnl6bzhYdGhxODlocU10UmlqblM5ZXY3RWZrdnFpYWxmNXBfR0V5Sko0TFdlR1FmdGdldw?oc=5"
-  },
-  {
-   "d": "31/12/2026",
-   "c": "calor",
-   "v": "Metrópoles",
-   "t": "Dia mais quente do ano em São Paulo tem 10 cidades com calor acima dos 41ºC",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHl3TEl0d1V6VzVibEp4MVBFaElKM05DMGM5QXlTcHNCSjVZM0tsMF9tcmZNbGF0TG9uaVBzTlFVVUhHdXByd2l6aUdLblJMQVNEOUg4V0Y3OVl0NjAxSE1ieElWU09ycmdpMHpwU0FVV0NiVjFSR0ppZE1yNTE2b0FGMFhUNGEtaldEX2Q5dkNnNnlGQzRwM3lyajBFckNXTVdacER0dzUtZHdXOGJFRC1R?oc=5"
   }
  ]
 }
